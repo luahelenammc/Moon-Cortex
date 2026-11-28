@@ -9,6 +9,12 @@ Moon Cortex has two distinct public surfaces. The **Moon-Cortex repository** con
 
 [Português (Brasil)](ECOSYSTEM.pt-BR.md) · [Applied systems](README.md#choose-a-module) · [Architecture](ARCHITECTURE.md) · [Registry](registry/ecosystem.json) · [Compatibility contract](docs/CROSS_REPOSITORY_COMPATIBILITY.md)
 
+## Sister projects
+
+[Moon Source](https://github.com/luahelenammc/Moon-Source) · [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (you are here) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) · [PRISMA](https://github.com/luahelenammc/PRISMA)
+
+Four independently usable public architectures created by Moon. This atlas is their shared discovery map, not their governing authority. For example, a team can establish evidence with Moon Source, calibrate uncertainty with a Cortex domain module, compare interpretations with PRISMA, and use AOP to route available execution. This is an illustrative composition, not a mandatory pipeline or deployed integration.
+
 ## The federation at a glance
 
 ```mermaid

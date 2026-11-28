@@ -9,6 +9,12 @@ Moon Cortex tem duas superfícies públicas distintas. O repositório **Moon-Cor
 
 [English](ECOSYSTEM.md) · [Sistemas aplicados](README.md#choose-a-module) · [Arquitetura](ARCHITECTURE.md) · [Registro](registry/ecosystem.json) · [Contrato de compatibilidade](docs/CROSS_REPOSITORY_COMPATIBILITY.md)
 
+## Projetos irmãos
+
+[Moon Source](https://github.com/luahelenammc/Moon-Source) · [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (você está aqui) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) · [PRISMA](https://github.com/luahelenammc/PRISMA)
+
+Quatro arquiteturas públicas independentes criadas por Moon. Este atlas é seu mapa compartilhado de descoberta, não sua autoridade governante. Por exemplo, uma equipe pode estabelecer evidências com Moon Source, calibrar incertezas com um módulo de domínio do Cortex, comparar interpretações com PRISMA e usar AOP para encaminhar a execução disponível. Trata-se de uma composição ilustrativa, não de um fluxo obrigatório ou integração implantada.
+
 ## A federação em um olhar
 
 ```mermaid

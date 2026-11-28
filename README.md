@@ -15,6 +15,10 @@ The **Moon-Cortex repository remains the applied-systems body**. The new [Moon C
 
 **[Architecture ecology atlas](ECOSYSTEM.md)** · **[Atlas em português](ECOSYSTEM.pt-BR.md)** · **[Choose a module](#choose-a-module)** · **[Give a module link to AI](docs/USE_WITH_AI.md)** · **[How to start](#getting-started)** · **[Explore the architecture](ARCHITECTURE.md)** · **[Public boundary](PUBLIC_BOUNDARY.md)**
 
+## Sister projects
+
+Part of a family of four independent public architectures: [Moon Source](https://github.com/luahelenammc/Moon-Source) (context and source governance) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) (execution orchestration) · [PRISMA](https://github.com/luahelenammc/PRISMA) (adaptive perspectives and personas). [Explore the sister projects and how they relate to this repository](ECOSYSTEM.md). Each remains independently usable; these are optional method bridges, not dependencies.
+
 ## Choose a module
 
 You don't need to understand the architecture first. Start with what you want to accomplish.
