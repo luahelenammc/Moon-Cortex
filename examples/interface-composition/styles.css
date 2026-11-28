@@ -1,0 +1,126 @@
+/* SPDX-FileCopyrightText: 2026 Lua Helena Moon Martins Cardoso (Moon) */
+/* SPDX-License-Identifier: CC-BY-4.0 */
+:root {
+  color-scheme: light dark;
+  --page: #f8f6fc;
+  --panel: #ffffff;
+  --ink: #211a31;
+  --muted: #514961;
+  --line: #d9d1e7;
+  --accent: #6444a3;
+  --accent-soft: #eee8f8;
+  --focus: #8e5bdb;
+  --notice: #f3effa;
+  --notice-border: #7451ac;
+  --status: #7a3f00;
+  --status-bg: #fff2d9;
+  --status-info: #344a7c;
+  --status-info-bg: #e8edfa;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #17131f;
+    --panel: #211b2c;
+    --ink: #f4efff;
+    --muted: #c5bbd5;
+    --line: #4a3d5c;
+    --accent: #c6a8ff;
+    --accent-soft: #352744;
+    --focus: #e0c6ff;
+    --notice: #292136;
+    --notice-border: #c6a8ff;
+    --status: #ffe5b2;
+    --status-bg: #4b351e;
+    --status-info: #d7e2ff;
+    --status-info-bg: #2c3650;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 1rem/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.page {
+  width: min(100% - 2rem, 58rem);
+  margin-inline: auto;
+  padding: 2rem 0 3rem;
+}
+
+.page-header { margin-bottom: 1.5rem; }
+.eyebrow { margin: 0 0 .35rem; color: var(--accent); font-size: .78rem; font-weight: 750; letter-spacing: .09em; }
+h1, h2 { line-height: 1.15; }
+h1 { margin: 0; font-size: clamp(2rem, 6vw, 3rem); }
+h2 { margin: 0; font-size: clamp(1.35rem, 4vw, 1.8rem); }
+.intro { max-width: 45rem; margin: .8rem 0 0; color: var(--muted); font-size: 1.08rem; }
+
+.boundary, .projection {
+  border: 1px solid var(--line);
+  border-radius: 1.1rem;
+  background: var(--panel);
+  box-shadow: 0 .5rem 1.5rem rgb(24 12 48 / 7%);
+}
+
+.boundary {
+  display: grid;
+  gap: .25rem;
+  border-inline-start: .35rem solid var(--notice-border);
+  padding: 1rem 1.15rem;
+  background: var(--notice);
+}
+.boundary span, .evidence, .page-footer { color: var(--muted); }
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.35rem 0;
+}
+.control { display: grid; gap: .4rem; }
+label { font-weight: 700; }
+select {
+  width: 100%;
+  min-height: 2.85rem;
+  border: 1px solid var(--line);
+  border-radius: .7rem;
+  padding: .55rem .75rem;
+  background: var(--panel);
+  color: var(--ink);
+  font: inherit;
+}
+select:focus-visible, a:focus-visible { outline: .2rem solid var(--focus); outline-offset: .2rem; }
+
+.projection { padding: clamp(1.1rem, 4vw, 2rem); }
+.projection-heading { display: flex; align-items: start; justify-content: space-between; gap: 1rem; }
+.status { display: inline-flex; flex-shrink: 0; align-items: center; border-radius: 999px; padding: .3rem .7rem; color: var(--status); background: var(--status-bg); font-size: .87rem; font-weight: 750; }
+.status-unavailable { color: var(--status-info); background: var(--status-info-bg); }
+.summary { max-width: 50rem; margin: 1.25rem 0; font-size: 1.12rem; }
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; margin: 0; }
+.facts > div { min-width: 0; border: 1px solid var(--line); border-radius: .8rem; padding: .85rem; background: var(--accent-soft); }
+.facts dt { color: var(--muted); font-size: .88rem; }
+.facts dd { overflow-wrap: anywhere; margin: .25rem 0 0; font-size: 1.14rem; font-weight: 750; }
+.next-step { margin: 1.25rem 0 0; border-top: 1px solid var(--line); padding-top: 1rem; }
+.evidence { margin: .85rem 0 0; font-size: .9rem; }
+.page-footer { margin-top: 1.5rem; font-size: .9rem; }
+.page-footer p { margin: .4rem 0; }
+a { color: var(--accent); text-underline-offset: .18em; }
+
+@media (max-width: 42rem) {
+  .page { width: min(100% - 1.25rem, 58rem); padding-top: 1.25rem; }
+  .controls, .facts { grid-template-columns: 1fr; }
+  .projection-heading { align-items: start; flex-direction: column; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+@media (forced-colors: active) {
+  .boundary, .projection, .facts > div { border: 1px solid CanvasText; }
+  .status { border: 1px solid CanvasText; }
+}

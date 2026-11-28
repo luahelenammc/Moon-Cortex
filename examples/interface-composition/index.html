@@ -1,0 +1,69 @@
+<!-- SPDX-FileCopyrightText: 2026 Lua Helena Moon Martins Cardoso (Moon) -->
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none';">
+  <meta name="description" content="A local, static, synthetic example of composing labeled Moon Cortex facts for two reading tasks.">
+  <title>Interface composition · Moon Cortex</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <p class="eyebrow">MOON CORTEX · LOCAL REFERENCE</p>
+      <h1>Interface composition</h1>
+      <p class="intro">Select a synthetic domain case, then choose how to read its facts. Each view keeps the evidence status and the limit beside the result.</p>
+    </header>
+
+    <aside class="boundary" aria-label="Data and capability boundary">
+      <strong>Synthetic data only</strong>
+      <span>No account, network request, or saved state. This page does not reconcile a real account or produce a forecast.</span>
+    </aside>
+
+    <div class="controls" aria-label="Example controls">
+      <div class="control">
+        <label for="case-select">Synthetic case</label>
+        <select id="case-select" name="case">
+          <option value="finance">Financial record comparison</option>
+          <option value="probability">Evidence-limited event review</option>
+        </select>
+      </div>
+      <div class="control">
+        <label for="view-select">Reading view</label>
+        <select id="view-select" name="view">
+          <option value="comparison">Compare the facts</option>
+          <option value="handoff">Prepare a next-step handoff</option>
+        </select>
+      </div>
+    </div>
+
+    <section id="projection" class="projection" aria-live="polite" aria-atomic="true" aria-labelledby="projection-title">
+      <div class="projection-heading">
+        <div>
+          <p class="eyebrow" id="projection-kind">COMPARISON VIEW</p>
+          <h2 id="projection-title">Financial record comparison</h2>
+        </div>
+        <span id="projection-status" class="status status-review">Needs review</span>
+      </div>
+      <p id="projection-summary" class="summary">The local record is $10.00 below the synthetic statement amount. Keep the difference open until its source is checked.</p>
+      <dl id="projection-facts" class="facts">
+        <div><dt>Synthetic statement amount</dt><dd>$128.40</dd></div>
+        <div><dt>Synthetic local record</dt><dd>$118.40</dd></div>
+        <div><dt>Derived difference</dt><dd>−$10.00</dd></div>
+      </dl>
+      <p id="projection-next" class="next-step"><strong>Next step:</strong> Compare the source line or receipt before marking this item reconciled.</p>
+      <p id="projection-evidence" class="evidence">Evidence label: fictional values provided by this local example.</p>
+    </section>
+
+    <footer class="page-footer">
+      <p>The controls change only the displayed projection. The source fixtures are immutable and the page has no persistence or external service.</p>
+      <p><a href="../../README.md">Moon Cortex repository README</a> · <a href="../../docs/INTERFACE_COMPOSITION.md">Composition reference and boundaries</a></p>
+    </footer>
+  </main>
+</body>
+</html>
