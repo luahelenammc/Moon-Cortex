@@ -8,6 +8,8 @@ on:
   pull_request:
     paths:
       - "README.md"
+      - "docs/INTERFACE_COMPOSITION.md"
+      - "examples/interface-composition/**"
       - "modules/**"
       - "downloads/**"
       - "docs/REPOSITORY_NAMING_AND_VERSIONING.md"
@@ -33,6 +35,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Test interface composition example
+        run: node examples/interface-composition/test.mjs
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"

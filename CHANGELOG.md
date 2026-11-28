@@ -17,6 +17,11 @@
 
 ## Unreleased
 
+### Interface composition reference — 2026-11-28
+
+- Added a local synthetic browser example for financial record comparison and evidence-limited probability review, with deterministic view selection and no persistence or external service.
+- Added a light/dark repository map that routes readers to the five existing domain modules.
+
 ### Moon Music Engine · Taste Cartographer — 2026-11-06
 
 - Added a user-owned, corrigible **Taste Cartographer** as an independent primary engine within the existing Moon Music Engine, not a sixth Cortex module.

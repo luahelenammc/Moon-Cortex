@@ -33,9 +33,16 @@ You don't need to understand the architecture first. Start with what you want to
 
 Each module also offers an optional [installable skill ZIP](downloads/skills/), with its method and complete module snapshot. Choose the individual skill on the module page; installation depends on your AI environment. The existing module ZIPs remain available for ordinary attachment or offline reading.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/cortex-map-dark.svg">
+  <img src="assets/readme/cortex-map-light.svg" alt="A real need leads to one of five Moon Cortex systems: finance, social support navigation, probability calibration, image direction, or music creation. Each produces a user-controlled local result.">
+</picture>
+
 ## What makes it a Cortex system?
 
 The common idea is **field before form**: discover the actual situation before deciding what format, procedure, or capability it needs.
+
+The [local interface-composition example](examples/interface-composition/README.md) demonstrates two synthetic cases as a fact comparison or next-step handoff. It runs without a backend and saves no data.
 
 **Real situation → domain reconstruction → selective capability → appropriate local result → feedback and revision**
 
