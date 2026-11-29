@@ -8,12 +8,12 @@
 
 ## Federation atlas: discovery without ownership transfer
 
-The public **Moon-Cortex repository** remains the home of its six applied domain systems. **Moon Cortex** also provides a federative discovery surface in [ECOSYSTEM.md](ECOSYSTEM.md): a dated catalog, a relationship map and an opt-in contract for checking public routes between repositories. The atlas does not merge project bodies, install a common runtime or take authority over an indexed source.
+The public **Moon-Cortex repository** remains the home of its seven applied domain systems. **Moon Cortex** also provides a federative discovery surface in [ECOSYSTEM.md](ECOSYSTEM.md): a dated catalog, a relationship map and an opt-in contract for checking public routes between repositories. The atlas does not merge project bodies, install a common runtime or take authority over an indexed source.
 
 | Architecture | Owns | Relationship to this repository |
 |---|---|---|
 | Moon Cortex atlas | Public catalog, relationship map and route-check contract | Maps this repository and independent public siblings; no control over their methods or releases. |
-| Moon-Cortex applied systems | Six domain-specific methods and packages | This repository's existing public body, with unchanged module paths and first-use routes. |
+| Moon-Cortex applied systems | Seven domain-specific methods and packages | This repository's existing public body, with unchanged module paths and first-use routes. |
 | [Moon Source](https://github.com/luahelenammc/Moon-Source) | Context governance, source authority and succession methods | Optional bridge; [Source Operations](https://github.com/luahelenammc/Moon-Source/blob/main/docs/SOURCE_OPERATIONS.md) remains the authority for source succession. |
 | [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) | Model-neutral execution routing and its release set | Independent sibling. An atlas link does not create an AOP dependency. |
 | [PRISMA](https://github.com/luahelenammc/PRISMA) | Source-governed adaptive representation and perspectives | Independent public RC; [canonical entry](https://github.com/luahelenammc/PRISMA/blob/main/PRISMA.md); no transfer of local authority. |
@@ -31,7 +31,7 @@ flowchart TB
     C -. "catalogs; does not control" .-> P
 ```
 
-Dotted edges represent discovery, not imports or authority. The six applied modules described below remain distinct systems inside the **Moon-Cortex repository**; the atlas is a navigational layer around them, not a seventh module.
+Dotted edges represent discovery, not imports or authority. The seven applied modules described below remain distinct systems inside the **Moon-Cortex repository**; the atlas is a navigational layer around them, not an eighth module.
 
 Within this repository, Moon Cortex publishes domain modules that help AI systems produce situated, user-owned capabilities. Each module documents its responsibilities, entry point, outputs and limits.
 
@@ -53,7 +53,7 @@ local operation, feedback and reconfiguration
 
 The loop is stable. Its internal morphology is not.
 
-## Six demonstrated module shapes
+## Seven demonstrated module shapes
 
 ### Financial Living System
 
@@ -106,6 +106,8 @@ Moon Image Cortex adds a fourth shape: it reconstructs visual intent, selects on
 Moon Music Engine adds a fifth: it holds **two distinct primary engines**: Taste Cartographer for personal, conditional, user-owned musical taste mapping and discovery, and Reference-to-Feature Translator for ethical abstraction from real songs, artists and bands. A consent-based bridge can select the smallest relevant taste features for sonic direction, lyric conservation, prototyping and generation repair. Personal state stays outside the public module and actual audio synthesis remains external. Controlled sonic variation cannot override explicit authorial constraints.
 
 Moon Movie Taste Engine adds a sixth module: conditional taste cartography, discovery, subjective-fit forecasting, critical lenses, spoiler-bounded narrative investigation and watchlist management. Its distinct state authorities are viewer reception, viewing progress and narrative evidence. No personal profile or platform account is bundled.
+
+Blogger Engineering System adds a seventh domain: preserving and improving existing Blogger sites through a source-aware, reversible XML/CSS/HTML/JS workflow. It separates archive, live template, post body and rendered state, and uses authorized browser adapters only when present. The optional offline audit helper checks selected structural invariants; it does not deploy or prove rendering.
 
 These differences are part of the design. The Financial Living System does not legislate a bootstrap shape for future modules, and the Social Support Navigation System does not need to imitate finance to belong in the Cortex. The Probability Calibration System does not make numerical output mandatory.
 
@@ -170,7 +172,7 @@ A public module defines methods and interface contracts. Personal financial data
 
 It establishes:
 
-- a multi-module public Cortex body with six demonstrated domain shapes;
+- a multi-module public Cortex body with seven demonstrated domain shapes;
 - a complete integrated Financial Living System portable;
 - a complete Social Support Navigation System portable;
 - a complete Probability Calibration System portable;

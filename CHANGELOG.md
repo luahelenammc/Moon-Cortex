@@ -17,6 +17,11 @@
 
 ## Unreleased
 
+### Blogger Engineering System — 2026-11-29
+
+- Added the seventh applied module: XML theme engineering, archive separation, editorial compatibility, authorized browser execution, conservative post migration and evidence-bounded QA.
+- Added an offline structural audit helper, synthetic acceptance fixtures and independent portable and skill distributions. No automatic platform access or hosted service is claimed.
+
 ### Moon Movie Taste Engine deep methodology — 2026-11-29
 
 - Expanded six engines and shared method library, including contrastive calibration, temporal taste, critical lenses, orphan-effect investigation, causal/temporal modeling, import reconciliation and loss-aware interface patterns.

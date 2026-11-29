@@ -76,7 +76,7 @@
       "class": "applied_systems_repository",
       "canonical_repo": "https://github.com/luahelenammc/Moon-Cortex",
       "canonical_entry": "https://github.com/luahelenammc/Moon-Cortex/blob/main/README.md",
-      "summary": "Six public domain systems and their first-use routes and complete package fallbacks.",
+      "summary": "Seven public domain systems and their first-use routes and complete package fallbacks.",
       "status": "active_public",
       "status_verified_at": "2026-11-23",
       "distribution": [
@@ -155,10 +155,22 @@
           "path": "downloads/skills/moon-movie-taste-engine.zip",
           "size_bytes": 188543,
           "sha256": "2af498f71509dd8fafb35bdcbc48b5cc8968f88716fbe1694f05a217631b2c63"
+        },
+        {
+          "type": "zip",
+          "path": "downloads/blogger-engineering-system.zip",
+          "size_bytes": 43739,
+          "sha256": "e2bd41d558e1c12ce7f44832ac0f72773a12d6f97a755af2336edc8530564e65"
+        },
+        {
+          "type": "skill_zip",
+          "path": "downloads/skills/moon-blogger-engineering.zip",
+          "size_bytes": 84962,
+          "sha256": "8e8b2d1d0cbacbf131a55a4f68510d9c69309c7463af7899b76b8c2913f31513"
         }
       ],
       "maintainer": "Lua Helena Moon Martins Cardoso (Moon)",
-      "owned_function": "Six domain-specific methods: finance, social support, probability, image, music and cinematic taste.",
+      "owned_function": "Seven domain-specific methods: finance, social support, probability, image, music, cinematic taste and Blogger engineering.",
       "imports": [],
       "references": [
         "moon-source"
@@ -169,7 +181,8 @@
         "probability-calibration-system",
         "moon-image-cortex",
         "moon-music-engine",
-        "moon-movie-taste-engine"
+        "moon-movie-taste-engine",
+        "blogger-engineering-system"
       ],
       "privacy_boundary": "No personal financial data, real case records, private taste profile, identity image, unpublished material or credentials in public packages.",
       "legacy_routes": [],
@@ -462,6 +475,42 @@
         "moon-movie-taste-engine"
       ],
       "privacy_boundary": "Generic methods and synthetic examples only; viewing data and profiles remain user-local.",
+      "legacy_routes": [],
+      "validation_ref": "scripts/check_ecosystem_links.py"
+    },
+    {
+      "id": "blogger-engineering-system",
+      "name": "Blogger Engineering System",
+      "class": "applied_domain_module",
+      "canonical_repo": "https://github.com/luahelenammc/Moon-Cortex",
+      "canonical_entry": "https://github.com/luahelenammc/Moon-Cortex/blob/main/modules/blogger-engineering-system/BLOGGER_DIRECTOR.md",
+      "summary": "Blogger / Blogspot XML theme engineering, archive protection, editorial layout, authorized browser changes and rollback.",
+      "status": "active_public",
+      "status_verified_at": "2026-11-29",
+      "distribution": [
+        {
+          "type": "zip",
+          "path": "downloads/blogger-engineering-system.zip",
+          "size_bytes": 43739,
+          "sha256": "e2bd41d558e1c12ce7f44832ac0f72773a12d6f97a755af2336edc8530564e65"
+        },
+        {
+          "type": "skill_zip",
+          "path": "downloads/skills/moon-blogger-engineering.zip",
+          "size_bytes": 84962,
+          "sha256": "8e8b2d1d0cbacbf131a55a4f68510d9c69309c7463af7899b76b8c2913f31513"
+        }
+      ],
+      "maintainer": "Lua Helena Moon Martins Cardoso (Moon)",
+      "owned_function": "Source-aware Blogger theme and content maintenance with evidence-bounded validation.",
+      "imports": [],
+      "references": [
+        "moon-cortex-applied-systems"
+      ],
+      "exports": [
+        "blogger-engineering-system"
+      ],
+      "privacy_boundary": "Original generic methods and synthetic fixtures only; account details, theme backups and post data remain user-local.",
       "legacy_routes": [],
       "validation_ref": "scripts/check_ecosystem_links.py"
     }
