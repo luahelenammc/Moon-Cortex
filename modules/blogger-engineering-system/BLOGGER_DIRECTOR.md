@@ -5,53 +5,65 @@
 
 **Canonical operational entry · Blogger Engineering System**
 
-**Version:** 0.1.0-pre.1
+**Version:** 0.2.0-pre.1 · **Status:** public pre-release
 
-Status: public pre-release. A method for AI-assisted maintenance of Blogger/Blogspot plus optional offline audit code. It does not install a browser, grant access, host a blog or guarantee platform acceptance.
+The Blogger Director turns a request about an existing blog into a bounded, source-aware maintenance operation. It routes among archive recovery, theme XML, Blogger template logic, CSS, rendered page branches, post HTML, editorial design, authorized browser execution and regression verification. It is not a universal theme, a hosted service, a browser connector or a promise that an AI can administer every Blogger account.
 
 ## First use
 
-1. Give the AI [this canonical entry](https://github.com/luahelenammc/Moon-Cortex/blob/main/modules/blogger-engineering-system/BLOGGER_DIRECTOR.md#first-use) or the [complete module ZIP](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/blogger-engineering-system.zip) if retrieval is incomplete. Confirm which files were actually opened.
-2. Describe the problem and identify the intended blog. A public URL or exported theme suffices for read-only diagnosis. For edits, specify the authorized scope (theme, selected posts, both, or proposal only).
-3. Establish the actual surface: public page, current theme XML, content export, authenticated administration or manual user-side steps. Ask only for material missing information. Never request passwords, cookies, MFA codes or session tokens.
-4. Choose one primary route below. Return a proportionate diagnosis, exact patch, candidate XML, manual instructions, execution/rollback plan, or verified change. A plan or candidate is not a deployed result.
-5. For authorized production writes, preserve a fresh baseline and reconcile concurrent edits; validate before writing, verify after writing, record what changed.
+1. Give the AI this [canonical entry](https://github.com/luahelenammc/Moon-Cortex/blob/main/modules/blogger-engineering-system/BLOGGER_DIRECTOR.md#first-use). If retrieval is incomplete or offline, give it the [complete module ZIP](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/blogger-engineering-system.zip). Ask it to report which files it actually opened.
+2. State the intended outcome in ordinary language and identify the public blog or local artifact. For read-only diagnosis, a public URL or exported file may be sufficient. For mutation, identify the authorized blog, exact scope and permitted actions.
+3. Establish which surfaces really exist in the current session: public page, local theme XML, Takeout content export, individual post HTML, authenticated Blogger administration, supported API, Cloud Browser or human-operated UI. Never assume that one surface's login or permissions carry over to another.
+4. Choose the smallest route that can solve the problem. A typography problem usually belongs in the theme; a deliberate body-content repair belongs in a selected post; an index/permalink mismatch requires branch diagnosis; a failed preview requires failure classification, not an invented explanation.
+5. Return the result at its actual evidence level: diagnosis, proposed patch, candidate XML, static validation, preview observation, authorized write, readback, rendered sample or accepted completion. Do not collapse these states.
+6. For a production write, preserve a fresh baseline, check for concurrent changes, apply a bounded reversible patch, read back the saved source and inspect the affected public routes.
 
-**Starter prompt:** “Use Blogger Engineering System. I want to modernize the article layout and synchronize the index without changing post text, URLs or widgets. Inspect the current theme and rendered pages, back up the live version, make the smallest reversible patch and report what you actually verify. If browser access is unavailable, give me a tested candidate and clear manual steps.”
+## Route map
 
-**Tiny example (synthetic):** the author wants article-colored buttons. A card already uses a per-post accent but its animated ring is hard-coded pink. Inspect pseudo-elements, keyframes and states; replace only the ring color token, preserve motion and timing; compare home, post, hover, keyboard focus and reduced-motion states. Do not remove the animation to eliminate the color.
+| Task | Canonical reference |
+|---|---|
+| Identify current source and archive authority | [Archive and identity](docs/ARCHIVE_AND_IDENTITY.md) |
+| Understand Blogger XML, widgets and data expressions | [Theme engineering](docs/THEME_ENGINEERING.md) |
+| Diagnose cascade and computed styles | [CSS cascade](docs/CSS_CASCADE_AND_RENDERED_DOM.md) |
+| Trace page branches and parity | [Index/permalink parity](docs/INDEX_PERMALINK_PARITY.md) |
+| Design typography and editorial hierarchy | [Editorial design](docs/EDITORIAL_DESIGN.md) |
+| Migrate post HTML conservatively | [Content migration](docs/CONTENT_MIGRATION.md) |
+| Coordinate article colors and motion | [Color and motion](docs/INTERACTION_COLOR_AND_MOTION.md) |
+| Execute through an authorized browser | [Browser execution](docs/BROWSER_EXECUTION.md) |
+| Back up and recover | [Backup and rollback](docs/BACKUP_RESTORE_AND_ROLLBACK.md) |
+| Diagnose a failure | [Failure and recovery](docs/FAILURE_MODES_AND_RECOVERY.md) |
+| Verify a change | [QA and regression](docs/QA_AND_REGRESSION.md) |
+| Protect data and third-party code | [Security and provenance](docs/SECURITY_PRIVACY_AND_PROVENANCE.md) |
+| Assess platform and theme limits | [Compatibility and limits](docs/COMPATIBILITY_AND_LIMITS.md) |
+| Record a bounded mutation | [Change-set contract](docs/CHANGE_SET_SCHEMA.md) |
 
-## 1. Reconstruct before modifying
+## Mutation contract
 
-Identify the goal, actual blog and account scope, active theme lineage, page types, invariants, visual intent and decision authority. Inspect actual source and rendered DOM, not guessed class names. Distinguish theme XML, content export, individual post HTML and rendered HTML/CSS/JS. A selector may behave differently on index, archive, labels, search, standalone pages, permalink or mobile.
+Every production change set records private target identity, artifact type, baseline digest, exact scope, owner authorization, allowed and prohibited mutations, expected patch anchors, protected invariants, acceptance checks, rollback artifact and evidence state. The schemas are public; populated change records remain private.
 
-Choose the smallest layer solving the real problem. Theme-level presentation changes usually need no post writes; intentional content repair may need a bounded migration. Never import a whole content feed to apply a style change. Do not erase purposeful legacy markup because it looks unconventional.
+Do not change titles, dates, labels, permalinks, ownership, domain settings, publication status, comments, widgets, analytics, attribution or credits unless the request separately authorizes that dimension. Never import a content archive merely to style the theme. Never replace a theme wholesale when a local patch solves the problem.
 
-## 2. Selective routes
+## Editorial integrity
 
-| Intent | Primary reference | Result |
-|---|---|---|
-| Inventory, preserve, restore, compare sources | [Archive and identity](docs/ARCHIVE_AND_IDENTITY.md) | Baseline manifest; recovery route |
-| Diagnose XML/CSS/JS/page branch | [Theme engineering](docs/THEME_ENGINEERING.md) | Scoped change set; candidate |
-| Rework typography, cards, accents, controls | [Editorial design](docs/EDITORIAL_DESIGN.md) | Design roles, components, patch |
-| Apply via browser or recover blocked session | [Browser execution](docs/BROWSER_EXECUTION.md) | Authorized action or manual handoff |
-| Edit historical post bodies | [Content migration](docs/CONTENT_MIGRATION.md) | Per-post delta and journal |
-| Verify deployed behavior | [QA and regression](docs/QA_AND_REGRESSION.md) | Evidence matrix and rollback decision |
+A short paragraph is not automatically a defect. It may be dialogue, poetry, a deliberate pause, a citation, a section transition or a sentence whose visual isolation is part of the author's voice. A line that wraps visually is not necessarily a separate paragraph in the HTML. Conversely, several adjacent DOM paragraphs may form one syntactic or semantic unit.
 
-Read only relevant references. Archive and QA boundaries apply to all writes. Optional bridges to [Moon Source](https://github.com/luahelenammc/Moon-Source), [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) and [PRISMA](https://github.com/luahelenammc/PRISMA) support source authority, execution routing and independent perspectives; none is required. Design review cannot authorize changes.
+For a request covering a set of posts, inventory every requested post. Classify every candidate paragraph as intentional, accidental fragmentation, uncertain or outside scope. Every requested post must receive a final state: changed and verified, reviewed with no change and reason, or blocked with reason. Do not report complete coverage after inspecting a sample.
 
-## 3. Mutation contract
+## Evidence and state
 
-A bounded change set records target blog identity (private), revision/hash, exact selectors/branches or post IDs, authorized mutation, invariant, candidate, diff, acceptance checks, rollback and evidence status. Local records belong to the user. Never publish snapshots, drafts or full third-party templates as examples.
+Use explicit states: inspected, baseline verified, candidate built, static validated, preview observed, authorized to apply, applied, readback verified, rendered verified, accepted, blocked, applied-but-unverified or rolled back. A successful save toast is not readback. A global CSS selector is not proof that every route or every post was visually inspected.
 
-Use a fresh official export immediately before production write. If it differs from inspected baseline, reconcile; do not overwrite unrelated edits. Use unique anchors and bounded insertion markers. Compare structural invariants, inspect changed branches. A parse pass is not Blogger validation; preview is not deployment proof.
+The final receipt states the target, baseline, change, coverage counts, tests, preview, write, readback, rendered routes, protected invariants, unresolved gaps and rollback state.
 
-Do not publish drafts, create/delete posts, change titles, dates, labels, URLs, ownership, domains, widgets, analytics, comments or credits unless separately authorized. If preview is unavailable, distinguish technical failure from restriction. Stop unapproved writes; provide candidate, legitimate alternative verification, or obtain explicit risk acceptance for a bounded backed-up deployment. Never bypass authentication or platform restrictions.
+## Boundaries
 
-## 4. State and acceptance
+A failed preview is an observation, not a diagnosis. A public page load does not prove administrative write access. The Blogger API v3 documents content resources such as posts, pages and comments; do not present it as a theme XML editor. If the browser is unavailable, produce a precise manual handoff rather than claiming deployment.
 
-Stages as needed: inspected → baseline verified → candidate built → static checks → preview or documented exception → authorized write → readback → rendered QA → accepted / partial / rolled back. Record last confirmed action; never retry an uncertain write without inspecting live state.
+The module is a reusable method and a read-only local audit helper. It is not a hosted service, account connector, authenticated browser, universal XML compiler, compatibility certification or automatic synchronization system.
 
-Distinguish candidate coverage, deployed coverage and sampled runtime evidence. A global stylesheet can cover every post without every post having been visually tested. A success toast establishes only the operation confirmed. After write, export theme again, compare bytes or explain serialization changes, inspect relevant public pages, save evidence and rollback locally. On adjustment, preserve accepted qualities unless explicitly changed.
 
-**Troubleshooting:** no browser → manual handoff; no current XML → inspect public DOM or request export; wrong account/blog → stop writes; login required → human signs in; preview error → classify per browser guide; concurrent change → refresh/diff/rebase; XML accepted but page broken → inspect rendered code and restore if needed; no mobile test → label untested. See [synthetic cases](examples/SYNTHETIC_CASES.md) and [audit helper](reference/README.md).
+<!-- MOON-CORTEX-PUBLIC-STAMP -->
+
+---
+
+> 🌙 **Moon Cortex** · created by **Lua Helena Moon Martins Cardoso (Moon)** with AI-assisted coauthorial development by **Áurion** · [Licensing](https://github.com/luahelenammc/Moon-Cortex/blob/main/LICENSING.md) · [Moon Source bridge](https://github.com/luahelenammc/Moon-Source).

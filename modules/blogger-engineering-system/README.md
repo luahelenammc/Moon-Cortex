@@ -3,28 +3,52 @@
 
 # Blogger Engineering System
 
-**Modernize and maintain an existing Blogger / Blogspot site with AI, without sacrificing the archive that makes it yours.** Diagnose XML themes, CSS, HTML and JavaScript; build reviewable patches; apply authorized changes through a real browser; verify the rendered result and preserve recovery paths.
+**Preserve, repair and modernize an existing Blogger / Blogspot publication with AI.** This module treats a blog as a living publication with an archive, a template language, page-specific rendering paths, editorial conventions, interaction behavior and an owner-controlled administrative surface. It is not a generic HTML theme generator.
 
-**[Start with Blogger Director](BLOGGER_DIRECTOR.md#first-use)** · **[Complete module ZIP](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/blogger-engineering-system.zip)** · **[Agent Skill ZIP](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/skills/moon-blogger-engineering.zip)**
+**[Start with Blogger Director](BLOGGER_DIRECTOR.md#first-use)** · [Complete module ZIP](../../downloads/blogger-engineering-system.zip) · [Agent Skill ZIP](../../downloads/skills/moon-blogger-engineering.zip)
 
-- **Version:** 0.1.0-pre.1
-- **Status:** public pre-release / documented method and offline reference checks
-- **Canonical entry:** [Blogger Director](BLOGGER_DIRECTOR.md#first-use)
+- **Version:** 0.2.0-pre.1
+- **Status:** public pre-release; detailed operational method, synthetic regression corpus and read-only local audit
+- **Canonical entry:** [Blogger Director](BLOGGER_DIRECTOR.md)
 - **Transport surface:** [Complete module ZIP](../../downloads/blogger-engineering-system.zip)
-- **Documentation license:** CC BY 4.0; reference code: Apache 2.0.
+- **Documentation:** CC BY 4.0; reference code: Apache 2.0
+- **Scope:** Blogger themes, XML, Blogger template tags, CSS, JavaScript, post HTML, archive protection, authorized browser execution and post-change verification.
 
-| Need | Route |
-|---|---|
-| Preserve or recover a blog | [Archive and identity](docs/ARCHIVE_AND_IDENTITY.md) |
-| Repair XML, CSS, scripts or layout | [Theme engineering](docs/THEME_ENGINEERING.md) |
-| Modernize reading experience without erasing legacy design | [Editorial design and components](docs/EDITORIAL_DESIGN.md) |
-| Work in an authenticated Cloud Browser or equivalent | [Browser execution and recovery](docs/BROWSER_EXECUTION.md) |
-| Edit post HTML or remove accidental formatting | [Content migration](docs/CONTENT_MIGRATION.md) |
-| Verify a patch before and after applying it | [QA and regression contract](docs/QA_AND_REGRESSION.md) |
+## Choose the route
 
-[Technical sources](docs/REFERENCES.md) · [Synthetic walkthroughs](examples/SYNTHETIC_CASES.md) · [Offline audit helper](reference/README.md) · [Changelog](CHANGELOG.md)
+| What needs attention | Start here | What the work should produce |
+|---|---|---|
+| Identify what is actually backed up, current or editable | [Source model and archive](docs/ARCHIVE_AND_IDENTITY.md) | Inventory, provenance, baseline and recovery plan |
+| Repair a Blogger template | [Theme engineering](docs/THEME_ENGINEERING.md) | Structural map, minimal patch, XML checks and regression list |
+| Diagnose why CSS looks different on the index and a post | [CSS cascade and rendered DOM](docs/CSS_CASCADE_AND_RENDERED_DOM.md) | Computed-style diagnosis and scoped correction |
+| Keep home, archive and permalink views coherent | [Index and permalink parity](docs/INDEX_PERMALINK_PARITY.md) | Page-branch map and parity matrix |
+| Improve reading comfort and visual hierarchy | [Editorial design](docs/EDITORIAL_DESIGN.md) | Typography roles, responsive rules and design tokens |
+| Repair post HTML or editorial structure | [Content migration](docs/CONTENT_MIGRATION.md) | Per-post classification, reversible body patch and readback |
+| Coordinate colors, nested links and animation | [Color and motion](docs/INTERACTION_COLOR_AND_MOTION.md) | Token map and state-preserving interaction patch |
+| Work through a real browser | [Browser execution](docs/BROWSER_EXECUTION.md) | Authorized action or manual handoff |
+| Protect and restore a publication | [Backup and rollback](docs/BACKUP_RESTORE_AND_ROLLBACK.md) | Separate theme/content backups and recovery evidence |
+| Decide whether a result is genuinely complete | [QA and regression](docs/QA_AND_REGRESSION.md) | Coverage ledger, tests, observed results and unresolved gaps |
+| Understand failures without inventing their cause | [Failure and recovery](docs/FAILURE_MODES_AND_RECOVERY.md) | Failure classification and next safe action |
+| Define a bounded production change | [Change-set contract](docs/CHANGE_SET_SCHEMA.md) | Machine-readable scope, authorization, invariants and rollback |
+| Protect owner data and review third-party code | [Security and provenance](docs/SECURITY_PRIVACY_AND_PROVENANCE.md) | Data-minimization and least-privilege controls |
+| Assess template and product drift | [Compatibility and limits](docs/COMPATIBILITY_AND_LIMITS.md) | Explicit compatibility scope and claim ceiling |
 
-This is a model-neutral method, not a Blogger plug-in, account connector, hosted service or claim of automatic deployment. It works in read-only/manual-handoff mode. Administration requires the owner's authorization, an available surface and verification. Backups, account information and content remain with the user. Blogger is a Google product; this independent module is not endorsed by Google.
+The [synthetic casebook](examples/SYNTHETIC_CASES.md) demonstrates the method. The [offline audit helper](reference/README.md) inspects local XML without connecting to or changing Blogger. The [technical references](docs/REFERENCES.md) identify the official product and standards sources.
+
+## What makes this different
+
+Blogger's theme XML, content export, individual post HTML and rendered browser page are different artifacts. A content backup is not a theme backup; an Atom feed is not a complete live-state guarantee; a valid XML document is not proof that Blogger accepts it; a successful save is not proof that all page types still render correctly. This module makes those distinctions operational.
+
+It also treats legacy content as an asset. Existing widgets, Blogger data expressions, credits, article markup, image behavior, authorial line breaks and established design conventions are not disposable merely because a new theme could replace them.
+
+## Distribution and authority
+
+The repository is the canonical public method. Give an AI the [Blogger Director URL](BLOGGER_DIRECTOR.md#first-use) first and ask it to load only the references relevant to the task. Use the complete ZIP when live retrieval is unavailable, incomplete or offline. The Agent Skill is a procedural projection, not an installation of browser access or account permissions.
+
+No file in this module contains a real blog identifier, post body, backup, cookie, credential, private screenshot or personal theme export. Examples are synthetic. The module does not promise universal compatibility, automatic deployment, a Blogger connector or an authenticated Cloud Browser.
+
+**Google's Blogger documentation remains authoritative for the current product UI and supported template features.** This module explains how to reason about them safely; it does not replace the platform documentation or its licensing and access rules.
+
 
 <!-- MOON-CORTEX-PUBLIC-STAMP -->
 

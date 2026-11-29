@@ -1,23 +1,60 @@
 <!-- SPDX-FileCopyrightText: 2026 Lua Helena Moon Martins Cardoso (Moon) -->
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
-# Technical references
+# Technical references and source hierarchy
 
-Verify current UI/API details when material. These are official references, not embedded third-party code.
+This module is an independent method. Product behavior, UI labels and supported Blogger features can change. Use the current official documentation for the live platform; use the standards below for the underlying formats and accessibility concepts. The date-sensitive product surface should be refreshed before a high-impact operation.
 
-| Source | Use |
+## 1. Official Blogger documentation
+
+| Reference | Governing subject |
 |---|---|
-| [Blogger Help: back up or import](https://support.google.com/blogger/answer/41387) | Content and separate theme backup |
-| [Blogger Help: use themes](https://support.google.com/blogger/answer/1227173) | Theme controls |
-| [Blogger Help: change design](https://support.google.com/blogger/answer/46870) | Layout, HTML, CSS |
-| [Blogger Help: settings](https://support.google.com/blogger/answer/9691230) | Feed and administration |
-| [Blogger API v3](https://developers.google.com/blogger/docs/3.0/using) | Supported API when authorized integration actually exists; not a general theme XML editor |
-| [Blogger Data API v2 guide (legacy)](https://developers.google.com/blogger/docs/2.0/developers_guide_protocol) | Historical format background; do not depend on discontinued endpoints |
-| [Atom RFC 4287](https://www.rfc-editor.org/rfc/rfc4287) | Feed/entry structure |
-| [W3C XML](https://www.w3.org/TR/xml/) | XML grammar, entities, CDATA |
-| [WCAG 2.2](https://www.w3.org/TR/WCAG22/) | Contrast, reflow, keyboard and focus |
-| [MDN: CSS custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) | Scoped role tokens |
-| [MDN: prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion) | Motion preference |
-| [Google Fonts CSS API](https://developers.google.com/fonts/docs/css2) | Font requests and loading |
+| [Back up or import your blog](https://support.google.com/blogger/answer/41387?hl=en) | Separate content backup and theme backup; Takeout feed.atom import; auto-publish option |
+| [Change the design of your blog](https://support.google.com/blogger/answer/176245?hl=en) | Layout gadgets, Theme → Edit HTML and custom CSS routes |
+| [Use themes to change how your blog looks](https://support.google.com/blogger/answer/1227173?hl=en) | Theme selection, customization, fonts and colors |
+| [Page elements tags for layouts](https://support.google.com/blogger/answer/46888?hl=en) | Section and widget structure, IDs and settings |
+| [Widget tags for layouts](https://support.google.com/blogger/answer/46995?hl=en) | Includables, includes, loops, conditions, expressions and evaluated expressions |
+| [Layouts data tags](https://support.google.com/blogger/answer/47270?hl=en) | Available data by widget and page context |
+| [Blogger API v3 introduction](https://developers.google.com/blogger/) | Supported content API scope |
+| [Blogger API v3 reference](https://developers.google.com/blogger/docs/3.0/reference) | Resource types and operations |
 
-Blogger/Blogspot are used descriptively; this independent method is not endorsed by Google. Respect licenses, credits, account permissions and applicable rules. No full vendor theme or real user content bundled.
+The API reference documents posts, pages, comments and related resources. Do not infer that an API can edit theme XML merely because it can update post content.
+
+## 2. Format and language standards
+
+| Reference | Use |
+|---|---|
+| [XML 1.0 Fifth Edition](https://www.w3.org/TR/xml/) | Well-formedness, escaping, CDATA and entity rules |
+| [Namespaces in XML](https://www.w3.org/TR/REC-xml-names/) | Namespace identity and qualified names |
+| [RFC 4287: Atom Syndication Format](https://www.rfc-editor.org/rfc/rfc4287.html) | Atom feed and entry structure |
+| [WCAG 2.2](https://www.w3.org/TR/WCAG22/) | Accessibility criteria and conformance language |
+| [MDN CSS Cascade](https://developer.mozilla.org/en-US/docs/Web/CSS/Cascade) | Cascade order, specificity and inheritance |
+| [MDN CSS Custom Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) | Design tokens and scoped variables |
+| [MDN prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion) | Motion preference |
+| [Google Fonts CSS API](https://developers.google.com/fonts/docs/css2) | Font resource requests and loading |
+
+## 3. Source hierarchy
+
+When sources disagree:
+1. current official Blogger documentation governs the currently documented product UI and supported product behavior;
+2. the current live Blogger interface and observed operation govern what the current session actually exposes;
+3. the current theme export governs the serialized theme baseline;
+4. the current post editor/export governs the specific post body;
+5. standards govern XML, Atom, CSS and accessibility concepts within their scope;
+6. this module governs its own method, safety boundaries and evidence labels;
+7. old screenshots, community answers, historical notes and prior assistant summaries are contextual evidence only.
+
+Community posts can reveal real failure patterns but may be outdated, incomplete or unverified. Do not present them as official platform guarantees.
+
+## 4. Claim discipline
+
+Distinguish documented product behavior, direct observation, local static validation, synthetic test result, inference and recommendation. A successful XML parse does not prove Blogger acceptance. A successful Blogger save does not prove all routes render correctly. A contrast calculation does not certify full accessibility. A test fixture does not prove compatibility with an unknown theme generation.
+
+When a product page changes, update this source table and the affected method rather than silently carrying an old assumption forward.
+
+
+<!-- MOON-CORTEX-PUBLIC-STAMP -->
+
+---
+
+> 🌙 **Moon Cortex** · created by **Lua Helena Moon Martins Cardoso (Moon)** with AI-assisted coauthorial development by **Áurion** · [Licensing](https://github.com/luahelenammc/Moon-Cortex/blob/main/LICENSING.md) · [Moon Source bridge](https://github.com/luahelenammc/Moon-Source).
