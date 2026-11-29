@@ -106,15 +106,15 @@ Moon Source remains an optional method bridge for these modules, **not** the own
 
 ## What's public, and what isn't?
 
-This repository provides six documented domain modules, their portable packages, examples, integration guidance, and evidence-based limitations.
+This repository provides seven documented domain modules, their portable packages, examples, integration guidance, and evidence-based limitations.
 
 **User data stays under user control.** Do not commit personal records, credentials, identity images, or sensitive case information. Published examples are fictional; capability and performance claims require supporting evidence.
 
 | Publication state | Meaning |
 |---|---|
-| **Active public modules: 6** | The six modules in [Choose a module](#choose-a-module) have public entry points and individual ZIP packages. |
+| **Active public modules: 7** | The seven modules in [Choose a module](#choose-a-module) have public entry points and individual ZIP packages. |
 | **Public pre-release** | Methods, scope, evidence limits, and packaging remain open to responsible revision. |
-| **Module catalog** | [Module overview](PREVIEW.md) summarizes the six available systems and their entry points. |
+| **Module catalog** | [Module overview](PREVIEW.md) summarizes the seven available systems and their entry points. |
 | **Federation atlas** | [ECOSYSTEM.md](ECOSYSTEM.md) maps public architectures without making them dependencies; [Portuguese version](ECOSYSTEM.pt-BR.md). |
 | **Access and transport** | Direct public GitHub links are the default access route; one complete, module-specific ZIP per active module is the fallback, with no mandatory all-in-one package. |
 | **Structural grammar** | MSL 5.1-compatible Markdown-native public surfaces. |
@@ -125,7 +125,7 @@ Read the full [public boundary](PUBLIC_BOUNDARY.md) before reusing sensitive wor
 
 | Looking for… | Open |
 |---|---|
-| **The six modules and their files** | [modules/](modules/) |
+| **The seven modules and their files** | [modules/](modules/) |
 | **Portable downloads** | [downloads/](downloads/) |
 | **Overall architecture** | [ARCHITECTURE.md](ARCHITECTURE.md) |
 | **Map independent public architectures** | [Federation Atlas](ECOSYSTEM.md) · [Português (Brasil)](ECOSYSTEM.pt-BR.md) |

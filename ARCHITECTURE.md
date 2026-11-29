@@ -172,7 +172,7 @@ A public module defines methods and interface contracts. Personal financial data
 
 It establishes:
 
-- a multi-module public Cortex body with six demonstrated domain shapes;
+- a multi-module public Cortex body with seven demonstrated domain shapes;
 - a complete integrated Financial Living System portable;
 - a complete Social Support Navigation System portable;
 - a complete Probability Calibration System portable;
