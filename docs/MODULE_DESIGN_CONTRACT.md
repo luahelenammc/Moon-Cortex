@@ -173,6 +173,42 @@ This repository follows the **single shared [Cross-Source Mirror Sync Protocol](
 
 **Module authority stays here.** Moon Cortex owns each domain's operational semantics, public packaging, tests and public/privacy boundary. Moon Source provides an optional public mirroring method; each Cortex module retains its operational authority. Mirrors and external systems require separate authorization.
 
+## Methodological depth gate for every new module
+
+A module is not release-ready merely because it has a canonical entry, a set of filenames, and a ZIP. Each operational route must teach a capable practitioner how to act, decide, recover and verify in its actual domain. Before authoring, build a route-to-artifact matrix; before release, check every artifact against its declared role.
+
+For each operational document, include the applicable elements below with concrete, domain-specific content:
+
+1. **Purpose and boundary:** target situations, non-goals, authority and prerequisites.
+2. **Inputs and state:** source precedence, freshness, provenance, privacy, state owner and assumptions.
+3. **Procedure:** ordered steps, branch conditions, decision rules, expected intermediate artifacts and stop conditions.
+4. **Worked use:** at least one realistic synthetic case with input, reasoning path, output and limits.
+5. **Failure and recovery:** observable symptoms, competing explanations, diagnostic sequence, safe fallback and rollback where mutation is possible.
+6. **Quality and evidence:** acceptance criteria, coverage, validation commands or review protocol, and what the evidence does not prove.
+7. **Interoperability and limits:** external capability requirements, compatibility claims, human actions and known uncertainty.
+
+These are content obligations, not a demand to repeat seven headings in every file. A route may use tables, examples, state machines or prose, but a reader must be able to perform the method without repository archaeology or invented steps. Add examples, reference code, schemas and tests when they materially improve task use; do not pad files to satisfy a word count.
+
+### Route-to-artifact matrix
+
+Keep a matrix in the module's release checklist or completeness manifest:
+
+| Artifact role | Required contribution | Exemption rule |
+|---|---|---|
+| Canonical Director | First use, route selection, shared invariants, result/evidence states, boundaries and fallback | May be concise if it routes to complete operational references |
+| Operational guide | Concrete procedure, decisions, examples, failure handling and acceptance evidence for its route | No exemption from useful depth |
+| Example/casebook | Synthetic inputs, worked decisions, outputs, counterexamples and limits | May omit account-specific details; synthetic by default |
+| Reference implementation | Defined inputs/outputs, safety properties, error behavior and executable tests | Code density is not judged by prose length; behavioral tests required |
+| Schema/data contract | Typed structure, constraints and semantics, with valid/invalid fixtures where warranted | Machine-generated or schema files are excluded from prose-depth thresholds |
+| README/index/changelog | Human orientation, navigation or version history | Intentionally concise; must link to the canonical authority |
+| Generated package/manifest | Reproducible transport or integrity record | Excluded from editorial depth checks; must pass deterministic build/integrity checks |
+
+### Automated guard
+
+`python scripts/check_module_depth.py` checks the route matrix, required module sections, operational-document substance, placeholder language, broken local Markdown targets and README-to-canonical-entry routing. Its thresholds are a floor for detecting accidental stubs, not a quality score. The checker permits explicit, reasoned file-role exemptions and is paired with human review against this contract. CI runs it on every pull request touching module content, templates, the contract or the checker. A green structural check never proves domain correctness.
+
+Future module templates must include a copyable route matrix, domain-specific documentation outline and executable release checklist. Promotion fails if an operational route is only a short summary, if examples do not exercise decisions, or if test claims exceed their evidence.
+
 ## Promotion gate for a public module
 
 Before a new module is treated as public-ready, confirm that:
@@ -191,7 +227,7 @@ Before a new module is treated as public-ready, confirm that:
 - title and version are separated;
 - relevant validation and package checks pass.
 
-The contract is intentionally shared at the repository level, while each module remains free to earn a different internal morphology.
+The contract is intentionally shared at the repository level, while each module remains free to earn a different internal morphology. Use the [Applied Module Depth Checklist](../templates/MODULE_DEPTH_CHECKLIST.md) when creating or materially expanding a module.
 
 <!-- MOON-CORTEX-PUBLIC-STAMP -->
 

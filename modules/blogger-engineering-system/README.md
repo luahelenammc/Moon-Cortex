@@ -9,7 +9,8 @@
 
 - **Version:** 0.2.0-pre.1
 - **Status:** public pre-release; detailed operational method, synthetic regression corpus and read-only local audit
-- **Canonical operational authority:** [Blogger Director](BLOGGER_DIRECTOR.md)
+- **Canonical entry:** [Blogger Director](BLOGGER_DIRECTOR.md)
+- **Transport surface:** [Complete module ZIP](../../downloads/blogger-engineering-system.zip)
 - **Documentation:** CC BY 4.0; reference code: Apache 2.0
 - **Scope:** Blogger themes, XML, Blogger template tags, CSS, JavaScript, post HTML, archive protection, authorized browser execution and post-change verification.
 

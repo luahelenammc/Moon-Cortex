@@ -159,14 +159,14 @@
         {
           "type": "zip",
           "path": "downloads/blogger-engineering-system.zip",
-          "size_bytes": 43739,
-          "sha256": "e2bd41d558e1c12ce7f44832ac0f72773a12d6f97a755af2336edc8530564e65"
+          "size_bytes": 162901,
+          "sha256": "fc81ea0cb03c33a9f9cc72580dcae1721d184c3caacf9aae1334427f3f488e89"
         },
         {
           "type": "skill_zip",
           "path": "downloads/skills/moon-blogger-engineering.zip",
-          "size_bytes": 84962,
-          "sha256": "8e8b2d1d0cbacbf131a55a4f68510d9c69309c7463af7899b76b8c2913f31513"
+          "size_bytes": 210084,
+          "sha256": "4d3a9765b364f0ccf3f846a8e59654da677bb8d5d19f962be82a2f4ff48625a3"
         }
       ],
       "maintainer": "Lua Helena Moon Martins Cardoso (Moon)",
@@ -491,14 +491,14 @@
         {
           "type": "zip",
           "path": "downloads/blogger-engineering-system.zip",
-          "size_bytes": 43739,
-          "sha256": "e2bd41d558e1c12ce7f44832ac0f72773a12d6f97a755af2336edc8530564e65"
+          "size_bytes": 162901,
+          "sha256": "fc81ea0cb03c33a9f9cc72580dcae1721d184c3caacf9aae1334427f3f488e89"
         },
         {
           "type": "skill_zip",
           "path": "downloads/skills/moon-blogger-engineering.zip",
-          "size_bytes": 84962,
-          "sha256": "8e8b2d1d0cbacbf131a55a4f68510d9c69309c7463af7899b76b8c2913f31513"
+          "size_bytes": 210084,
+          "sha256": "4d3a9765b364f0ccf3f846a8e59654da677bb8d5d19f962be82a2f4ff48625a3"
         }
       ],
       "maintainer": "Lua Helena Moon Martins Cardoso (Moon)",
