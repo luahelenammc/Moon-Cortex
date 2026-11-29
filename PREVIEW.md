@@ -3,7 +3,7 @@
 
 # Moon Cortex · Available Modules
 
-Choose one of the five current domain systems below. **Plan A:** give its public GitHub module or canonical-entry URL to an AI with browsing/repository access. **Plan B:** use the module's ZIP when direct retrieval is unavailable. Each module has a dedicated operative entry.
+Choose one of the six current domain systems below. **Plan A:** give its public GitHub module or canonical-entry URL to an AI with browsing/repository access. **Plan B:** use the module's ZIP when direct retrieval is unavailable. Each module has a dedicated operative entry.
 
 [How to use a module with an AI](docs/USE_WITH_AI.md)
 
@@ -39,6 +39,12 @@ An AI-assisted music system with two independent primary engines. **Taste Cartog
 
 **Status:** public pre-release · [open the canonical entry](modules/moon-music-engine/MUSIC_DIRECTOR.md#first-use) · [download the complete portable (.zip)](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/moon-music-engine.zip?download=1)
 
+### Moon Movie Taste Engine
+
+A viewer-owned taste and narrative system for films and series: conditional discovery, qualitative fit forecasting, critical lenses, spoiler-bounded investigation and watchlist organization.
+
+**Status:** public pre-release · [open the canonical entry](modules/moon-movie-taste-engine/MOVIE_DIRECTOR.md#first-use) · [download the complete portable (.zip)](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/moon-movie-taste-engine.zip?download=1)
+
 ## Choosing a module
 
 | Need | Start with |
@@ -48,6 +54,7 @@ An AI-assisted music system with two independent primary engines. **Taste Cartog
 | Bounded forecasts, evidence quality and uncertainty | [Probability Calibration System](modules/probability-calibration-system/README.md) |
 | Visual direction, image editing and image QA | [Moon Image Cortex](modules/moon-image-cortex/README.md) |
 | Songwriting, lyric protection, music prompts and generator repair | [Moon Music Engine](modules/moon-music-engine/README.md) |
+| Cinematic taste, discovery, criticism and spoiler-safe story tracking | [Moon Movie Taste Engine](modules/moon-movie-taste-engine/README.md) |
 
 For privacy, permitted use, and claim boundaries, see [Data protection and evidence](PUBLIC_BOUNDARY.md).
 

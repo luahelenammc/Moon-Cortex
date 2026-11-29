@@ -30,6 +30,7 @@ You don't need to understand the architecture first. Start with what you want to
 | **I need to reason about an uncertain outcome** without confusing a hunch, evidence, confidence, and probability. | 📊 **[Probability Calibration System](modules/probability-calibration-system/README.md)** | A bounded forecast and update conditions; quantitative estimates only when the evidence and method justify them. | [First use](modules/probability-calibration-system/PROBABILITY_CALIBRATOR.md#first-use) · [ZIP](downloads/probability-calibration-system.zip) |
 | **I want to create, edit, or assess an image**, work from aesthetic references, or choose a distinct visual language. | 🎨 **[Moon Image Cortex](modules/moon-image-cortex/README.md)** | A visual brief, direction sheet, edit instruction, renderer handoff, or evidence-bounded QA report. | [First use](modules/moon-image-cortex/VISUAL_DIRECTOR.md#first-use) · [ZIP](downloads/moon-image-cortex.zip) |
 | **I want to map my musical taste**, discover new music, or create original songs from my taste or real references. | 🎼 **[Moon Music Engine](modules/moon-music-engine/README.md)** | User-owned taste cartography, ethical reference distillation, original music prompts, protected lyrics and generator repair. | [First use](modules/moon-music-engine/MUSIC_DIRECTOR.md#first-use) · [ZIP](downloads/moon-music-engine.zip) |
+| **I want to discover films or series**, understand my taste, follow a story without spoilers, or organize viewing. | 🎬 **[Moon Movie Taste Engine](modules/moon-movie-taste-engine/README.md)** | Conditional taste cartography, personalized discovery, qualitative forecasts, criticism, narrative investigation and watchlist state. | [First use](modules/moon-movie-taste-engine/MOVIE_DIRECTOR.md#first-use) · [ZIP](downloads/moon-movie-taste-engine.zip) |
 
 **Each module is independently usable.** Give its public GitHub module or canonical-entry URL to an AI with web/repository access (Plan A). Its README explains the field, and the **canonical entry** governs operative first use. If that AI cannot retrieve the required files, provide the module's ZIP instead (Plan B). There is no mandatory repository-wide installation or universal Cortex package.
 
@@ -39,7 +40,7 @@ Each module also offers an optional [installable skill ZIP](downloads/skills/), 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/cortex-map-dark.svg">
-  <img src="assets/readme/cortex-map-light.svg" alt="A real need leads to one of five Moon Cortex systems: finance, social support navigation, probability calibration, image direction, or music creation. Each produces a user-controlled local result.">
+  <img src="assets/readme/cortex-map-light.svg" alt="A real need leads to one of six Moon Cortex systems: finance, social support navigation, probability calibration, image direction, music creation, or cinematic taste. Each produces a user-controlled local result.">
 </picture>
 
 ## What makes it a Cortex system?
@@ -59,6 +60,7 @@ That shared movement can yield very different systems:
 | **Calibration method** · Probability | An estimate needs a defined outcome, evidence, provenance, uncertainty, and revision criteria. Sometimes a qualitative answer is the correct result. |
 | **Visual direction system** · Images | A visual goal requires choosing a medium, composition, reference role, specialist method, and QA. Actual image rendering depends on an external tool. |
 | **Taste + music direction system** · Audio | A listener may own a corrigible conditional Taste State, explore affinities, distill real references and selectively inform original songs; actual audio rendering depends on an external generator. |
+| **Taste + narrative system** · Moving images | A viewer may map conditional taste, discover and evaluate works, investigate stories within a spoiler horizon and maintain a private viewing state. |
 
 The architecture provides a common discipline, **not a requirement that every module copy the same file tree, data model, workflow, or runtime**.
 
@@ -92,7 +94,7 @@ These are related, but they do different jobs.
 | Layer | Responsibility |
 |---|---|
 | **Moon Cortex atlas** | A **discovery and interoperability layer**: it maps public relationships and checks only registered cross-repository routes. |
-| **Moon-Cortex repository** | The **applied-system body**: five domain modules with their own methods, entries, boundaries, tests and local outputs. |
+| **Moon-Cortex repository** | The **applied-system body**: six domain modules with their own methods, entries, boundaries, tests and local outputs. |
 | **[Moon Source](https://github.com/luahelenammc/Moon-Source)** | The **context-governance body**: source authority, freshness, provenance, transport, mutation and succession methods when intentionally applied. |
 | **[Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol)** | An independent, model-neutral method for routing execution across real capabilities. It has no required dependency on this repository. |
 | **[PRISMA](https://github.com/luahelenammc/PRISMA)** | Independent adaptive perspective and persona engine; [canonical method](https://github.com/luahelenammc/PRISMA/blob/main/PRISMA.md) and [public release candidate](https://github.com/luahelenammc/PRISMA/releases/tag/v0.1.0-rc.1). |
@@ -102,15 +104,15 @@ Moon Source remains an optional method bridge for these modules, **not** the own
 
 ## What's public, and what isn't?
 
-This repository provides five documented domain modules, their portable packages, examples, integration guidance, and evidence-based limitations.
+This repository provides six documented domain modules, their portable packages, examples, integration guidance, and evidence-based limitations.
 
 **User data stays under user control.** Do not commit personal records, credentials, identity images, or sensitive case information. Published examples are fictional; capability and performance claims require supporting evidence.
 
 | Publication state | Meaning |
 |---|---|
-| **Active public modules: 5** | The five modules in [Choose a module](#choose-a-module) have public entry points and individual ZIP packages. |
+| **Active public modules: 6** | The six modules in [Choose a module](#choose-a-module) have public entry points and individual ZIP packages. |
 | **Public pre-release** | Methods, scope, evidence limits, and packaging remain open to responsible revision. |
-| **Module catalog** | [Module overview](PREVIEW.md) summarizes the five available systems and their entry points. |
+| **Module catalog** | [Module overview](PREVIEW.md) summarizes the six available systems and their entry points. |
 | **Federation atlas** | [ECOSYSTEM.md](ECOSYSTEM.md) maps public architectures without making them dependencies; [Portuguese version](ECOSYSTEM.pt-BR.md). |
 | **Access and transport** | Direct public GitHub links are the default access route; one complete, module-specific ZIP per active module is the fallback, with no mandatory all-in-one package. |
 | **Structural grammar** | MSL 5.1-compatible Markdown-native public surfaces. |
@@ -121,7 +123,7 @@ Read the full [public boundary](PUBLIC_BOUNDARY.md) before reusing sensitive wor
 
 | Looking for… | Open |
 |---|---|
-| **The five modules and their files** | [modules/](modules/) |
+| **The six modules and their files** | [modules/](modules/) |
 | **Portable downloads** | [downloads/](downloads/) |
 | **Overall architecture** | [ARCHITECTURE.md](ARCHITECTURE.md) |
 | **Map independent public architectures** | [Federation Atlas](ECOSYSTEM.md) · [Português (Brasil)](ECOSYSTEM.pt-BR.md) |

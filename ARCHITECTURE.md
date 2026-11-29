@@ -8,12 +8,12 @@
 
 ## Federation atlas: discovery without ownership transfer
 
-The public **Moon-Cortex repository** remains the home of its five applied domain systems. **Moon Cortex** also provides a federative discovery surface in [ECOSYSTEM.md](ECOSYSTEM.md): a dated catalog, a relationship map and an opt-in contract for checking public routes between repositories. The atlas does not merge project bodies, install a common runtime or take authority over an indexed source.
+The public **Moon-Cortex repository** remains the home of its six applied domain systems. **Moon Cortex** also provides a federative discovery surface in [ECOSYSTEM.md](ECOSYSTEM.md): a dated catalog, a relationship map and an opt-in contract for checking public routes between repositories. The atlas does not merge project bodies, install a common runtime or take authority over an indexed source.
 
 | Architecture | Owns | Relationship to this repository |
 |---|---|---|
 | Moon Cortex atlas | Public catalog, relationship map and route-check contract | Maps this repository and independent public siblings; no control over their methods or releases. |
-| Moon-Cortex applied systems | Five domain-specific methods and packages | This repository's existing public body, with unchanged module paths and first-use routes. |
+| Moon-Cortex applied systems | Six domain-specific methods and packages | This repository's existing public body, with unchanged module paths and first-use routes. |
 | [Moon Source](https://github.com/luahelenammc/Moon-Source) | Context governance, source authority and succession methods | Optional bridge; [Source Operations](https://github.com/luahelenammc/Moon-Source/blob/main/docs/SOURCE_OPERATIONS.md) remains the authority for source succession. |
 | [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) | Model-neutral execution routing and its release set | Independent sibling. An atlas link does not create an AOP dependency. |
 | [PRISMA](https://github.com/luahelenammc/PRISMA) | Source-governed adaptive representation and perspectives | Independent public RC; [canonical entry](https://github.com/luahelenammc/PRISMA/blob/main/PRISMA.md); no transfer of local authority. |
@@ -31,7 +31,7 @@ flowchart TB
     C -. "catalogs; does not control" .-> P
 ```
 
-Dotted edges represent discovery, not imports or authority. The five applied modules described below remain distinct systems inside the **Moon-Cortex repository**; the atlas is a navigational layer around them, not a sixth module.
+Dotted edges represent discovery, not imports or authority. The six applied modules described below remain distinct systems inside the **Moon-Cortex repository**; the atlas is a navigational layer around them, not a seventh module.
 
 Within this repository, Moon Cortex publishes domain modules that help AI systems produce situated, user-owned capabilities. Each module documents its responsibilities, entry point, outputs and limits.
 
@@ -53,7 +53,7 @@ local operation, feedback and reconfiguration
 
 The loop is stable. Its internal morphology is not.
 
-## Five demonstrated module shapes
+## Six demonstrated module shapes
 
 ### Financial Living System
 
@@ -105,6 +105,8 @@ Moon Image Cortex adds a fourth shape: it reconstructs visual intent, selects on
 
 Moon Music Engine adds a fifth: it holds **two distinct primary engines**: Taste Cartographer for personal, conditional, user-owned musical taste mapping and discovery, and Reference-to-Feature Translator for ethical abstraction from real songs, artists and bands. A consent-based bridge can select the smallest relevant taste features for sonic direction, lyric conservation, prototyping and generation repair. Personal state stays outside the public module and actual audio synthesis remains external. Controlled sonic variation cannot override explicit authorial constraints.
 
+Moon Movie Taste Engine adds a sixth module: conditional taste cartography, discovery, subjective-fit forecasting, critical lenses, spoiler-bounded narrative investigation and watchlist management. Its distinct state authorities are viewer reception, viewing progress and narrative evidence. No personal profile or platform account is bundled.
+
 These differences are part of the design. The Financial Living System does not legislate a bootstrap shape for future modules, and the Social Support Navigation System does not need to imitate finance to belong in the Cortex. The Probability Calibration System does not make numerical output mandatory.
 
 ## Human entry and module design contract
@@ -137,6 +139,7 @@ The repository-level rules for new and materially revised modules are defined in
 | Probability Calibration System | Field-first estimation and update contract that keeps fit, evidence, probability and confidence distinct | A universal formula, unsupported numeric precision, predictive validity or professional authority |
 | Probability Calibrator | Target definition, evidence review, probability expression, confidence, freshness and update routing | A running predictive model, current data feed, user forecast log or the outcome itself |
 | Moon Music Engine | Independent taste-mapping and reference-distillation methods, user-owned Taste State format, opt-in profile-to-creation bridge, lyric sovereignty and prompts | Actual private listening data, generator accounts, copyrighted music rights, hidden profiling, synthesis engine or measured musical efficacy |
+| Moon Movie Taste Engine | Conditional taste, discovery, critical interpretation, spoiler-bounded evidence and viewer-owned watchlist contract | Personal viewing records, platform access, copyright rights, measured predictive accuracy or control of a story's canon |
 | Moon Source | Public context architecture and installation methods when deliberately consulted | Ownership of either Cortex module or perpetual runtime execution |
 | User-local state | Current facts, decisions, sources, records, choices and updates after local use | The public identity or claims of the Cortex modules |
 
@@ -145,7 +148,7 @@ The repository-level rules for new and materially revised modules are defined in
 These states must remain distinct:
 
 - **Transport:** each public module has its own canonical complete ZIP. There is no repository-wide multi-module portable yet.
-- **Entry:** each module chooses its own entry interface. Finance uses the Adaptive Finance Bootstrap; social support uses the Social Support Navigator; probability calibration uses the Probability Calibrator; visual work uses the Visual Director; music work uses the Music Director.
+- **Entry:** each module chooses its own entry interface. Finance uses the Adaptive Finance Bootstrap; social support uses the Social Support Navigator; probability calibration uses the Probability Calibrator; visual work uses the Visual Director; music work uses the Music Director; cinematic work uses the Movie Director.
 - **Installation:** a module may optionally consult current public Moon Source methods for context, authority, freshness and readback governance.
 - **Runtime:** the generated or organized user-local system should operate from its own authoritative sources. Routine use should not require hidden upstream memory.
 
@@ -167,12 +170,13 @@ A public module defines methods and interface contracts. Personal financial data
 
 It establishes:
 
-- a multi-module public Cortex body with five demonstrated domain shapes;
+- a multi-module public Cortex body with six demonstrated domain shapes;
 - a complete integrated Financial Living System portable;
 - a complete Social Support Navigation System portable;
 - a complete Probability Calibration System portable;
 - a complete Moon Image Cortex portable;
 - a complete Moon Music Engine portable;
+- a complete Moon Movie Taste Engine portable;
 - field-before-form and user-local sovereignty laws;
 - domain-specific entry and output contracts;
 - synthetic validation and explicit claim boundaries;
