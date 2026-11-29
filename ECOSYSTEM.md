@@ -7,7 +7,7 @@
 
 Moon Cortex has two distinct public surfaces. The **Moon-Cortex repository** continues to host seven applied domain systems. The **Moon Cortex atlas** maps how those systems relate to independent public architectures and checks cross-repository routes. The atlas does not move, copy, install or govern its siblings.
 
-[Português (Brasil)](ECOSYSTEM.pt-BR.md) · [Applied systems](README.md#choose-a-module) · [Architecture](ARCHITECTURE.md) · [Registry](registry/ecosystem.json) · [Compatibility contract](docs/CROSS_REPOSITORY_COMPATIBILITY.md)
+[Português (Brasil)](ECOSYSTEM.pt-BR.md) · [Applied systems](README.md#choose-a-module) · [Architecture](ARCHITECTURE.md) · [Registry](registry/ecosystem.json) · [Compatibility contract](docs/CROSS_REPOSITORY_COMPATIBILITY.md) · [Personalized AI setup bootstrap](AI_ECOSYSTEM_BOOTSTRAP.md)
 
 ## Sister projects
 
