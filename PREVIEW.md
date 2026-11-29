@@ -3,7 +3,7 @@
 
 # Moon Cortex · Available Modules
 
-Choose one of the six current domain systems below. **Plan A:** give its public GitHub module or canonical-entry URL to an AI with browsing/repository access. **Plan B:** use the module's ZIP when direct retrieval is unavailable. Each module has a dedicated operative entry.
+Choose one of the seven current domain systems below. **Plan A:** give its public GitHub module or canonical-entry URL to an AI with browsing/repository access. **Plan B:** use the module's ZIP when direct retrieval is unavailable. Each module has a dedicated operative entry.
 
 [How to use a module with an AI](docs/USE_WITH_AI.md)
 
@@ -45,6 +45,12 @@ A viewer-owned taste and narrative system for films and series: conditional disc
 
 **Status:** public pre-release · [open the canonical entry](modules/moon-movie-taste-engine/MOVIE_DIRECTOR.md#first-use) · [download the complete portable (.zip)](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/moon-movie-taste-engine.zip?download=1)
 
+### Blogger Engineering System
+
+Maintain or modernize an existing Blogger / Blogspot publication with XML-aware patches, scoped design, authorized browser workflows, archive protection and rollback.
+
+**Status:** public pre-release · [open the canonical entry](modules/blogger-engineering-system/BLOGGER_DIRECTOR.md#first-use) · [download the complete portable (.zip)](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/blogger-engineering-system.zip?download=1)
+
 ## Choosing a module
 
 | Need | Start with |
@@ -55,6 +61,7 @@ A viewer-owned taste and narrative system for films and series: conditional disc
 | Visual direction, image editing and image QA | [Moon Image Cortex](modules/moon-image-cortex/README.md) |
 | Songwriting, lyric protection, music prompts and generator repair | [Moon Music Engine](modules/moon-music-engine/README.md) |
 | Cinematic taste, discovery, criticism and spoiler-safe story tracking | [Moon Movie Taste Engine](modules/moon-movie-taste-engine/README.md) |
+| Blogger themes, Blogspot layout, XML repair and rollback | [Blogger Engineering System](modules/blogger-engineering-system/README.md) |
 
 For privacy, permitted use, and claim boundaries, see [Data protection and evidence](PUBLIC_BOUNDARY.md).
 

@@ -31,6 +31,7 @@ You don't need to understand the architecture first. Start with what you want to
 | **I want to create, edit, or assess an image**, work from aesthetic references, or choose a distinct visual language. | 🎨 **[Moon Image Cortex](modules/moon-image-cortex/README.md)** | A visual brief, direction sheet, edit instruction, renderer handoff, or evidence-bounded QA report. | [First use](modules/moon-image-cortex/VISUAL_DIRECTOR.md#first-use) · [ZIP](downloads/moon-image-cortex.zip) |
 | **I want to map my musical taste**, discover new music, or create original songs from my taste or real references. | 🎼 **[Moon Music Engine](modules/moon-music-engine/README.md)** | User-owned taste cartography, ethical reference distillation, original music prompts, protected lyrics and generator repair. | [First use](modules/moon-music-engine/MUSIC_DIRECTOR.md#first-use) · [ZIP](downloads/moon-music-engine.zip) |
 | **I want to discover films or series**, understand my taste, follow a story without spoilers, or organize viewing. | 🎬 **[Moon Movie Taste Engine](modules/moon-movie-taste-engine/README.md)** | Conditional taste cartography, personalized discovery, qualitative forecasts, criticism, narrative investigation and watchlist state. | [First use](modules/moon-movie-taste-engine/MOVIE_DIRECTOR.md#first-use) · [ZIP](downloads/moon-movie-taste-engine.zip) |
+| **I want to maintain or redesign my Blogger / Blogspot site**, including XML themes, layout and legacy post formatting. | 🛠️ **[Blogger Engineering System](modules/blogger-engineering-system/README.md)** | Scoped theme or content changes, backups, authorized browser execution, regression checks and rollback. | [First use](modules/blogger-engineering-system/BLOGGER_DIRECTOR.md#first-use) · [ZIP](downloads/blogger-engineering-system.zip) |
 
 **Each module is independently usable.** Give its public GitHub module or canonical-entry URL to an AI with web/repository access (Plan A). Its README explains the field, and the **canonical entry** governs operative first use. If that AI cannot retrieve the required files, provide the module's ZIP instead (Plan B). There is no mandatory repository-wide installation or universal Cortex package.
 
@@ -40,7 +41,7 @@ Each module also offers an optional [installable skill ZIP](downloads/skills/), 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/cortex-map-dark.svg">
-  <img src="assets/readme/cortex-map-light.svg" alt="A real need leads to one of six Moon Cortex systems: finance, social support navigation, probability calibration, image direction, music creation, or cinematic taste. Each produces a user-controlled local result.">
+  <img src="assets/readme/cortex-map-light.svg" alt="A real need leads to one of seven Moon Cortex systems: finance, social support navigation, probability calibration, image direction, music creation, cinematic taste, or Blogger engineering. Each produces a user-controlled local result.">
 </picture>
 
 ## What makes it a Cortex system?
@@ -61,6 +62,7 @@ That shared movement can yield very different systems:
 | **Visual direction system** · Images | A visual goal requires choosing a medium, composition, reference role, specialist method, and QA. Actual image rendering depends on an external tool. |
 | **Taste + music direction system** · Audio | A listener may own a corrigible conditional Taste State, explore affinities, distill real references and selectively inform original songs; actual audio rendering depends on an external generator. |
 | **Taste + narrative system** · Moving images | A viewer may map conditional taste, discover and evaluate works, investigate stories within a spoiler horizon and maintain a private viewing state. |
+| **Legacy web engineering system** · Blogger | A live publication needs source identity, XML-aware changes, legacy component compatibility, authorized deployment and verified rollback. |
 
 The architecture provides a common discipline, **not a requirement that every module copy the same file tree, data model, workflow, or runtime**.
 
@@ -94,7 +96,7 @@ These are related, but they do different jobs.
 | Layer | Responsibility |
 |---|---|
 | **Moon Cortex atlas** | A **discovery and interoperability layer**: it maps public relationships and checks only registered cross-repository routes. |
-| **Moon-Cortex repository** | The **applied-system body**: six domain modules with their own methods, entries, boundaries, tests and local outputs. |
+| **Moon-Cortex repository** | The **applied-system body**: seven domain modules with their own methods, entries, boundaries, tests and local outputs. |
 | **[Moon Source](https://github.com/luahelenammc/Moon-Source)** | The **context-governance body**: source authority, freshness, provenance, transport, mutation and succession methods when intentionally applied. |
 | **[Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol)** | An independent, model-neutral method for routing execution across real capabilities. It has no required dependency on this repository. |
 | **[PRISMA](https://github.com/luahelenammc/PRISMA)** | Independent adaptive perspective and persona engine; [canonical method](https://github.com/luahelenammc/PRISMA/blob/main/PRISMA.md) and [public release candidate](https://github.com/luahelenammc/PRISMA/releases/tag/v0.1.0-rc.1). |
