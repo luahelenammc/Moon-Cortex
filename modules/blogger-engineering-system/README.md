@@ -1,7 +1,6 @@
 <!-- SPDX-FileCopyrightText: 2026 Lua Helena Moon Martins Cardoso (Moon) -->
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
-
 # Blogger Engineering System
 
 **Preserve, repair and modernize an existing Blogger / Blogspot publication with AI.** This module treats a blog as a living publication with an archive, a template language, page-specific rendering paths, editorial conventions, interaction behavior and an owner-controlled administrative surface. It is not a generic HTML theme generator.
@@ -30,8 +29,10 @@
 | Decide whether a result is genuinely complete | [QA and regression](docs/QA_AND_REGRESSION.md) | Coverage ledger, tests, observed results and unresolved gaps |
 | Understand failures without inventing their cause | [Failure and recovery](docs/FAILURE_MODES_AND_RECOVERY.md) | Failure classification and next safe action |
 | Define a bounded production change | [Change-set contract](docs/CHANGE_SET_SCHEMA.md) | Machine-readable scope, authorization, invariants and rollback |
+| Protect owner data and review third-party code | [Security and provenance](docs/SECURITY_PRIVACY_AND_PROVENANCE.md) | Data-minimization and least-privilege controls |
+| Assess template and product drift | [Compatibility and limits](docs/COMPATIBILITY_AND_LIMITS.md) | Explicit compatibility scope and claim ceiling |
 
-The [synthetic casebook](examples/SYNTHETIC_CASES.md) demonstrates the method. The [offline audit helper](reference/README.md) inspects local XML without connecting to or changing Blogger.
+The [synthetic casebook](examples/SYNTHETIC_CASES.md) demonstrates the method. The [offline audit helper](reference/README.md) inspects local XML without connecting to or changing Blogger. The [technical references](docs/REFERENCES.md) identify the official product and standards sources.
 
 ## What makes this different
 
