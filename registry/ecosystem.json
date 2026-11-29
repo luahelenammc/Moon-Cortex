@@ -147,14 +147,14 @@
         {
           "type": "zip",
           "path": "downloads/moon-movie-taste-engine.zip",
-          "size_bytes": 36449,
-          "sha256": "9635034e4dfc5b982e3f61ce347d6af910f2609454f7afb4b3a437714ea99f81"
+          "size_bytes": 146812,
+          "sha256": "ce73e66f6c5c91f7bac461ad28ac59e05e9cf13c897724f6f03bad1740f14381"
         },
         {
           "type": "skill_zip",
           "path": "downloads/skills/moon-movie-taste-engine.zip",
-          "size_bytes": 77686,
-          "sha256": "b9f2e4d3f5c9ef7a9ed6e89efb69750cdb4ceb0a56cdce96f0dc5c8e52037a50"
+          "size_bytes": 188543,
+          "sha256": "2af498f71509dd8fafb35bdcbc48b5cc8968f88716fbe1694f05a217631b2c63"
         }
       ],
       "maintainer": "Lua Helena Moon Martins Cardoso (Moon)",
@@ -442,14 +442,14 @@
         {
           "type": "zip",
           "path": "downloads/moon-movie-taste-engine.zip",
-          "size_bytes": 36449,
-          "sha256": "9635034e4dfc5b982e3f61ce347d6af910f2609454f7afb4b3a437714ea99f81"
+          "size_bytes": 146812,
+          "sha256": "ce73e66f6c5c91f7bac461ad28ac59e05e9cf13c897724f6f03bad1740f14381"
         },
         {
           "type": "skill_zip",
           "path": "downloads/skills/moon-movie-taste-engine.zip",
-          "size_bytes": 77686,
-          "sha256": "b9f2e4d3f5c9ef7a9ed6e89efb69750cdb4ceb0a56cdce96f0dc5c8e52037a50"
+          "size_bytes": 188543,
+          "sha256": "2af498f71509dd8fafb35bdcbc48b5cc8968f88716fbe1694f05a217631b2c63"
         }
       ],
       "maintainer": "Lua Helena Moon Martins Cardoso (Moon)",

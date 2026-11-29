@@ -17,6 +17,11 @@
 
 ## Unreleased
 
+### Moon Movie Taste Engine deep methodology — 2026-11-29
+
+- Expanded six engines and shared method library, including contrastive calibration, temporal taste, critical lenses, orphan-effect investigation, causal/temporal modeling, import reconciliation and loss-aware interface patterns.
+- Added richer state and behavioral acceptance contracts, with synthetic examples and selective routing; preserved public/private boundaries and rebuilt portable and skill distributions.
+
 ### Moon Movie Taste Engine — 2026-11-29
 
 - Added the sixth independently usable applied module: taste mapping, discovery, qualitative fit forecasts, critical interpretation, spoiler-bounded narrative investigation and watchlist management.
