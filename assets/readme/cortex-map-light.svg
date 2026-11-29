@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1672" role="img" aria-labelledby="title desc">
   <title id="title">Moon Cortex domain map</title>
-  <desc id="desc">Start with a real need and choose one of seven independent systems: finance, social support navigation, probability calibration, image direction, music creation, cinematic taste, or Blogger engineering. Each produces a user-controlled local result.</desc>
+  <desc id="desc">Start with a real need and choose one of seven independent systems: finance, social support navigation, probability calibration, image direction, music creation, cinematic taste, or Blogger conception and engineering. Each produces a user-controlled local result.</desc>
   <rect width="960" height="1672" rx="36" fill="#f8f6fc"/>
   <text x="58" y="86" fill="#261b3b" font-family="system-ui, sans-serif" font-size="38" font-weight="750">Start with the situation</text>
   <text x="60" y="128" fill="#516721" font-family="system-ui, sans-serif" font-size="21">Choose the domain that owns the problem. Keep the result in your context.</text>
@@ -64,8 +64,8 @@
       <rect x="136" y="0" width="766" height="136" rx="22" fill="#fff" stroke="#e4d0b7" stroke-width="2"/>
       <rect x="136" y="0" width="10" height="136" rx="5" fill="#b87925"/>
       <circle cx="190" cy="68" r="23" fill="#fbead7"/><path d="M183 57l-10 11 10 11m14-22 10 11-10 11m-5-27-5 32" fill="none" stroke="#b87925" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="232" y="57" fill="#281c3d" font-size="27" font-weight="750">Blogger engineering</text>
-      <text x="232" y="92" fill="#514961" font-size="19">XML · editorial layout · verified changes · recovery</text>
+      <text x="232" y="57" fill="#281c3d" font-size="27" font-weight="750">Blog conception + engineering</text>
+      <text x="232" y="92" fill="#514961" font-size="19">Purpose · theme discovery · adaptation · recovery</text>
     </g>
   </g>
   <rect x="58" y="1544" width="844" height="76" rx="20" fill="#261b3b"/>

@@ -7,8 +7,8 @@
     {
       "path": "downloads/blogger-engineering-system.zip",
       "format": "zip",
-      "size_bytes": 162901,
-      "sha256": "fc81ea0cb03c33a9f9cc72580dcae1721d184c3caacf9aae1334427f3f488e89"
+      "size_bytes": 207365,
+      "sha256": "47b3bd31af18f60ea83074bbf5dd5f1e0aba0fc51cc8fbfb73d8a9611a9596a0"
     },
     {
       "path": "downloads/financial-living-system.zip",
@@ -43,8 +43,8 @@
     {
       "path": "downloads/skills/moon-blogger-engineering.zip",
       "format": "zip",
-      "size_bytes": 210084,
-      "sha256": "4d3a9765b364f0ccf3f846a8e59654da677bb8d5d19f962be82a2f4ff48625a3"
+      "size_bytes": 255655,
+      "sha256": "eb50a850771409d9df6a30d60ee8c4467b35d8e6b383baf3a032cf7d6bc21e21"
     },
     {
       "path": "downloads/skills/moon-financial-living-system.zip",

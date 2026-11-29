@@ -107,7 +107,7 @@ Moon Music Engine adds a fifth: it holds **two distinct primary engines**: Taste
 
 Moon Movie Taste Engine adds a sixth module: conditional taste cartography, discovery, subjective-fit forecasting, critical lenses, spoiler-bounded narrative investigation and watchlist management. Its distinct state authorities are viewer reception, viewing progress and narrative evidence. No personal profile or platform account is bundled.
 
-Blogger Engineering System adds a seventh domain: preserving and improving existing Blogger sites through a source-aware, reversible XML/CSS/HTML/JS workflow. It separates archive, live template, post body and rendered state, and uses authorized browser adapters only when present. The optional offline audit helper checks selected structural invariants; it does not deploy or prove rendering.
+Blogger Engineering System adds a seventh domain with two connected dimensions: user-led blog conception and source-aware Blogger engineering. Its creation route clarifies purpose and editorial shape, then searches for a suitable lawful existing theme to adapt before proposing a build from zero. Its maintenance route preserves archives and makes reversible XML/CSS/HTML/JS changes; the optional offline audit does not deploy or prove rendering.
 
 These differences are part of the design. The Financial Living System does not legislate a bootstrap shape for future modules, and the Social Support Navigation System does not need to imitate finance to belong in the Cortex. The Probability Calibration System does not make numerical output mandatory.
 

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/luahelenammc/Moon-Cortex/blob/main/modules/blogger-engineering-system/schemas/template-assessment.schema.json",
+  "title": "Private Blogger Template Candidate Assessment",
+  "description": "Local provenance, rights, technical and fit assessment for third-party Blogger theme candidates.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "candidate_name", "discovered_at", "source_url", "license_review", "technical_gate", "fit", "decision"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "candidate_name": {"type": "string", "minLength": 1},
+    "creator": {"type": ["string", "null"]},
+    "version": {"type": ["string", "null"]},
+    "discovered_at": {"type": "string", "format": "date"},
+    "source_url": {"type": "string", "format": "uri"},
+    "official_download_url": {"type": ["string", "null"], "format": "uri"},
+    "demo_url": {"type": ["string", "null"], "format": "uri"},
+    "license_url": {"type": ["string", "null"], "format": "uri"},
+    "license_review": {"enum": ["not_reviewed", "clear_for_intended_use", "unclear", "not_permitted"]},
+    "attribution_required": {"type": ["boolean", "null"]},
+    "modification_permitted": {"type": ["boolean", "null"]},
+    "commercial_use_permitted": {"type": ["boolean", "null"]},
+    "bundled_assets_reviewed": {"type": "boolean"},
+    "file_sha256": {"type": ["string", "null"], "pattern": "^[a-fA-F0-9]{64}$"},
+    "technical_gate": {"type": "object", "additionalProperties": false, "required": ["blogger_template_confirmed", "xml_well_formed", "scripts_reviewed", "external_dependencies_reviewed", "blocking_findings"], "properties": {"blogger_template_confirmed": {"type": ["boolean", "null"]}, "xml_well_formed": {"type": ["boolean", "null"]}, "scripts_reviewed": {"type": "boolean"}, "external_dependencies_reviewed": {"type": "boolean"}, "blocking_findings": {"type": "array", "items": {"type": "string"}}}},
+    "fit": {"type": "object", "additionalProperties": false, "required": ["purpose", "editorial", "navigation", "visual", "accessibility_mobile", "maintenance"], "properties": {"purpose": {"$ref": "#/$defs/fitRating"}, "editorial": {"$ref": "#/$defs/fitRating"}, "navigation": {"$ref": "#/$defs/fitRating"}, "visual": {"$ref": "#/$defs/fitRating"}, "accessibility_mobile": {"$ref": "#/$defs/fitRating"}, "maintenance": {"$ref": "#/$defs/fitRating"}}},
+    "adaptation_plan": {"type": "array", "items": {"type": "string"}},
+    "unknowns": {"type": "array", "items": {"type": "string"}},
+    "decision": {"enum": ["shortlist", "selected", "reject", "defer"]},
+    "decision_rationale": {"type": "string"}
+  },
+  "$defs": {"fitRating": {"oneOf": [{"type": "integer", "minimum": 1, "maximum": 5}, {"const": "unknown"}]}}
+}

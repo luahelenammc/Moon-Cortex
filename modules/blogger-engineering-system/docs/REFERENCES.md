@@ -9,9 +9,9 @@ This module is an independent method. Product behavior, UI labels and supported 
 
 | Reference | Governing subject |
 |---|---|
-| [Back up or import your blog](https://support.google.com/blogger/answer/41387?hl=en) | Separate content backup and theme backup; Takeout feed.atom import; auto-publish option |
+| [Back up or import your blog](https://support.google.com/blogger/answer/41387?hl=en) | Distinguishes content backup from theme backup; use current UI for restore/import steps |
 | [Change the design of your blog](https://support.google.com/blogger/answer/176245?hl=en) | Layout gadgets, Theme → Edit HTML and custom CSS routes |
-| [Use themes to change how your blog looks](https://support.google.com/blogger/answer/1227173?hl=en) | Theme selection, customization, fonts and colors |
+| [Use themes to change how your blog looks](https://support.google.com/blogger/answer/1227173?hl=en) | Theme selection, customization, fonts and colors; theme backup download |
 | [Page elements tags for layouts](https://support.google.com/blogger/answer/46888?hl=en) | Section and widget structure, IDs and settings |
 | [Widget tags for layouts](https://support.google.com/blogger/answer/46995?hl=en) | Includables, includes, loops, conditions, expressions and evaluated expressions |
 | [Layouts data tags](https://support.google.com/blogger/answer/47270?hl=en) | Available data by widget and page context |
@@ -20,7 +20,11 @@ This module is an independent method. Product behavior, UI labels and supported 
 
 The API reference documents posts, pages, comments and related resources. Do not infer that an API can edit theme XML merely because it can update post content.
 
-## 2. Format and language standards
+## 2. Search and third-party theme provenance
+
+Blogger Help documents the platform theme selection/customization and backup surfaces, but search-result ranking and third-party availability do not establish quality or permission. For each third-party candidate, consult the original creator's current product page, license, attribution terms, dependency list and update history. This module does not endorse a vendor or maintain a permanent approved-template list.
+
+## 3. Format and language standards
 
 | Reference | Use |
 |---|---|
@@ -33,7 +37,7 @@ The API reference documents posts, pages, comments and related resources. Do not
 | [MDN prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion) | Motion preference |
 | [Google Fonts CSS API](https://developers.google.com/fonts/docs/css2) | Font resource requests and loading |
 
-## 3. Source hierarchy
+## 4. Source hierarchy
 
 When sources disagree:
 1. current official Blogger documentation governs the currently documented product UI and supported product behavior;
@@ -46,7 +50,7 @@ When sources disagree:
 
 Community posts can reveal real failure patterns but may be outdated, incomplete or unverified. Do not present them as official platform guarantees.
 
-## 4. Claim discipline
+## 5. Claim discipline
 
 Distinguish documented product behavior, direct observation, local static validation, synthetic test result, inference and recommendation. A successful XML parse does not prove Blogger acceptance. A successful Blogger save does not prove all routes render correctly. A contrast calculation does not certify full accessibility. A test fixture does not prove compatibility with an unknown theme generation.
 

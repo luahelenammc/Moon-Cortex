@@ -19,8 +19,13 @@
 
 ### Blogger Engineering System — 2026-11-29
 
-- Added the seventh applied module: XML theme engineering, archive separation, editorial compatibility, authorized browser execution, conservative post migration and evidence-bounded QA.
+- Added the seventh applied module: Blogger / Blogspot engineering, XML-aware theme preservation, authorized browser execution, conservative post migration and evidence-bounded QA.
 - Added an offline structural audit helper, synthetic acceptance fixtures and independent portable and skill distributions. No automatic platform access or hosted service is claimed.
+
+### Blogger Engineering System 0.3.0-pre.1 — 2026-11-29
+
+- Added a distinct conception dimension: purpose, editorial form, audience relation, privacy boundaries, maintenance capacity and user-defined success.
+- Added discovery-first creation: find and assess existing Blogger themes, verify license/provenance and technical safety, then adapt a separate donor copy before considering original construction.
 
 ### Moon Movie Taste Engine deep methodology — 2026-11-29
 

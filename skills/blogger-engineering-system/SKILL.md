@@ -1,6 +1,6 @@
 ---
 name: moon-blogger-engineering
-description: Inspect, repair, modernize, preserve or restore Blogger and Blogspot sites. Use for Blogger XML themes, widget and data-tag logic, CSS cascade, index/permalink mismatches, post HTML migration, typography, article color systems, animation preservation, backups, authenticated browser workflows, QA and rollback. No automatic account access or publication.
+description: Inspect, repair, modernize, preserve or restore Blogger and Blogspot sites. Use for conceiving, creating, redesigning or maintaining Blogger/Blogspot publications; clarifying a blog’s purpose and audience relationship; discovering suitable existing Blogger themes; reviewing provenance, licenses and code; adapting XML themes; widget/data-tag logic; CSS cascade; post migration; backups, browser workflows, QA and rollback. No automatic account access or publication.
 ---
 
 # Blogger Engineering System
@@ -9,7 +9,7 @@ Read the canonical entry, references/BLOGGER_DIRECTOR.md, first. Load relevant r
 
 ## Operating mandate
 
-Maintain the owner's existing publication. Preserve content, identity, widgets, URLs, settings, credits and visual language outside the authorized scope. Prefer the smallest reversible patch. Distinguish a proposed candidate from an applied and verified change.
+For creation, clarify purpose only as much as needed, then search for a lawful, technically suitable existing Blogger theme and adapt a separate copy. Start from zero only when discovery reveals a hard unmet requirement or the user explicitly chooses it. For maintenance, preserve the owner's existing publication, including content, identity, widgets, URLs, settings, credits and visual language outside the authorized scope. Prefer the smallest reversible patch. Distinguish a proposed candidate from an applied and verified change.
 
 This skill does not create a browser, authenticate an account, grant permissions, bypass platform restrictions or guarantee compatibility with an unknown Blogger theme.
 
@@ -34,6 +34,9 @@ Theme backup and content backup are separate. A feed is not automatically a comp
 
 ## Routing
 
+- Blog purpose, audience relation, editorial shape, privacy boundaries or concept brief: references/docs/BLOG_PURPOSE_AND_CONCEPT.md.
+- New-blog theme search, candidate license/provenance, XML/script review, shortlist and adaptation plan: references/docs/TEMPLATE_DISCOVERY_AND_ADAPTATION.md.
+- Worked synthetic creation choices: references/examples/SYNTHETIC_CREATION_CASES.md.
 - Archive identity, freshness and recovery: references/docs/ARCHIVE_AND_IDENTITY.md.
 - XML namespaces, sections, widgets, includables, data expressions, CDATA and structural patching: references/docs/THEME_ENGINEERING.md.
 - Computed styles, specificity, inheritance and CSS diagnosis: references/docs/CSS_CASCADE_AND_RENDERED_DOM.md.
@@ -51,7 +54,7 @@ Theme backup and content backup are separate. A feed is not automatically a comp
 
 ## Theme engineering rules
 
-Inspect the actual template generation. Preserve namespace URIs, section/widget IDs, widget type/settings, includable IDs, include call sites, data expressions and conditional page branches. Do not remove repeated post-body expressions without tracing their call paths. Use namespace-aware XML parsing for inspection and bounded patches for mutation. Avoid whole-document parse-and-reserialize when it may alter comments, CDATA, prefixes or whitespace.
+Inspect the actual template generation. For third-party themes, retain the untouched donor, record source/version/hash/license/credits and review bundled assets separately. Never strip required attribution or treat “free” or search rank as permission. Preserve namespace URIs, section/widget IDs, widget type/settings, includable IDs, include call sites, data expressions and conditional page branches. Do not remove repeated post-body expressions without tracing their call paths. Use namespace-aware XML parsing for inspection and bounded patches for mutation. Avoid whole-document parse-and-reserialize when it may alter comments, CDATA, prefixes or whitespace.
 
 A section is a layout container; a widget is a configurable page element; includables are named fragments; includes invoke those fragments with optional data and conditions. Check that include targets resolve within the correct widget. Preserve widget identity.
 
@@ -87,4 +90,4 @@ The bundled reference/audit_theme.py is read-only and uses Python's standard lib
 
 ## Privacy and publication
 
-Keep blog identifiers, account metadata, unpublished content, exports, post bodies, screenshots, cookies and populated execution ledgers private. Public examples must be synthetic. Preserve third-party template licenses and credits. Treat external scripts and widgets as untrusted code.
+Keep concept briefs, search histories, blog identifiers, account metadata, unpublished content, exports, post bodies, screenshots, cookies and populated execution ledgers private. Public examples must be synthetic. Preserve third-party template licenses and credits. Treat external scripts and widgets as untrusted code.
