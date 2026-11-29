@@ -205,7 +205,7 @@ def validate_ecosystem(data: Any, root: Path = ROOT) -> list[str]:
                     errors.append(f"{ident}: {field} references unknown project id {target!r}")
     required_modules = {
         "financial-living-system", "social-support-navigation-system", "probability-calibration-system",
-        "moon-image-cortex", "moon-music-engine",
+        "moon-image-cortex", "moon-music-engine", "moon-movie-taste-engine",
     }
     missing_modules = required_modules - ids.keys()
     if missing_modules:

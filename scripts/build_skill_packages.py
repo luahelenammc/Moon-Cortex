@@ -16,6 +16,7 @@ MODULES = {
     'probability-calibration-system': 'moon-probability-calibration',
     'moon-image-cortex': 'moon-image-cortex',
     'moon-music-engine': 'moon-music-engine',
+    'moon-movie-taste-engine': 'moon-movie-taste-engine',
 }
 
 def portable_markdown(source: Path, module_dir: Path) -> bytes:
@@ -73,7 +74,7 @@ def payload(module: str, name: str) -> dict[str, bytes]:
 def build(module: str, name: str) -> bytes:
     out = io.BytesIO()
     with zipfile.ZipFile(out, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
-        compression = zipfile.ZIP_STORED if module == 'moon-music-engine' else zipfile.ZIP_DEFLATED
+        compression = zipfile.ZIP_STORED if module in {'moon-music-engine', 'moon-movie-taste-engine'} else zipfile.ZIP_DEFLATED
         for path, data in sorted(payload(module, name).items()):
             info = zipfile.ZipInfo(path, (2026, 1, 1, 0, 0, 0))
             info.compress_type = compression
