@@ -1,15 +1,15 @@
 <!-- SPDX-FileCopyrightText: 2026 Lua Helena Moon Martins Cardoso (Moon) -->
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1320" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1496" role="img" aria-labelledby="title desc">
   <title id="title">Moon Cortex domain map</title>
-  <desc id="desc">Start with a real need and choose one of five independent systems: finance, social support navigation, probability calibration, image direction, or music creation. Each produces a user-controlled local result.</desc>
-  <rect width="960" height="1320" rx="36" fill="#17131f"/>
+  <desc id="desc">Start with a real need and choose one of six independent systems: finance, social support navigation, probability calibration, image direction, music creation, or cinematic taste. Each produces a user-controlled local result.</desc>
+  <rect width="960" height="1496" rx="36" fill="#17131f"/>
   <text x="58" y="86" fill="#f4efff" font-family="system-ui, sans-serif" font-size="38" font-weight="750">Start with the situation</text>
   <text x="60" y="128" fill="#c5bbd5" font-family="system-ui, sans-serif" font-size="21">Choose the domain that owns the problem. Keep the result in your context.</text>
   <rect x="58" y="166" width="844" height="82" rx="22" fill="#352744" stroke="#655080" stroke-width="2"/>
   <circle cx="102" cy="207" r="17" fill="#c6a8ff"/>
   <text x="140" y="216" fill="#f4efff" font-family="system-ui, sans-serif" font-size="26" font-weight="700">A real need, source or creative goal</text>
-  <path d="M102 248v120h34m-34 0v176h34m-34 0v176h34m-34 0v176h34m-34 0v176h34" fill="none" stroke="#9d86bd" stroke-width="4" stroke-linecap="round"/>
+  <path d="M102 248v120h34m-34 0v176h34m-34 0v176h34m-34 0v176h34m-34 0v176h34m-34 0v176h34" fill="none" stroke="#9d86bd" stroke-width="4" stroke-linecap="round"/>
   <g font-family="system-ui, sans-serif">
     <g transform="translate(0 300)">
       <circle cx="102" cy="68" r="10" fill="#c6a8ff"/>
@@ -41,7 +41,15 @@
       <circle cx="190" cy="68" r="23" fill="#293448"/><path d="M196 47v31a8 8 0 1 1-5-7V54l16-4v22a8 8 0 1 1-5-7V45z" fill="#c4d8fb"/>
       <text x="232" y="57" fill="#f4efff" font-size="27" font-weight="750">Music creation</text><text x="232" y="92" fill="#c5bbd5" font-size="19">Taste mapping · ethical references · original direction</text>
     </g>
+    <g transform="translate(0 1180)">
+      <circle cx="102" cy="68" r="10" fill="#e6a77e"/>
+      <rect x="136" y="0" width="766" height="136" rx="22" fill="#211b2c" stroke="#634739" stroke-width="2"/>
+      <rect x="136" y="0" width="10" height="136" rx="5" fill="#e6a77e"/>
+      <circle cx="190" cy="68" r="23" fill="#443026"/><path d="M174 59h32v24h-32zm0-1 28-10 4 10m-24 6 8 7-8 7z" fill="none" stroke="#e6a77e" stroke-width="3" stroke-linejoin="round"/>
+      <text x="232" y="57" fill="#f4efff" font-size="27" font-weight="750">Cinematic taste</text>
+      <text x="232" y="92" fill="#c5bbd5" font-size="19">Discovery · criticism · spoiler-safe stories · watchlists</text>
+    </g>
   </g>
-  <rect x="58" y="1192" width="844" height="76" rx="20" fill="#352744"/>
-  <text x="84" y="1238" fill="#f4efff" font-family="system-ui, sans-serif" font-size="23" font-weight="700">A suitable local result · evidence stays visible · your authority stays yours</text>
+  <rect x="58" y="1368" width="844" height="76" rx="20" fill="#352744"/>
+  <text x="84" y="1414" fill="#f4efff" font-family="system-ui, sans-serif" font-size="23" font-weight="700">A suitable local result · evidence stays visible · your authority stays yours</text>
 </svg>
