@@ -19,6 +19,10 @@ The **Moon-Cortex repository remains the applied-systems body**. The new [Moon C
 
 Part of a family of four independent public architectures: [Moon Source](https://github.com/luahelenammc/Moon-Source) (context and source governance) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) (execution orchestration) · [PRISMA](https://github.com/luahelenammc/PRISMA) (adaptive perspectives and personas). [Explore the sister projects and how they relate to this repository](ECOSYSTEM.md). Each remains independently usable; these are optional method bridges, not dependencies.
 
+<!-- MOON-AI-ECOSYSTEM-BOOTSTRAP -->
+**New to the Moon AI ecosystem?** Use the [Personalized AI Setup Bootstrap](AI_ECOSYSTEM_BOOTSTRAP.md) to get a clear introduction to the four architectures and recommendations grounded in your own available context.
+<!-- /MOON-AI-ECOSYSTEM-BOOTSTRAP -->
+
 ## Choose a module
 
 You don't need to understand the architecture first. Start with what you want to accomplish.
