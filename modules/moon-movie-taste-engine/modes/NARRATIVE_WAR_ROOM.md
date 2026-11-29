@@ -66,7 +66,7 @@ Output: a direct answer, brief update, theory comparison, causal map, chronology
 
 [PRISMA](https://github.com/luahelenammc/PRISMA) can supply bounded viewpoints if available or simulated explicitly: evidence auditor, causal modeler, alternative-hypothesis advocate, chronology checker, formal critic. Every perspective receives the same permitted evidence and horizon. They cannot contribute unseen facts. A synthesis records agreement, disagreements and why a model was retained or demoted. Simulated agents are reasoning roles, not independent empirical witnesses. If one role is contaminated by later material, exclude its conclusions and rebuild from clean evidence where possible.
 
-[AOP](https://github.com/luahelenammc/AOP) may coordinate authorized separate work where tools and delegation exist; verify the actual public repository route before using it. Do not claim agents were spawned merely because roles are described. No delegation widens access or spoiler authority.
+[AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) may coordinate authorized separate work where tools and delegation exist; Do not claim agents were spawned merely because roles are described. No delegation widens access or spoiler authority.
 
 ## 8. Failure modes and acceptance
 

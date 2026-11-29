@@ -3,6 +3,14 @@
 
 # Changelog
 
+## 0.2.0-pre.1 · 2026-11-29
+
+- Deepened all six operational engines with discriminating procedures, alternative hypotheses, failure modes and worked synthetic examples.
+- Added eight specialized documents: cinematic ontology, contrastive calibration, temporal taste, critical lenses, orphan effects, narrative modeling, import reconciliation and interface patterns.
+- Expanded state, spoiler/evidence, privacy, behavioral acceptance and multi-session example contracts; preserved selective routing and independent local ownership.
+- Added optional federation guidance for Moon Source, PRISMA, AOP, Probability Calibration System and Moon Music Engine.
+- Documentary pre-release; behavioral specifications and structural validation do not establish empirical recommendation accuracy.
+
 ## 0.1.0-pre.1 · 2026-11-29
 
 - Introduced Movie Director and six selective routes for personal cinematic taste, discovery, qualitative fit forecasting, criticism, spoiler-bounded investigation and watchlists.
