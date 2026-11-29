@@ -3,6 +3,14 @@
 
 # Changelog
 
+## 0.3.0-pre.1 — 2026-11-29
+
+- Added a second, connected module dimension for blog conception and creation: purpose, audience relationship, editorial shape, privacy boundaries, maintenance capacity and user-chosen success/anti-goals.
+- Added a discovery-first Blogger theme workflow: translate the brief into search criteria, find existing themes, verify provenance and license, inspect XML/scripts/dependencies, compare candidates, adapt a separate donor copy and validate before installation.
+- Added private concept-brief and template-assessment schemas plus synthetic creation cases.
+- Updated Blogger Director, README, Agent Skill and distributions; creation now routes through conception when needed, then template search/adaptation. Original theme construction is a justified fallback, not the default.
+- Grounds current interface and backup guidance in official Blogger help. Search results and third-party themes remain unendorsed and require current rights and technical review.
+
 ## 0.2.0-pre.1 — 2026-11-29
 
 - Expanded the canonical Director and operational references into a multi-layer Blogger engineering method.

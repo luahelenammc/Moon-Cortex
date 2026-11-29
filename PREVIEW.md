@@ -47,7 +47,7 @@ A viewer-owned taste and narrative system for films and series: conditional disc
 
 ### Blogger Engineering System
 
-Maintain or modernize an existing Blogger / Blogspot publication with XML-aware patches, scoped design, authorized browser workflows, archive protection and rollback.
+Conceive, create, redesign or maintain a Blogger / Blogspot publication: clarify its purpose, discover a suitable existing theme, adapt it lawfully, and verify changes with archive protection and rollback.
 
 **Status:** public pre-release · [open the canonical entry](modules/blogger-engineering-system/BLOGGER_DIRECTOR.md#first-use) · [download the complete portable (.zip)](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/blogger-engineering-system.zip?download=1)
 

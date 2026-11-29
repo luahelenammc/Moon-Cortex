@@ -3,18 +3,25 @@
 
 # Blogger Engineering System
 
-**Preserve, repair and modernize an existing Blogger / Blogspot publication with AI.** This module treats a blog as a living publication with an archive, a template language, page-specific rendering paths, editorial conventions, interaction behavior and an owner-controlled administrative surface. It is not a generic HTML theme generator.
+**Conceive, create, preserve and modernize a Blogger / Blogspot publication with AI.** The module now has two connected dimensions: decide what the blog should make possible, then engineer the site that can hold it. For creation, it searches for an existing suitable Blogger theme and adapts that lawful, technically viable donor before proposing a build from zero. For maintenance, it preserves the existing archive, template language, editorial conventions and owner-controlled administrative surface.
 
 **[Start with Blogger Director](BLOGGER_DIRECTOR.md#first-use)** · [Complete module ZIP](../../downloads/blogger-engineering-system.zip) · [Agent Skill ZIP](../../downloads/skills/moon-blogger-engineering.zip)
 
-- **Version:** 0.2.0-pre.1
-- **Status:** public pre-release; detailed operational method, synthetic regression corpus and read-only local audit
+- **Version:** 0.3.0-pre.1
+- **Status:** public pre-release; two-dimensional conception and engineering method, synthetic decision corpus and read-only local audit
 - **Canonical entry:** [Blogger Director](BLOGGER_DIRECTOR.md)
 - **Transport surface:** [Complete module ZIP](../../downloads/blogger-engineering-system.zip)
 - **Documentation:** CC BY 4.0; reference code: Apache 2.0
-- **Scope:** Blogger themes, XML, Blogger template tags, CSS, JavaScript, post HTML, archive protection, authorized browser execution and post-change verification.
+- **Scope:** publication purpose and editorial shape; Blogger theme discovery, provenance and license review; XML, Blogger template tags, CSS, JavaScript, post HTML, archive protection, authorized browser execution and post-change verification.
 
 ## Choose the route
+
+| Starting point | Start here | What the work should produce |
+|---|---|---|
+| “I want a blog” but its purpose or audience relation is unclear | [Blog purpose and conception](docs/BLOG_PURPOSE_AND_CONCEPT.md) | A revisable concept brief, boundaries and open questions |
+| Purpose is clear; find a design that already exists | [Template discovery and adaptation](docs/TEMPLATE_DISCOVERY_AND_ADAPTATION.md) | Search log, rights/technical assessment, shortlist and reversible adaptation plan |
+| See how concept and template choices interact | [Synthetic creation cases](examples/SYNTHETIC_CREATION_CASES.md) | Worked decision paths; no real user data or compatibility claims |
+| New blog, purpose and design already chosen | [Blogger Director](BLOGGER_DIRECTOR.md#first-use) | Safe, authorized implementation path |
 
 | What needs attention | Start here | What the work should produce |
 |---|---|---|

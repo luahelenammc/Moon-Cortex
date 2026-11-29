@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/luahelenammc/Moon-Cortex/blob/main/modules/blogger-engineering-system/schemas/blog-concept-brief.schema.json",
+  "title": "Private Blogger Concept Brief",
+  "description": "User-owned, revisable concept and boundary brief. Do not publish populated records by default.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "status", "working_purpose", "content_forms", "anti_goals", "boundaries", "open_questions"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "status": {"enum": ["provisional", "confirmed", "unresolved"]},
+    "working_purpose": {"type": "string", "minLength": 1},
+    "primary_relations": {"type": "array", "items": {"enum": ["writer_archive", "reader_service", "essay_publication", "project_log", "portfolio", "community_record", "reference_resource", "creative_world", "other"]}},
+    "secondary_relations": {"type": "array", "items": {"enum": ["writer_archive", "reader_service", "essay_publication", "project_log", "portfolio", "community_record", "reference_resource", "creative_world", "other"]}},
+    "audience_relation": {"type": "string"},
+    "content_forms": {"type": "object", "additionalProperties": false, "required": ["included", "excluded"], "properties": {"included": {"type": "array", "items": {"type": "string"}}, "excluded": {"type": "array", "items": {"type": "string"}}}},
+    "navigation_needs": {"type": "array", "items": {"enum": ["chronology", "labels", "search", "series", "curated_index", "resource_pages", "portfolio_front_door", "author_context", "comments", "unknown", "other"]}},
+    "voice_and_sensory_direction": {"type": "array", "items": {"type": "string"}},
+    "reader_promise": {"type": ["string", "null"]},
+    "anti_goals": {"type": "array", "items": {"type": "string"}},
+    "boundaries": {"type": "array", "items": {"type": "string"}, "description": "Describe limits without embedding sensitive personal, clinical or third-party information."},
+    "maintenance_capacity": {"type": ["string", "null"]},
+    "open_questions": {"type": "array", "items": {"type": "string"}},
+    "technical_path": {"enum": ["template_search", "existing_blog_redesign", "defer", "undecided"]},
+    "last_reviewed": {"type": ["string", "null"], "format": "date"}
+  }
+}
