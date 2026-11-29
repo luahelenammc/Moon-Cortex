@@ -1,0 +1,185 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/luahelenammc/Moon-Cortex/blob/main/modules/blogger-engineering-system/schemas/post-migration.schema.json",
+  "title": "Blogger Post Migration Record",
+  "description": "Private per-post migration ledger. Do not publish real post identifiers, URLs, body content or editorial notes.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "post_id_private",
+    "baseline_sha256",
+    "classification",
+    "transformations",
+    "protected_invariants",
+    "save_state",
+    "readback_state",
+    "rollback"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "post_id_private": {
+      "type": "string",
+      "minLength": 1
+    },
+    "permalink_private": {
+      "type": "string",
+      "format": "uri"
+    },
+    "baseline_sha256": {
+      "type": "string",
+      "pattern": "^[a-fA-F0-9]{64}$"
+    },
+    "classification": {
+      "type": "object",
+      "required": [
+        "keep",
+        "merge",
+        "remove_spacing_only",
+        "normalize_indent",
+        "review",
+        "out_of_scope"
+      ],
+      "properties": {
+        "keep": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "merge": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "remove_spacing_only": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "normalize_indent": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "review": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "out_of_scope": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "transformations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "reason",
+          "status"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "merge_paragraphs",
+              "remove_empty_spacing",
+              "normalize_indent",
+              "repair_excerpt_markup",
+              "other"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "proposed",
+              "applied",
+              "verified",
+              "reverted",
+              "blocked"
+            ]
+          },
+          "before_fragment_digest": {
+            "type": "string"
+          },
+          "after_fragment_digest": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "protected_invariants": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "save_state": {
+      "enum": [
+        "not_started",
+        "save_confirmed",
+        "save_failed",
+        "unknown"
+      ]
+    },
+    "readback_state": {
+      "enum": [
+        "not_run",
+        "verified",
+        "mismatch",
+        "blocked"
+      ]
+    },
+    "route_checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "route",
+          "status"
+        ],
+        "properties": {
+          "route": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "not_run",
+              "pass",
+              "fail",
+              "blocked",
+              "not_applicable"
+            ]
+          },
+          "evidence": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "rollback": {
+      "type": "object",
+      "required": [
+        "source",
+        "available"
+      ],
+      "properties": {
+        "source": {
+          "type": "string"
+        },
+        "available": {
+          "type": "boolean"
+        },
+        "verified": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

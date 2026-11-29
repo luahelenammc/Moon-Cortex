@@ -1,7 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- SPDX-FileCopyrightText: 2026 Lua Helena Moon Martins Cardoso (Moon) -->
-<!-- SPDX-License-Identifier: Apache-2.0 -->
-<html xmlns="http://www.w3.org/1999/xhtml" xmlns:b="http://www.google.com/2005/gml/b" xmlns:data="http://www.google.com/2005/gml/data">
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:b="http://www.google.com/2005/gml/b"
+      xmlns:data="http://www.google.com/2005/gml/data">
 <head><b:skin><![CDATA[.article { color: #333; }]]></b:skin></head>
-<body><b:section id="main"><b:widget id="Blog1" type="Blog"><b:includable id="main"><article class="article"><data:post.body/></article></b:includable></b:widget></b:section></body>
+<body>
+  <b:section id="main">
+    <b:widget id="Blog1" type="Blog" pageType="all">
+      <b:includable id="main"><b:include name="post" data="p"/></b:includable>
+      <b:includable id="post" var="post"><article><data:post.body/></article></b:includable>
+    </b:widget>
+  </b:section>
+</body>
 </html>
