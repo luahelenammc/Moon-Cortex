@@ -58,7 +58,7 @@ A public entry may be revised or retired through a normal reviewed change. Keep 
 
 A discovery, translation or link repair does not by itself change a project's semantic version. A change to operational behavior follows the versioning rule of the source that owns that behavior. Atlas metadata is dated by `status_verified_at`; it does not refresh itself in the background.
 
-Before publishing a change, run the offline checker and synthetic regression suite. Run the online check where network conditions permit; report host errors as `external_unverified`. Review the visible page in both languages and ensure the five existing applied systems retain their current paths and downloads.
+Before publishing a change, run the offline checker and synthetic regression suite. Run the online check where network conditions permit; report host errors as `external_unverified`. Review the visible page in both languages and ensure the existing applied systems retain their current paths and downloads.
 
 <!-- MOON-CORTEX-PUBLIC-STAMP -->
 

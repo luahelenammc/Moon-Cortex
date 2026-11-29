@@ -17,6 +17,13 @@
 
 ## Unreleased
 
+### Moon Movie Taste Engine — 2026-11-29
+
+- Added the sixth independently usable applied module: taste mapping, discovery, qualitative fit forecasts, critical interpretation, spoiler-bounded narrative investigation and watchlist management.
+- Added portable and installable skill distributions, updated catalogs, registry and public boundaries, and provided synthetic behavioral acceptance cases.
+- Documentary pre-release; no streaming service, automated ingestion or measured predictive quality is claimed.
+
+
 ### Interface composition reference — 2026-11-28
 
 - Added a local synthetic browser example for financial record comparison and evidence-limited probability review, with deterministic view selection and no persistence or external service.

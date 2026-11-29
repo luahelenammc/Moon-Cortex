@@ -5,7 +5,7 @@
 
 **Find the right architecture. Keep each source in charge of its own domain.**
 
-Moon Cortex has two distinct public surfaces. The **Moon-Cortex repository** continues to host five applied domain systems. The **Moon Cortex atlas** maps how those systems relate to independent public architectures and checks cross-repository routes. The atlas does not move, copy, install or govern its siblings.
+Moon Cortex has two distinct public surfaces. The **Moon-Cortex repository** continues to host six applied domain systems. The **Moon Cortex atlas** maps how those systems relate to independent public architectures and checks cross-repository routes. The atlas does not move, copy, install or govern its siblings.
 
 [Português (Brasil)](ECOSYSTEM.pt-BR.md) · [Applied systems](README.md#choose-a-module) · [Architecture](ARCHITECTURE.md) · [Registry](registry/ecosystem.json) · [Compatibility contract](docs/CROSS_REPOSITORY_COMPATIBILITY.md)
 
@@ -38,18 +38,18 @@ A dotted line means **discovery only**. It does not mean an installed dependency
 |---|---|---|
 | Identify which context or source governs, preserve continuity, or plan a source change | [Moon Source](https://github.com/luahelenammc/Moon-Source) · [Source Operations](https://github.com/luahelenammc/Moon-Source/blob/main/docs/SOURCE_OPERATIONS.md) | Moon Source governs its context and source operations methods. |
 | Route a task across available models, tools, execution surfaces or workers | [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) · [AOP core](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol/blob/main/ADAPTIVE_ORCHESTRATION_PROTOCOL.md) | AOP governs its orchestration method and release set. It does not create tool access. |
-| Work on finance, social support, probability, images or music | [The five applied systems](README.md#choose-a-module) | Each module governs its own domain method; local facts and choices stay with the user or authorized project. |
+| Work on finance, social support, probability, images, music or cinematic taste | [The six applied systems](README.md#choose-a-module) | Each module governs its own domain method; local facts and choices stay with the user or authorized project. |
 | Adapt a task through perspectives or personas | [PRISMA](https://github.com/luahelenammc/PRISMA) · [Canonical method](https://github.com/luahelenammc/PRISMA/blob/main/PRISMA.md) · [Public RC and offline packages](https://github.com/luahelenammc/PRISMA/releases/tag/v0.1.0-rc.1) | PRISMA owns its method and releases; local sources and people retain authority. |
 | Map relations or verify registered cross-repository routes | This atlas · [registry](registry/ecosystem.json) · [route contract](docs/CROSS_REPOSITORY_COMPATIBILITY.md) | The atlas governs its index and route checks only. |
 
-The five applied systems retain their existing identities, first-use paths and complete ZIP fallbacks. See [Choose a module](README.md#choose-a-module) for the current entry points.
+The applied systems retain their distinct identities, first-use paths and complete ZIP fallbacks. See [Choose a module](README.md#choose-a-module) for the current entry points.
 
 ## What each layer owns
 
 | Layer | Owns | Does not own |
 |---|---|---|
 | **Moon Cortex atlas** | Public discovery metadata, relationship maps and an opt-in contract for checking links between repositories | The semantic authority, runtime, release process or private data of any indexed project |
-| **Moon-Cortex repository** | Five applied domain systems, their public interfaces, packages, tests and evidence boundaries | A universal runtime or Moon Source's independent method body |
+| **Moon-Cortex repository** | Six applied domain systems, their public interfaces, packages, tests and evidence boundaries | A universal runtime or Moon Source's independent method body |
 | **Moon Source** | Context governance, source authority, freshness, provenance, mutation and succession methods | AOP's current release or PRISMA's independent method or releases |
 | **AOP** | Model-neutral routing and orchestration behavior, adapters and release packages | Tool availability, project truth or another project's decision authority |
 | **PRISMA** | Source-governed perspectives, labeled simulation and structured contrast | Local truth, canon, decisions, independent-agent claims or source authority |

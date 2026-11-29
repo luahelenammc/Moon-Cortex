@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "observed_at": "2026-11-23",
   "captured_from_commit": "655e46bb2094409bf269bd5444c0a0ef6230746d",
-  "purpose": "Integrity baseline for the five existing applied-system ZIPs and five skill ZIPs. This is a checksum manifest, not a distribution mirror.",
+  "purpose": "Integrity baseline for registered applied-system ZIPs and skill ZIPs. This is a checksum manifest, not a distribution mirror.",
   "packages": [
     {
       "path": "downloads/financial-living-system.zip",
@@ -15,6 +15,12 @@
       "format": "zip",
       "size_bytes": 336329,
       "sha256": "37e13b237cfb033ae2d31b336fdfd7408d07c453c33ed94518ec5430c0174309"
+    },
+    {
+      "path": "downloads/moon-movie-taste-engine.zip",
+      "format": "zip",
+      "size_bytes": 36449,
+      "sha256": "9635034e4dfc5b982e3f61ce347d6af910f2609454f7afb4b3a437714ea99f81"
     },
     {
       "path": "downloads/moon-music-engine.zip",
@@ -39,6 +45,12 @@
       "format": "zip",
       "size_bytes": 177532,
       "sha256": "ddb7e4da930b108a83a9f281f1eac8eb337e4d34e3bad64f59e519b2f07a9f0f"
+    },
+    {
+      "path": "downloads/skills/moon-movie-taste-engine.zip",
+      "format": "zip",
+      "size_bytes": 77686,
+      "sha256": "b9f2e4d3f5c9ef7a9ed6e89efb69750cdb4ceb0a56cdce96f0dc5c8e52037a50"
     },
     {
       "path": "downloads/skills/moon-music-engine.zip",
