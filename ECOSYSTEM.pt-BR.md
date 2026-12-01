@@ -11,9 +11,9 @@ Moon Cortex tem duas superfícies públicas distintas. O repositório **Moon-Cor
 
 ## Projetos irmãos
 
-[Moon Source](https://github.com/luahelenammc/Moon-Source) · [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (você está aqui) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) · [PRISMA](https://github.com/luahelenammc/PRISMA)
+[Moon Source](https://github.com/luahelenammc/Moon-Source) · [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (você está aqui) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) · [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic) · [PRISMA](https://github.com/luahelenammc/PRISMA)
 
-Quatro arquiteturas públicas independentes criadas por Moon. Este atlas é seu mapa compartilhado de descoberta, não sua autoridade governante. Por exemplo, uma equipe pode estabelecer evidências com Moon Source, calibrar incertezas com um módulo de domínio do Cortex, comparar interpretações com PRISMA e usar AOP para encaminhar a execução disponível. Trata-se de uma composição ilustrativa, não de um fluxo obrigatório ou integração implantada.
+Cinco arquiteturas públicas utilizáveis independentemente, criadas por Moon. Moon Source, AOP e Moon Agentic formam a família integrada de governança Moon Source; Cortex e PRISMA são complementares. Moon Agentic é uma fundação candidata com CI validado; a sucessão dos órgãos exige aceitação coordenada. Este atlas é seu mapa compartilhado de descoberta, não sua autoridade governante. Por exemplo, uma equipe pode estabelecer evidências com Moon Source, calibrar incertezas com um módulo de domínio do Cortex, comparar interpretações com PRISMA e usar AOP para encaminhar a execução disponível. Trata-se de uma composição ilustrativa, não de um fluxo obrigatório ou integração implantada.
 
 ## A federação em um olhar
 
@@ -24,10 +24,12 @@ flowchart TB
     S["Moon Source: contexto e governança de fontes"]
     A["AOP: orquestração da execução"]
     P["PRISMA: representação adaptativa"]
+    G["Moon Agentic: governança agêntica federada"]
     H -->|escolhe e autoriza| C
     C -. "cataloga; não controla" .-> S
     C -. "cataloga; não controla" .-> A
     C -. "cataloga; não controla" .-> P
+    C -. "cataloga; não controla" .-> G
 ```
 
 Uma linha pontilhada significa **descoberta apenas**. Não indica dependência instalada, runtime comum, concessão de permissão ou transferência de autoridade. [PRISMA](https://github.com/luahelenammc/PRISMA) é um candidato público independente, com repositório e release verificados.
@@ -38,6 +40,7 @@ Uma linha pontilhada significa **descoberta apenas**. Não indica dependência i
 |---|---|---|
 | Descobrir qual contexto ou fonte governa, preservar continuidade ou planejar uma mudança de fonte | [Moon Source](https://github.com/luahelenammc/Moon-Source) · [Source Operations](https://github.com/luahelenammc/Moon-Source/blob/main/docs/SOURCE_OPERATIONS.md) | Moon Source governa seus métodos de contexto e operações de fonte. |
 | Encaminhar uma tarefa entre modelos, ferramentas, superfícies de execução ou agentes disponíveis | [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) · [Core AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol/blob/main/ADAPTIVE_ORCHESTRATION_PROTOCOL.md) | AOP governa seu método de orquestração e seu conjunto de releases. Não cria acesso a ferramentas. |
+| Coordenar agentes persistentes e retornos entre ambientes autorizados | [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic) · [Método candidato](https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md) | Composição federada; Source e AOP preservam seus contratos soberanos. |
 | Trabalhar com finanças, apoio social, probabilidade, imagem, música, gosto cinematográfico ou concepção e engenharia Blogger | [Os sete sistemas aplicados](README.md#choose-a-module) | Cada módulo governa seu próprio método de domínio; fatos e escolhas locais permanecem com a pessoa ou projeto autorizado. |
 | Adaptar uma tarefa por perspectivas ou personas | [PRISMA](https://github.com/luahelenammc/PRISMA) · [Método canônico](https://github.com/luahelenammc/PRISMA/blob/main/PRISMA.md) · [Pré-release e pacotes offline](https://github.com/luahelenammc/PRISMA/releases/tag/v0.1.0-rc.1) | PRISMA governa seu método e releases; fontes locais e pessoas preservam suas autoridades. |
 | Mapear relações ou verificar rotas registradas entre repositórios | Este atlas · [registro](registry/ecosystem.json) · [contrato de rotas](docs/CROSS_REPOSITORY_COMPATIBILITY.md) | O atlas governa somente seu índice e suas checagens de rota. |
@@ -52,6 +55,7 @@ Os sete sistemas aplicados preservam suas identidades, entradas de primeiro uso 
 | **Repositório Moon-Cortex** | Sete sistemas aplicados por domínio, suas interfaces públicas, pacotes, testes e limites de evidência | Um runtime universal ou o corpo independente de métodos do Moon Source |
 | **Moon Source** | Governança de contexto, autoridade e frescor de fontes, proveniência, mutação e sucessão | Release atual do AOP ou método ou releases independentes do PRISMA |
 | **AOP** | Roteamento e orquestração neutros a modelos, adapters e pacotes de release | Disponibilidade de ferramentas, verdade do projeto ou autoridade decisória alheia |
+| **Moon Agentic** | Composição federada, coordenação e retornos | Autoridade de fontes, grants e permissões; não é um runtime implantado |
 | **PRISMA** | Perspectivas governadas por fontes, simulação rotulada e contraste estruturado | Verdade local, cânone, decisões, independência de agentes ou autoridade das fontes |
 | **Pessoa ou projeto governante** | Consentimento, permissões, fatos locais, cânone de domínio, decisões e persistência | O atlas não pode presumir nem assumir esses poderes |
 

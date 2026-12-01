@@ -17,17 +17,18 @@ The **Moon-Cortex repository remains the applied-systems body**. The new [Moon C
 
 ## 🌌 The Moon AI ecosystem
 
-Four independent public architectures with complementary roles. Follow the path that fits your task; combine them selectively, without treating the family as a mandatory stack.
+Five independently usable public architectures with complementary roles. Moon Source, AOP and Moon Agentic form a closely integrated governance family. Follow the path that fits your task; combine them selectively, without treating the family as a mandatory stack.
 
 - 🌙 **[Moon Source](https://github.com/luahelenammc/Moon-Source)** — context, source authority and continuity.
 - 🧭 **[Moon Cortex](https://github.com/luahelenammc/Moon-Cortex)** — applied domain systems for concrete needs. **← You are here**
 - ⚙️ **[AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol)** — model-neutral orchestration across available models, tools and execution surfaces.
+- 🕸️ **[Moon Agentic](https://github.com/luahelenammc/Moon-Agentic)** — federated agentic governance (foundation candidate).
 - 🔮 **[PRISMA](https://github.com/luahelenammc/PRISMA)** — documentary reconstruction and clearly labeled perspective and persona exploration.
 
-[See how the four relate](ECOSYSTEM.md).
+[See how the five relate](ECOSYSTEM.md).
 
 <!-- MOON-AI-ECOSYSTEM-BOOTSTRAP -->
-**New to the Moon AI ecosystem?** Use the [Personalized AI Setup Bootstrap](AI_ECOSYSTEM_BOOTSTRAP.md) to get a clear introduction to the four architectures and recommendations grounded in your own available context.
+**New to the Moon AI ecosystem?** Use the [Personalized AI Setup Bootstrap](AI_ECOSYSTEM_BOOTSTRAP.md) to get a clear introduction to the five architectures and recommendations grounded in your own available context.
 <!-- /MOON-AI-ECOSYSTEM-BOOTSTRAP -->
 
 ## Choose a module

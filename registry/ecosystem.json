@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "observed_at": "2026-11-23",
+  "observed_at": "2026-12-01",
   "authority": "Non-sovereign discovery index. Each canonical project owns its domain, releases and local truth.",
   "sources": [
     {
@@ -30,6 +30,13 @@
       "branch": "main",
       "visibility": "public",
       "head_at_observation": "3c638f3d6b042619eacf6b26851fc0097bb20944"
+    },
+    {
+      "id": "moon-agentic",
+      "repository": "luahelenammc/Moon-Agentic",
+      "branch": "main",
+      "visibility": "public",
+      "head_at_observation": "da596ab4f6da4a9c7a4a766a7740344c79bef095"
     }
   ],
   "projects": [
@@ -58,7 +65,8 @@
       "references": [
         "moon-source",
         "adaptive-orchestration-protocol",
-        "prisma"
+        "prisma",
+        "moon-agentic"
       ],
       "exports": [
         "ecosystem-registry",
@@ -208,7 +216,8 @@
       "owned_function": "Context governance and source operations; Source Operations remains the succession authority.",
       "imports": [],
       "references": [
-        "adaptive-orchestration-protocol"
+        "adaptive-orchestration-protocol",
+        "moon-agentic"
       ],
       "exports": [
         "context-governance",
@@ -239,7 +248,8 @@
       "owned_function": "AOP core, subordinate adapters, releases and compatibility procedure.",
       "imports": [],
       "references": [
-        "moon-source"
+        "moon-source",
+        "moon-agentic"
       ],
       "exports": [
         "task-routing",
@@ -275,7 +285,9 @@
       "maintainer": "Lua Helena Moon Martins Cardoso (Moon)",
       "owned_function": "PRISMA method, modes, representation contract, reference gate and its own releases; no authority over local canon, persons or decisions.",
       "imports": [],
-      "references": [],
+      "references": [
+        "moon-agentic"
+      ],
       "exports": [
         "adaptive-representation",
         "persona-and-perspective-contract",
@@ -513,6 +525,37 @@
       "privacy_boundary": "Original generic methods and synthetic fixtures only; account details, theme backups and post data remain user-local.",
       "legacy_routes": [],
       "validation_ref": "scripts/check_ecosystem_links.py"
+    },
+    {
+      "id": "moon-agentic",
+      "name": "Moon Agentic",
+      "class": "federated_agentic_governance",
+      "canonical_repo": "https://github.com/luahelenammc/Moon-Agentic",
+      "canonical_entry": "https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md",
+      "summary": "CI-validated foundation candidate for persistent agent coordination; composition cutover pending.",
+      "status": "active_public",
+      "status_verified_at": "2026-12-01",
+      "distribution": [
+        {
+          "type": "repository",
+          "path": "MOON_AGENTIC.md"
+        }
+      ],
+      "maintainer": "Lua Helena Moon Martins Cardoso (Moon)",
+      "owned_function": "Federated composition, communication lifecycle and fleet coordination after accepted migration; no grant, source or runtime authority.",
+      "imports": [],
+      "references": [
+        "moon-source",
+        "adaptive-orchestration-protocol"
+      ],
+      "exports": [
+        "federation-composition"
+      ],
+      "privacy_boundary": "Public generic method and synthetic reference fixtures only; no private fleet records.",
+      "legacy_routes": [],
+      "validation_ref": "https://github.com/luahelenammc/Moon-Agentic/actions/runs/46760835651",
+      "head_at_status_check": "da596ab4f6da4a9c7a4a766a7740344c79bef095",
+      "release_stage": "release_candidate"
     }
   ]
 }
