@@ -15,6 +15,17 @@ Moon Cortex tem duas superfícies públicas distintas. O repositório **Moon-Cor
 
 Cinco arquiteturas públicas utilizáveis independentemente, criadas por Moon. Moon Source, AOP e Moon Agentic formam a família integrada de governança Moon Source; Cortex e PRISMA são complementares. Moon Agentic é uma versão candidata com CI validado; a autoridade de composição segue os marcadores correspondentes nos manifestos de origem. Este atlas é seu mapa compartilhado de descoberta, não sua autoridade governante. Por exemplo, uma equipe pode estabelecer evidências com Moon Source, calibrar incertezas com um módulo de domínio do Cortex, comparar interpretações com PRISMA e usar AOP para encaminhar a execução disponível. Trata-se de uma composição ilustrativa, não de um fluxo obrigatório ou integração implantada.
 
+## Pesquisa autoral e papers públicos
+
+A [pesquisa e o trabalho com IA da autora](https://www.luahelena.com.br/ia/#pesquisa) articulam métodos examináveis com questões de autonomia, continuidade, responsabilidade e acesso. A [biblioteca de papers](https://www.luahelena.com.br/papers/) é uma superfície editorial independente, não uma arquitetura adicional nem dependência de runtime.
+
+- [Soberania Cognitiva Brasileira](https://www.luahelena.com.br/papers/soberaniacognitiva.html): governança pública, continuidade e responsabilidade; relação com Source, AOP e Agentic.
+- [IA pela Vida](https://www.luahelena.com.br/papers/iapelavida.html): integração de sinais ambientais, priorização e decisão pública humana; contexto potencial de investigação dos métodos contextuais e federados.
+- [Direito sem caminho não é acesso](https://www.luahelena.com.br/papers/direitosemcaminho.html): navegação de direitos e serviços institucionais; relação com o Social Support Navigation System do Cortex.
+- [Jornada 12×36 e direito ao tempo](https://www.luahelena.com.br/papers/12x36.html): pesquisa independente sobre trabalho e tempo humano; conexão temática, não aplicação tecnológica.
+
+São correspondências de pesquisa, não evidência de implantação institucional, eficácia, endosso ou validação externa. Os papers conservam teses e autoridade editorial; cada repositório conserva seu método e suas decisões de release.
+
 ## A federação em um olhar
 
 ```mermaid
