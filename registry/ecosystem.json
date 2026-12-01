@@ -36,7 +36,7 @@
       "repository": "luahelenammc/Moon-Agentic",
       "branch": "main",
       "visibility": "public",
-      "head_at_observation": "da596ab4f6da4a9c7a4a766a7740344c79bef095"
+      "head_at_observation": "9f319f54c8e61ca4009e427bc3c28672498b4980"
     }
   ],
   "projects": [
@@ -532,7 +532,7 @@
       "class": "federated_agentic_governance",
       "canonical_repo": "https://github.com/luahelenammc/Moon-Agentic",
       "canonical_entry": "https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md",
-      "summary": "CI-validated foundation candidate for persistent agent coordination; composition cutover pending.",
+      "summary": "CI-validated public release candidate for persistent agent coordination, with coordinated composition succession governed by the origin manifest markers.",
       "status": "active_public",
       "status_verified_at": "2026-12-01",
       "distribution": [
@@ -542,7 +542,7 @@
         }
       ],
       "maintainer": "Lua Helena Moon Martins Cardoso (Moon)",
-      "owned_function": "Federated composition, communication lifecycle and fleet coordination after accepted migration; no grant, source or runtime authority.",
+      "owned_function": "Federated composition, communication lifecycle and fleet coordination under the coordinated succession contract; no grant, source or runtime authority.",
       "imports": [],
       "references": [
         "moon-source",
@@ -553,8 +553,8 @@
       ],
       "privacy_boundary": "Public generic method and synthetic reference fixtures only; no private fleet records.",
       "legacy_routes": [],
-      "validation_ref": "https://github.com/luahelenammc/Moon-Agentic/actions/runs/46760835651",
-      "head_at_status_check": "da596ab4f6da4a9c7a4a766a7740344c79bef095",
+      "validation_ref": "https://github.com/luahelenammc/Moon-Agentic/actions/runs/46764001574",
+      "head_at_status_check": "9f319f54c8e61ca4009e427bc3c28672498b4980",
       "release_stage": "release_candidate"
     }
   ]

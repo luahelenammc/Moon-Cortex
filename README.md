@@ -22,7 +22,7 @@ Five independently usable public architectures with complementary roles. Moon So
 - 🌙 **[Moon Source](https://github.com/luahelenammc/Moon-Source)** — context, source authority and continuity.
 - 🧭 **[Moon Cortex](https://github.com/luahelenammc/Moon-Cortex)** — applied domain systems for concrete needs. **← You are here**
 - ⚙️ **[AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol)** — model-neutral orchestration across available models, tools and execution surfaces.
-- 🕸️ **[Moon Agentic](https://github.com/luahelenammc/Moon-Agentic)** — federated agentic governance (foundation candidate).
+- 🕸️ **[Moon Agentic](https://github.com/luahelenammc/Moon-Agentic)** — federated agentic governance (release candidate).
 - 🔮 **[PRISMA](https://github.com/luahelenammc/PRISMA)** — documentary reconstruction and clearly labeled perspective and persona exploration.
 
 [See how the five relate](ECOSYSTEM.md).

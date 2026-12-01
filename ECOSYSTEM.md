@@ -13,7 +13,7 @@ Moon Cortex has two distinct public surfaces. The **Moon-Cortex repository** con
 
 [Moon Source](https://github.com/luahelenammc/Moon-Source) · [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (you are here) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) · [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic) · [PRISMA](https://github.com/luahelenammc/PRISMA)
 
-Five independently usable public architectures created by Moon. Moon Source, AOP and Moon Agentic form the closely integrated Moon Source Governance Architecture; Cortex and PRISMA are complementary. Moon Agentic is a CI-validated foundation candidate; organ succession requires coordinated acceptance. This atlas is their shared discovery map, not their governing authority. For example, a team can establish evidence with Moon Source, calibrate uncertainty with a Cortex domain module, compare interpretations with PRISMA, and use AOP to route available execution. This is an illustrative composition, not a mandatory pipeline or deployed integration.
+Five independently usable public architectures created by Moon. Moon Source, AOP and Moon Agentic form the closely integrated Moon Source Governance Architecture; Cortex and PRISMA are complementary. Moon Agentic is a CI-validated release candidate; composition authority follows the matching origin manifest markers. This atlas is their shared discovery map, not their governing authority. For example, a team can establish evidence with Moon Source, calibrate uncertainty with a Cortex domain module, compare interpretations with PRISMA, and use AOP to route available execution. This is an illustrative composition, not a mandatory pipeline or deployed integration.
 
 ## The federation at a glance
 
