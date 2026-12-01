@@ -15,6 +15,17 @@ Moon Cortex has two distinct public surfaces. The **Moon-Cortex repository** con
 
 Five independently usable public architectures created by Moon. Moon Source, AOP and Moon Agentic form the closely integrated Moon Source Governance Architecture; Cortex and PRISMA are complementary. Moon Agentic is a CI-validated release candidate; composition authority follows the matching origin manifest markers. This atlas is their shared discovery map, not their governing authority. For example, a team can establish evidence with Moon Source, calibrate uncertainty with a Cortex domain module, compare interpretations with PRISMA, and use AOP to route available execution. This is an illustrative composition, not a mandatory pipeline or deployed integration.
 
+## Research context and public papers
+
+The [author's research and AI work](https://www.luahelena.com.br/ia/?lang=en#pesquisa) connects these inspectable methods with questions of human autonomy, continuity, responsibility and access. The [papers library](https://www.luahelena.com.br/papers/) is an independent editorial surface, not another architecture or a runtime dependency.
+
+- [Soberania Cognitiva Brasileira](https://www.luahelena.com.br/papers/soberaniacognitiva.html): public governance, continuity and accountability; related to Source, AOP and Agentic.
+- [IA pela Vida](https://www.luahelena.com.br/papers/iapelavida.html): integration of environmental signals, prioritization and human public decision-making; potential research context for contextual and federated methods.
+- [Direito sem caminho não é acesso](https://www.luahelena.com.br/papers/direitosemcaminho.html): navigation of institutional rights and services; related to Cortex's Social Support Navigation System.
+- [Jornada 12×36 e direito ao tempo](https://www.luahelena.com.br/papers/12x36.html): independent labor research on human time; a thematic connection, not a technology application.
+
+These are research correspondences, not evidence of institutional deployment, effectiveness, endorsement or external validation. The papers retain their own theses and editorial authority; each repository retains its method and release authority.
+
 ## The federation at a glance
 
 ```mermaid
