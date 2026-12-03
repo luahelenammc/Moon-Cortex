@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "observed_at": "2026-12-01",
+  "observed_at": "2026-12-02",
   "authority": "Non-sovereign discovery index. Each canonical project owns its domain, releases and local truth.",
   "sources": [
     {
@@ -8,28 +8,28 @@
       "repository": "luahelenammc/Moon-Cortex",
       "branch": "main",
       "visibility": "public",
-      "head_at_observation": "655e46bb2094409bf269bd5444c0a0ef6230746d"
+      "head_at_observation": "c7a0d3c4f757d7f55572823168351a00d3f370e5"
     },
     {
       "id": "moon-source",
       "repository": "luahelenammc/Moon-Source",
       "branch": "main",
       "visibility": "public",
-      "head_at_observation": "815536d3636a59ce71c5ac0eaae491071af4e4f2"
+      "head_at_observation": "ab47d53979533fb24e55fc57528d9ac6e227c3ef"
     },
     {
       "id": "adaptive-orchestration-protocol",
       "repository": "luahelenammc/Adaptive-Orchestration-Protocol",
       "branch": "main",
       "visibility": "public",
-      "head_at_observation": "44bf2e278fc09525878d0e3888319a268a8b246b"
+      "head_at_observation": "39b10aeba160463951c624c991dae3552be972b0"
     },
     {
       "id": "prisma",
       "repository": "luahelenammc/PRISMA",
       "branch": "main",
       "visibility": "public",
-      "head_at_observation": "3c638f3d6b042619eacf6b26851fc0097bb20944"
+      "head_at_observation": "7044a4c5a391030cd8686495e3dc73d8634e5d86"
     },
     {
       "id": "moon-agentic",
@@ -267,9 +267,9 @@
       "class": "adaptive_representation",
       "canonical_repo": "https://github.com/luahelenammc/PRISMA",
       "canonical_entry": "https://github.com/luahelenammc/PRISMA/blob/main/PRISMA.md",
-      "summary": "Independent model-neutral method for source-governed perspectives, labeled simulation, fictional character exploration, disagreement and reception hypotheses. Public release candidate 0.1.0-rc.1.",
+      "summary": "Independent model-neutral method for source-governed perspectives, labeled simulation, fictional character exploration, disagreement and reception hypotheses. Main-branch method 0.2.0-rc.1 observed; 0.1.0-rc.1 remains a historical tagged release.",
       "status": "active_public",
-      "status_verified_at": "2026-11-23",
+      "status_verified_at": "2026-12-02",
       "distribution": [
         {
           "type": "repository",
@@ -295,8 +295,8 @@
       ],
       "privacy_boundary": "No source corpus, intimate profile, clinical case or unpublished material is included in this public registry.",
       "legacy_routes": [],
-      "validation_ref": "https://github.com/luahelenammc/PRISMA/actions/runs/45286808563",
-      "head_at_status_check": "3c638f3d6b042619eacf6b26851fc0097bb20944",
+      "validation_ref": "https://github.com/luahelenammc/PRISMA/blob/7044a4c5a391030cd8686495e3dc73d8634e5d86/PRISMA.md",
+      "head_at_status_check": "7044a4c5a391030cd8686495e3dc73d8634e5d86",
       "release_stage": "release_candidate"
     },
     {
@@ -546,7 +546,8 @@
       "imports": [],
       "references": [
         "moon-source",
-        "adaptive-orchestration-protocol"
+        "adaptive-orchestration-protocol",
+        "prisma"
       ],
       "exports": [
         "federation-composition"
@@ -557,5 +558,39 @@
       "head_at_status_check": "9f319f54c8e61ca4009e427bc3c28672498b4980",
       "release_stage": "release_candidate"
     }
-  ]
+  ],
+  "coordinated_candidate_reviews": {
+    "observed_at": "2026-12-02",
+    "status": "open_review_not_accepted",
+    "authority": "Discovery only; verify accepted peer versions and authorization before dependent use.",
+    "candidates": [
+      {
+        "project": "prisma",
+        "version": "0.3.0-rc.1",
+        "pr": "https://github.com/luahelenammc/PRISMA/pull/5",
+        "head": "31cba376c8c8756abeb87b365ea742e3038b28da",
+        "ci": "https://github.com/luahelenammc/PRISMA/actions/runs/47012877028"
+      },
+      {
+        "project": "moon-agentic",
+        "version": "1.1.0-rc.1",
+        "pr": "https://github.com/luahelenammc/Moon-Agentic/pull/1",
+        "head": "c03ec7b513bf86ef840d451057a850980a285847",
+        "ci": "https://github.com/luahelenammc/Moon-Agentic/actions/runs/47013321817"
+      },
+      {
+        "project": "adaptive-orchestration-protocol",
+        "version": "6.9 compatibility clarification",
+        "pr": "https://github.com/luahelenammc/Adaptive-Orchestration-Protocol/pull/12",
+        "head": "56dbfc492c6563be56c11fdd697821952c6acd66",
+        "ci": "https://github.com/luahelenammc/Adaptive-Orchestration-Protocol/actions/runs/47013721293"
+      },
+      {
+        "project": "moon-source",
+        "version": "continuity routing clarification",
+        "pr": "https://github.com/luahelenammc/Moon-Source/pull/141",
+        "head": "3e07a8d74fdf25605bee4855c3492fce2498b9aa"
+      }
+    ]
+  }
 }
