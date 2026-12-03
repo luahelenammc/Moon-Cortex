@@ -69,6 +69,10 @@ Use ordinary language and a compact comparison table:
 
 Show how they can complement one another, but do not present them as one monolithic product, mandatory sequence, or installed dependencies. The human or authorized project retains authority over data, decisions, and permissions.
 
+For an optional deliberation-to-execution combination, distinguish simulated PRISMA roles from observed AOP workers and Moon Agentic collective coordination. A candidate receipt needs a separate authorized mandate and source continuity; do not make the bridge a default dependency. The atlas records candidate reviews separately from accepted versions. Read current canonical sources and verify compatibility before recommending a dependent step.
+
+- **Moon Agentic** coordinates actual persistent or cross-runtime agents within existing Source and AOP authority. It does not instantiate workers merely by describing them.
+
 ## 4. Pinpoint my best-fit components
 
 Rank recommendations as **high value now**, **useful in specific situations**, or **not currently needed**. For every recommendation, state:
@@ -85,7 +89,7 @@ Do not recommend every module merely because it exists. Prefer the smallest usef
 Present, in this order:
 
 1. **Big picture:** what the Moon ecosystem makes possible.
-2. **Four architectures:** a clear, compact comparison.
+2. **Five architectures:** a clear, compact comparison.
 3. **My best-fit modules:** a ranked shortlist grounded in my context.
 4. **Portable setup:** what to load first and when to use each additional component.
 5. **First-use prompt:** ready to copy, adapted to my workflows without unnecessary sensitive information.
