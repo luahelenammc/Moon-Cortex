@@ -17,10 +17,10 @@ Moon Image Cortex helps an AI understand what an image needs to accomplish, choo
 | **You provide** | A short brief, image to edit, allowed references, or a specific visual problem |
 | **You receive** | A visual brief, direction sheet, optional image-tool prompt or edit instruction, and QA notes as needed |
 | **Optional depth** | Specialist aesthetics, identity/reference methods, experimental translation and regional context research |
-| **Public status** | 11 active visual engines, 1 experimental engine, 6 reusable components, and 8 optional regional research lenses plus custom geography |
+| **Public status** | 11 active pictorial engines, 1 experimental engine, 6 reusable components, and one applied structured-visual submodule; regional camera lenses remain optional |
 | **Evidence** | Synthetic textual tests establish route and package checks, not image-rendering quality or external adoption |
 
-- **Version:** 0.1.0-pre.7
+- **Version:** 0.1.0-pre.8
 - **Canonical entry:** [Visual Director](VISUAL_DIRECTOR.md#first-use)
 - **Transport surface:** [Complete module package](../../downloads/moon-image-cortex.zip)
 - **Documentation license:** CC BY 4.0
@@ -49,6 +49,10 @@ These are the broadest entry routes for everyday visual work. **They are present
 | **Explore aesthetic directions and variations** | [Web Aesthetics](components/creative-direction/WEB_AESTHETICS.md) · shared creative direction | Compare eras, visual media, density, composition and aesthetic parameters |
 
 **Checking or repairing a real image:** [Visual QA and repair](docs/VISUAL_QA_AND_REPAIR.md) is a cross-cutting quality process, available for *any* of the routes above, not a niche engine.
+
+## Two complementary visual-intelligence families
+
+Moon Image Cortex routes between **Image Intelligence** for photographs, image generation/editing and expressive pictorial work, and **Vector Intelligence** for structured compositions of knowledge, data, relations, states and interfaces. The new [Moon Vector Cortex](vector-cortex/README.md) is a subordinate applied branch, not another general entry or renderer. The [Visual Director](VISUAL_DIRECTOR.md#first-use) remains the sole general operational authority. Use both branches only when the request needs both an image and structured explanation.
 
 ## Reference and identity tools
 
@@ -110,6 +114,7 @@ The [Visual Director](VISUAL_DIRECTOR.md#first-use) remains the **only general o
 | Layer | Responsibility | Where to look |
 |---|---|---|
 | Director | Reconstruct brief, select routes, record provenance and permissions, coordinate handoff | [Visual Director](VISUAL_DIRECTOR.md#first-use) |
+| Structured visual intelligence | Compose knowledge, data, relationships and states for comprehension or operation | [Moon Vector Cortex](vector-cortex/README.md) · subordinate Vector Composer |
 | Broad cross-cutting methods | Concept synthesis, conservative editing, aesthetic exploration and optional reference/identity controls | [Component index](docs/COMPONENT_INDEX.md) |
 | Specialist engines | Supply photographic, interface, editorial or experimental visual grammar when requested | [Specialist registry](docs/SPECIALIST_ENGINES.md) |
 | Quality assurance | Inspect actual results for visual, text, chart or image-edit defects | [QA and repair](docs/VISUAL_QA_AND_REPAIR.md) |

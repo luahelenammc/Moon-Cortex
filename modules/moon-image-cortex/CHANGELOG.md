@@ -3,6 +3,13 @@
 
 # Moon Image Cortex changelog
 
+## 0.1.0-pre.8 — 2026-12-08 (proposed)
+
+- Added Moon Vector Cortex as the applied structured-visual branch for knowledge, data, relations, states and interfaces, subordinate to the sole Visual Director.
+- Added Vector Composer, a reusable morphology atlas, surface/evidence rules, source-reuse ledger and synthetic specimen; reused Moon Source VSP without creating a competing schema or renderer.
+- Connected the new route to shared visual state, QA, component index, capability map and Moon Source bridge while preserving all pictorial engines and image-generation boundaries.
+- Expanded the deterministic portable module and skill package source set; no render-quality, native-chat-rendering, interactive-runtime or adoption claim is made.
+
 ## QA maintenance clarification — 2026-10-23 (pre.7, no semantic release bump)
 
 - Added a bounded stop-loss gate for recurrent synthetic-texture artifacts after two corrective attempts, with separate inspection of mosaic tiling, false sharpening, compensatory blur and flat internal imagery.

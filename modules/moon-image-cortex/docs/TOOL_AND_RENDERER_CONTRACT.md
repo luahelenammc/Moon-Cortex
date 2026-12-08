@@ -5,6 +5,8 @@
 
 Moon Image Cortex is an instruction and QA system. A renderer is an optional external capability and is never implied by possession of this package.
 
+The same evidence ceiling applies to structured composition. A Vector Composer plan is not a rendered chart, diagram, native conversation UI, executable control or persistent application. Select among the real surfaces in [Surface Adaptation](../vector-cortex/SURFACE_ADAPTATION.md), then report the state actually observed.
+
 ## Execution states
 
 | State | Meaning | Permitted claim |

@@ -31,7 +31,7 @@ A field-first method for estimating a bounded uncertain outcome, separating case
 
 A visual-intelligence and image-direction system that reconstructs intent, selects a suitable specialist route, prepares an image or edit direction, and checks actual outputs against the brief.
 
-**Status:** public pre-release · [open the canonical entry](modules/moon-image-cortex/VISUAL_DIRECTOR.md#first-use) · [download the complete portable (.zip)](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/moon-image-cortex.zip?download=1)
+**Status:** public pre-release · [open the canonical entry](modules/moon-image-cortex/VISUAL_DIRECTOR.md#first-use) · [explore Moon Vector Cortex](modules/moon-image-cortex/vector-cortex/README.md) · [download the complete portable (.zip)](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/moon-image-cortex.zip?download=1)
 
 ### Moon Music Engine
 

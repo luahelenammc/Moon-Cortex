@@ -89,7 +89,7 @@ class MoonImageCortexPackageTests(unittest.TestCase):
         index = (checks.MODULE / "docs/COMPONENT_INDEX.md").read_text(encoding="utf-8")
         for category in ("photography", "interfaces-and-retro", "expressive-and-editorial", "experimental", "creative-direction", "references-and-identity", "image-editing"):
             self.assertIn(category, index)
-        self.assertEqual(52, len(checks.EXPECTED))
+        self.assertEqual(58, len(checks.EXPECTED))
 
     def test_every_public_child_has_substantive_method_content(self) -> None:
         """A public child needs an operational manual, not a two-paragraph stub."""
@@ -138,7 +138,7 @@ class MoonImageCortexPackageTests(unittest.TestCase):
         registry = (checks.MODULE / "docs/SPECIALIST_ENGINES.md").read_text(encoding="utf-8")
         self.assertIn("Pixel and game art", registry)
         self.assertEqual(12, len(checks.SPECIALISTS))
-        self.assertEqual(52, len(checks.EXPECTED))
+        self.assertEqual(58, len(checks.EXPECTED))
 
     def test_pixel_art_vs_physical_translation_routing(self) -> None:
         director = (checks.MODULE / "VISUAL_DIRECTOR.md").read_text(encoding="utf-8")
@@ -176,7 +176,27 @@ class MoonImageCortexPackageTests(unittest.TestCase):
         self.assertIn("Dark Aero Desktop", vista)
         self.assertIn("Ultimate Black Packaging", vista)
         self.assertEqual(12, len(checks.SPECIALISTS))
-        self.assertEqual(52, len(checks.EXPECTED))
+        self.assertEqual(58, len(checks.EXPECTED))
+
+    def test_vector_cortex_is_applied_and_portable(self) -> None:
+        required = {
+            "vector-cortex/README.md",
+            "vector-cortex/VECTOR_COMPOSER.md",
+            "vector-cortex/MORPHOLOGY_ATLAS.md",
+            "vector-cortex/SURFACE_ADAPTATION.md",
+            "vector-cortex/SOURCE_INTEGRATION.md",
+            "vector-cortex/ACCEPTANCE.md",
+        }
+        self.assertTrue(required.issubset(checks.EXPECTED))
+        director = (checks.MODULE / "VISUAL_DIRECTOR.md").read_text(encoding="utf-8")
+        self.assertIn("pictorial**, **structured**, **hybrid**", director)
+        self.assertIn("Vector Composer is not a competing director", director)
+        composer = (checks.MODULE / "vector-cortex/VECTOR_COMPOSER.md").read_text(encoding="utf-8")
+        self.assertIn("Visual Semantic Projection", composer)
+        self.assertIn("not rendered", composer)
+        atlas = (checks.MODULE / "vector-cortex/MORPHOLOGY_ATLAS.md").read_text(encoding="utf-8")
+        for morphology in ("Timeline", "Semantic matrix", "Hierarchy tree", "Proportional composition", "Parameter exploration"):
+            self.assertIn(morphology, atlas)
 
     def test_windows_subtheme_route_and_cross_version_gates(self) -> None:
         base = checks.MODULE

@@ -28,6 +28,8 @@ The visual state is a temporary working model of this task, not a profile of the
 
 Unknowns stay explicit. A guessed preference is not a stable personal fact; a visual impression is not a subject’s identity or protected attribute.
 
+For a structured composition, retain only the semantic facts needed for the task: the question, source references, labels/categories, supported relationships, quantities and units, time scope, uncertainty, intended audience/surface and any real input or action boundary. Reuse Moon Source VSP when a source-to-projection contract is useful; ordinary answers do not require a serialized VSP object. Do not let a layout add causality, rank, proportion, status or authority absent from the sources. The [Vector Composer](../vector-cortex/VECTOR_COMPOSER.md) owns this applied selection; this shared state model remains the only Cortex visual-state method.
+
 ## Compilation steps
 
 ### 1. Recover intent

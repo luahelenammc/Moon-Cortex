@@ -18,6 +18,10 @@
 
 For any route, [Visual QA and repair](VISUAL_QA_AND_REPAIR.md) is available as a cross-cutting inspection method.
 
+## Structured visual intelligence
+
+When the user needs knowledge, data, relationships, states or interfaces to become easier to understand or operate, use the subordinate [Moon Vector Cortex](../vector-cortex/README.md). Its [Vector Composer](../vector-cortex/VECTOR_COMPOSER.md) selects from a task-matched [Morphology Atlas](../vector-cortex/MORPHOLOGY_ATLAS.md) and checks actual [surface support and evidence](../vector-cortex/SURFACE_ADAPTATION.md). This is an applied branch of Moon Image Cortex, not another engine count or general entry. The [Visual Director](../VISUAL_DIRECTOR.md#first-use) remains the only general operational authority.
+
 ## Reference and identity tools
 
 These are conditional controls, not aesthetic engines. Only activate them if authorized references, consenting likeness, or selected user preferences matter.
