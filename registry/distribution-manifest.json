@@ -19,8 +19,8 @@
     {
       "path": "downloads/moon-image-cortex.zip",
       "format": "zip",
-      "size_bytes": 336329,
-      "sha256": "37e13b237cfb033ae2d31b336fdfd7408d07c453c33ed94518ec5430c0174309"
+      "size_bytes": 365099,
+      "sha256": "c6cee70e2c330890cbe8b0a2ab130eefcc2b38a57934a50bf01116ba1f5943c3"
     },
     {
       "path": "downloads/moon-movie-taste-engine.zip",
@@ -55,8 +55,8 @@
     {
       "path": "downloads/skills/moon-image-cortex.zip",
       "format": "zip",
-      "size_bytes": 177532,
-      "sha256": "ddb7e4da930b108a83a9f281f1eac8eb337e4d34e3bad64f59e519b2f07a9f0f"
+      "size_bytes": 191382,
+      "sha256": "f7eec20568dac71e63bea4ec2ca0f582e79fb4bcccfcbc883b0e9cc2b8ac08b1"
     },
     {
       "path": "downloads/skills/moon-movie-taste-engine.zip",
