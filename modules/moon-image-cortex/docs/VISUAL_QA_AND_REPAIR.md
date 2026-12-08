@@ -5,6 +5,18 @@
 
 QA begins from the stated brief and actual available file. A checklist cannot prove a render that was never produced.
 
+## Structured composition checks
+
+For a diagram, chart, hierarchy or conversation-native composition, inspect the semantic projection before its polish:
+
+- Every position, line, color, area, icon and label has an intended, source-supported meaning; no decorative arrow adds cause or approval.
+- Exact values, denominators, units, time ranges, scales, missing data and uncertainty agree with the source. Qualitative comparisons carry no invented score.
+- The main claim, supporting relationship and caveat have a readable order; labels are legible at the actual target size and the answer remains understandable without color alone.
+- A real control changes a meaningful input or state. If it was not operated, report interaction as unverified; a mockup or source file is not proof.
+- Compare against the requested surface. Markdown, HTML, preview, native chat rendering and persistent deployment are separate evidence states.
+
+Choose the smallest repair that fixes the observed semantic or visual defect. If the actual chat renderer is inaccessible, preserve a readable text fallback and mark that inspection limit.
+
 ## Shared inspection order
 
 1. **Artifact identity:** Is this the actual returned file, correct version, and intended crop/size?

@@ -3,7 +3,7 @@
 
 # Specialist engine registry
 
-The Visual Director routes by **image task**, never by nationality or a favorite house style. Engine contracts are grouped by distinct responsibilities; all examples are synthetic written instructions rather than renderer performance tests.
+The Visual Director routes across **pictorial and structured visual tasks**, never by nationality or a favorite house style. This registry lists pictorial specialist engines only; the applied structured-visual family is the subordinate [Moon Vector Cortex](../vector-cortex/README.md), not an additional image engine. Engine contracts are grouped by distinct responsibilities; all examples are synthetic written instructions rather than renderer performance tests.
 
 | Group | Primary subcontracts | Activation |
 |---|---|---|

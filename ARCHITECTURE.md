@@ -150,7 +150,7 @@ The repository-level rules for new and materially revised modules are defined in
 These states must remain distinct:
 
 - **Transport:** each public module has its own canonical complete ZIP. There is no repository-wide multi-module portable yet.
-- **Entry:** each module chooses its own entry interface. Finance uses the Adaptive Finance Bootstrap; social support uses the Social Support Navigator; probability calibration uses the Probability Calibrator; visual work uses the Visual Director; music work uses the Music Director; cinematic work uses the Movie Director.
+- **Entry:** each module chooses its own entry interface. Finance uses the Adaptive Finance Bootstrap; social support uses the Social Support Navigator; probability calibration uses the Probability Calibrator; visual work uses the single Visual Director, which routes pictorial work and the subordinate structured-visual branch; music work uses the Music Director; cinematic work uses the Movie Director.
 - **Installation:** a module may optionally consult current public Moon Source methods for context, authority, freshness and readback governance.
 - **Runtime:** the generated or organized user-local system should operate from its own authoritative sources. Routine use should not require hidden upstream memory.
 

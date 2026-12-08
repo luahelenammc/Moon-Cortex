@@ -59,6 +59,12 @@ EXPECTED = {
     "components/references-and-identity/REFERENCE_ABSTRACTION_GUARDRAIL.md",
     "components/references-and-identity/CONFIGURABLE_VISUAL_PROFILE.md",
     "docs/COMPONENT_INDEX.md",
+    "vector-cortex/README.md",
+    "vector-cortex/VECTOR_COMPOSER.md",
+    "vector-cortex/MORPHOLOGY_ATLAS.md",
+    "vector-cortex/SURFACE_ADAPTATION.md",
+    "vector-cortex/SOURCE_INTEGRATION.md",
+    "vector-cortex/ACCEPTANCE.md",
     "engines/photography/regions/README.md",
     "engines/photography/regions/CUSTOM_CONTEXT.md",
     "engines/photography/regions/BRAZIL.md",
@@ -166,8 +172,8 @@ def validation_errors() -> list[str]:
         readme = readme_path.read_text(encoding="utf-8")
         if "# Moon Image Cortex" not in readme.splitlines():
             errors.append("module README has an unexpected title")
-        if "- **Version:** 0.1.0-pre.7" not in readme:
-            errors.append("module README is missing version 0.1.0-pre.7")
+        if "- **Version:** 0.1.0-pre.8" not in readme:
+            errors.append("module README is missing version 0.1.0-pre.8")
         if "- **Canonical entry:** [Visual Director](VISUAL_DIRECTOR.md#first-use)" not in readme:
             errors.append("module README does not route to the canonical entry")
         if "- **Transport surface:** [Complete module package](../../downloads/moon-image-cortex.zip)" not in readme:
@@ -176,8 +182,8 @@ def validation_errors() -> list[str]:
         entry = entry_path.read_text(encoding="utf-8")
         if not re.search(r"(?im)^# Visual Director\s*$", entry):
             errors.append("canonical entry has an unexpected title")
-        if "**Version:** 0.1.0-pre.7" not in entry:
-            errors.append("canonical entry is missing version 0.1.0-pre.7")
+        if "**Version:** 0.1.0-pre.8" not in entry:
+            errors.append("canonical entry is missing version 0.1.0-pre.8")
         if "## First use" not in entry:
             errors.append("canonical entry is missing embedded First Use")
         for field in ("visual_brief", "visual_state", "direction_sheet", "prompt_for_renderer", "edit_instruction", "identity_profile", "QA_report", "generated_image"):
@@ -192,6 +198,26 @@ def validation_errors() -> list[str]:
         for family in SPECIALISTS:
             if family not in specialist_text:
                 errors.append(f"specialist registry is missing {family}")
+    vector_path = MODULE / "vector-cortex" / "VECTOR_COMPOSER.md"
+    if vector_path.is_file():
+        vector_text = vector_path.read_text(encoding="utf-8")
+        for term in ("Visual Semantic Projection", "competing schema", "Read back", "not rendered"):
+            if term.lower() not in vector_text.lower():
+                errors.append(f"Vector Composer is missing required boundary: {term}")
+    atlas_path = MODULE / "vector-cortex" / "MORPHOLOGY_ATLAS.md"
+    if atlas_path.is_file():
+        atlas_text = atlas_path.read_text(encoding="utf-8")
+        for family in ("Comparative cards", "Timeline", "Semantic matrix", "Concentric", "Hierarchy tree", "Proportional composition", "Intersections", "Maturity steps", "Parameter exploration"):
+            if family.lower() not in atlas_text.lower():
+                errors.append(f"Morphology Atlas is missing approved form: {family}")
+        if "synthetic" not in atlas_text.lower() or "fallback" not in atlas_text.lower():
+            errors.append("Morphology Atlas must include a synthetic example and fallback")
+    acceptance_path = MODULE / "vector-cortex" / "ACCEPTANCE.md"
+    if acceptance_path.is_file():
+        acceptance_text = acceptance_path.read_text(encoding="utf-8").lower()
+        for term in ("native rendering", "chart or proportional", "qualitative comparison", "parameter control", "offline package use", "private source"):
+            if term not in acceptance_text:
+                errors.append(f"Vector Cortex acceptance cases are missing: {term}")
     reality_path = MODULE / "docs" / "IMAGE_CORTEX_REALITY_TEST.md"
     if reality_path.is_file():
         reality_text = reality_path.read_text(encoding="utf-8")

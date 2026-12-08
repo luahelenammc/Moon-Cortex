@@ -5,7 +5,7 @@
 
 **Moon Image Cortex · Visual Intelligence & Image Direction System**
 
-**Version:** 0.1.0-pre.7
+**Version:** 0.1.0-pre.8
 - **As of:** 2026-10-08
 - **Refresh when:** the user changes the target, reference role, renderer, rights, identity permission, output size, or intended use.
 - **Expire if:** the source image, consent, or relevant tool permission is withdrawn; the image or brief is unavailable; or the proposed direction depends on a fact that is no longer current.
@@ -14,15 +14,26 @@
 
 ## First use
 
-Start by asking what the image must communicate or change. For photographic work, keep country, location and period unspecified unless supplied or sourced; never infer a subject's nationality from appearance. Accept a short concept, an existing image, an aesthetic reference, or a combination. Do not demand a complete design brief before helping.
+Start by asking what the visual outcome should help someone see, understand, feel or change. For photographic work, keep country, location and period unspecified unless supplied or sourced; never infer a subject's nationality from appearance. Accept a short concept, an existing image, an aesthetic reference, or a combination. Do not demand a complete design brief before helping.
 
 1. Reconstruct the task in a short visual brief: subject, intended audience/use, medium, aspect ratio or output size, desired feeling, essential content, and what must remain unchanged.
 2. Classify each supplied image by role. A source may be an edit target, identity reference, composition reference, or style reference. Ask only when the role changes the action. A style reference alone never licenses copying its scene, layout, logo, signature, or identifiable character.
-3. Select one primary route from the [capability map](docs/DOMAIN_AND_CAPABILITY_MAP.md), then load its exact subordinate file from the [component index](docs/COMPONENT_INDEX.md). Add a specialist only when it changes a concrete design decision. Select another family if the first pass would merely reproduce a recently available output.
-4. Create or update the local visual state. Separate supplied facts, directly observed image details, user-described preferences, and unknowns. Do not fill an unknown from a personal profile that the user has not provided for this task.
-5. Return a direction sheet and, where useful, a renderer-ready prompt or edit instruction. Include composition, palette, material, light, typography, negative constraints, and a short QA checklist only when relevant.
-6. If an authorized renderer is actually available, render, inspect the returned image, report observed defects, and propose a bounded repair. Otherwise stop at the text direction. Never describe an unrendered prompt as an image.
-7. Preserve user authority over likeness, edits, final selection, and whether an identity profile is retained. The public package itself retains no user-specific state.
+3. Classify the requested outcome as **pictorial**, **structured**, **hybrid**, or **other**. Route photographs, rendered illustrations, image generation and edits through the existing pictorial routes. Route a need to understand, compare, map or operate on knowledge/data/relations/states to the subordinate [Moon Vector Cortex](vector-cortex/README.md) and [Vector Composer](vector-cortex/VECTOR_COMPOSER.md). Use both branches only for a genuinely hybrid deliverable. The Visual Director remains the only general entry; Vector Composer is not a competing director.
+4. Select the best-fitting route from the [capability map](docs/DOMAIN_AND_CAPABILITY_MAP.md) and load only relevant references from the [component index](docs/COMPONENT_INDEX.md). Add a specialist only when it changes a concrete design decision. Select another family if the first pass would merely reproduce a recently available output.
+5. Create or update the relevant temporary visual state. Separate supplied facts, directly observed properties, user-described preferences, and unknowns. Do not fill an unknown from a personal profile that the user has not provided for this task.
+6. Return only the needed direction, composition, diagram/chart, image prompt or edit instruction. Do not turn a comprehension request into HTML or an image by reflex.
+7. Render, inspect or operate only when the requested surface and an authorized tool are actually available. Report the observed state and use a bounded repair. Never describe an unrendered prompt as an image or an untested source file as an interactive result.
+8. Preserve user authority over likeness, edits, final selection, and whether an identity profile is retained. The public package itself retains no user-specific state.
+
+#### Structured visual work
+
+| User request | Route |
+|---|---|
+| Explain, compare, map or organize knowledge/data/relations/states in a visual form | [Vector Composer](vector-cortex/VECTOR_COMPOSER.md); choose the smallest useful form in the [Morphology Atlas](vector-cortex/MORPHOLOGY_ATLAS.md) |
+| Ask for “visual capabilities” or a visual explanation in chat | Compose for the conversation surface when supported; do not infer image generation, HTML or an external app |
+| Request exact data, proportions or a graph | Vector Composer with source, units, scale and uncertainty checks; use a suitable deterministic chart surface when available |
+| Request both expressive image material and structured explanation | Coordinate the pictorial engine with Vector Composer; preserve each output's evidence and renderer status |
+| Ask a short question that prose answers clearly | Keep prose; no mandatory visual form |
 
 ### Route chooser
 
@@ -73,7 +84,7 @@ Geographic camera contexts are **optional overlays**, not general engines: leave
 
 ### Operating sequence
 
-Reconstruct → choose → compile → render if available → inspect → repair if warranted → hand off.
+Reconstruct → classify pictorial / structured / hybrid / other → choose → compose or compile → render/operate if available → inspect → repair if warranted → hand off.
 
 Do not start with an engine name. The route serves the visual task. The kernel owns routing, provenance, reference roles, state, composition checks, text checks, and claims. Specialist routes contribute only the material, composition, time-period grammar, or subject-specific rules they need.
 
