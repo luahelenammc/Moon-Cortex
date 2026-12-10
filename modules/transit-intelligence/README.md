@@ -11,8 +11,10 @@ Use it for ordinary commutes, appointments, travel, airport access, multimodal c
 
 Plan A: give your AI the public module or canonical-entry URL and ask it to read the operative entry, then the relevant supporting files. Plan B: use the complete candidate module ZIP if direct retrieval is blocked. Check its integrity and candidate status before use. A link or archive does not install a live navigation service.
 
-- Version: 0.1.0-pre.1 candidate.
-- Canonical authority: [Transit Director](TRANSIT_DIRECTOR.md).
+- **Version:** `0.1.0-pre.1`
+- **Status:** candidate.
+- **Canonical entry:** [Transit Director](TRANSIT_DIRECTOR.md).
+- **Transport surface:** [Complete candidate ZIP](../../downloads/transit-intelligence.zip).
 - Public method only; local journeys, precise locations, tickets, routines and records remain private.
 - MSL 5.1; English-first, respond in the user's language.
 - Creator and final human authority: Lua Helena Moon Martins Cardoso (Moon); AI-assisted coauthorial development by Áurion. CC BY 4.0.

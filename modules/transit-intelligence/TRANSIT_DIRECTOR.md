@@ -4,7 +4,8 @@
 # Transit Director
 
 **Module:** Moon Cortex · Moon Transit Intelligence  
-**Version:** 0.1.0-pre.1 candidate  
+**Version:** `0.1.0-pre.1`  
+**Status:** candidate  
 **Canonical authority:** this file · English-first public method; follow the user's language.  
 **Author:** Lua Helena Moon Martins Cardoso (Moon), with AI-assisted coauthorial development by Áurion.  
 **License:** CC BY 4.0.  
