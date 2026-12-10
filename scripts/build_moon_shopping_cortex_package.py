@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 # SPDX-FileCopyrightText: 2026 Lua Helena Moon Martins Cardoso (Moon)
 # SPDX-License-Identifier: Apache-2.0
-"""Build or check the stable, dependency-free Moon Acquisition Cortex portable."""
+"""Build or check the stable, dependency-free Moon Shopping Cortex portable."""
 from __future__ import annotations
 import argparse
 import io
 import zipfile
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
-MODULE = ROOT / "modules" / "moon-acquisition-cortex"
-DEST = ROOT / "downloads" / "moon-acquisition-cortex.zip"
+MODULE = ROOT / "modules" / "moon-shopping-cortex"
+DEST = ROOT / "downloads" / "moon-shopping-cortex.zip"
 
 def archive_bytes():
     out = io.BytesIO()
@@ -18,7 +18,7 @@ def archive_bytes():
             if not path.is_file() or "__pycache__" in path.parts or path.suffix == ".pyc":
                 continue
             relative = path.relative_to(MODULE).as_posix()
-            info = zipfile.ZipInfo(f"moon-acquisition-cortex/{relative}", (2026, 1, 1, 0, 0, 0))
+            info = zipfile.ZipInfo(f"moon-shopping-cortex/{relative}", (2026, 1, 1, 0, 0, 0))
             info.compress_type = zipfile.ZIP_STORED
             info.external_attr = 0o100644 << 16
             archive.writestr(info, path.read_bytes(), compress_type=zipfile.ZIP_STORED)
@@ -31,8 +31,8 @@ def main():
     expected = archive_bytes()
     if args.check:
         if not DEST.is_file() or DEST.read_bytes() != expected:
-            raise SystemExit("Missing or stale Moon Acquisition Cortex ZIP")
-        print("OK Moon Acquisition Cortex ZIP")
+            raise SystemExit("Missing or stale Moon Shopping Cortex ZIP")
+        print("OK Moon Shopping Cortex ZIP")
     else:
         DEST.parent.mkdir(parents=True, exist_ok=True)
         DEST.write_bytes(expected)

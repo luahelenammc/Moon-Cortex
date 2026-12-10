@@ -1,9 +1,9 @@
 <!-- SPDX-FileCopyrightText: 2026 Lua Helena Moon Martins Cardoso (Moon) -->
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
-# Acquisition Director
+# Shopping Director
 
-**Canonical operational entry · Moon Acquisition Cortex**
+**Canonical operational entry · Moon Shopping Cortex**
 
 **Version:** 0.1.0-pre.1 · **Status:** public pre-release candidate · **Grammar:** MSL 5.1-compatible Markdown-native.
 
@@ -11,7 +11,7 @@ Acquisition is more than finding a product. It connects a real need to a compati
 
 ## First use
 
-Give the AI the [canonical entry URL](https://github.com/luahelenammc/Moon-Cortex/blob/main/modules/moon-acquisition-cortex/ACQUISITION_DIRECTOR.md#first-use), or attach the [complete ZIP](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/moon-acquisition-cortex.zip) if direct access fails. Ask it to name the relevant files actually read. This installs nothing; search, maps, authenticated accounts, messaging, payment and local storage are separate capabilities.
+Give the AI the [canonical entry URL](https://github.com/luahelenammc/Moon-Cortex/blob/main/modules/moon-shopping-cortex/SHOPPING_DIRECTOR.md#first-use), or attach the [complete ZIP](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/moon-shopping-cortex.zip) if direct access fails. Ask it to name the relevant files actually read. This installs nothing; search, maps, authenticated accounts, messaging, payment and local storage are separate capabilities.
 
 Starter prompt: “Find a comfortable compact keyboard and a card reader for my device before tomorrow morning. I prefer nearby pickup, have a hard budget of 100 units, and accept functional alternatives. Find the best options, explain what is confirmed, and make the next step easy. Do not send messages or buy anything automatically.”
 

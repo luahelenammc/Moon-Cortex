@@ -178,19 +178,19 @@
         },
         {
           "type": "zip",
-          "path": "downloads/moon-acquisition-cortex.zip",
-          "size_bytes": 54792,
-          "sha256": "280347f9c645019c41609b1baf0304b129f12dfbd746f119f2666f8ba890be88"
+          "path": "downloads/moon-shopping-cortex.zip",
+          "size_bytes": 54651,
+          "sha256": "ca904a94cf4fe541d6bc238632def38014b336454f600a568e5560714f524093"
         },
         {
           "type": "skill_zip",
-          "path": "downloads/skills/moon-acquisition-cortex.zip",
-          "size_bytes": 94924,
-          "sha256": "e78a587837406abc77c5078fa960a237ec5e81eb29e550441e28c04bc9d26b9e"
+          "path": "downloads/skills/moon-shopping-cortex.zip",
+          "size_bytes": 94741,
+          "sha256": "de4c3f0ce7d3964973dd07d720195d97cd0074010c0398e2ebd5f93479d0f3a0"
         }
       ],
       "maintainer": "Lua Helena Moon Martins Cardoso (Moon)",
-      "owned_function": "Eight domain-specific methods: finance, social support, probability, image, music, cinematic taste, Blogger engineering and acquisition.",
+      "owned_function": "Eight domain-specific methods: finance, social support, probability, image, music, cinematic taste, Blogger engineering and shopping.",
       "imports": [],
       "references": [
         "moon-source"
@@ -203,7 +203,7 @@
         "moon-music-engine",
         "moon-movie-taste-engine",
         "blogger-engineering-system",
-        "moon-acquisition-cortex"
+        "moon-shopping-cortex"
       ],
       "privacy_boundary": "No personal financial data, real case records, private taste profile, identity image, unpublished material or credentials in public packages.",
       "legacy_routes": [],
@@ -571,26 +571,26 @@
       "release_stage": "release_candidate"
     },
     {
-      "id": "moon-acquisition-cortex",
-      "name": "Moon Acquisition Cortex",
+      "id": "moon-shopping-cortex",
+      "name": "Moon Shopping Cortex",
       "class": "applied_domain_module",
       "canonical_repo": "https://github.com/luahelenammc/Moon-Cortex",
-      "canonical_entry": "https://github.com/luahelenammc/Moon-Cortex/blob/main/modules/moon-acquisition-cortex/ACQUISITION_DIRECTOR.md",
+      "canonical_entry": "https://github.com/luahelenammc/Moon-Cortex/blob/main/modules/moon-shopping-cortex/SHOPPING_DIRECTOR.md",
       "summary": "Product discovery, supplier intelligence, acquisition cost, human contact handoffs and user-owned evidence.",
       "status": "active_public",
       "status_verified_at": "2026-12-10",
       "distribution": [
         {
           "type": "zip",
-          "path": "downloads/moon-acquisition-cortex.zip",
-          "size_bytes": 54792,
-          "sha256": "280347f9c645019c41609b1baf0304b129f12dfbd746f119f2666f8ba890be88"
+          "path": "downloads/moon-shopping-cortex.zip",
+          "size_bytes": 54651,
+          "sha256": "ca904a94cf4fe541d6bc238632def38014b336454f600a568e5560714f524093"
         },
         {
           "type": "skill_zip",
-          "path": "downloads/skills/moon-acquisition-cortex.zip",
-          "size_bytes": 94924,
-          "sha256": "e78a587837406abc77c5078fa960a237ec5e81eb29e550441e28c04bc9d26b9e"
+          "path": "downloads/skills/moon-shopping-cortex.zip",
+          "size_bytes": 94741,
+          "sha256": "de4c3f0ce7d3964973dd07d720195d97cd0074010c0398e2ebd5f93479d0f3a0"
         }
       ],
       "maintainer": "Lua Helena Moon Martins Cardoso (Moon)",
@@ -600,7 +600,7 @@
         "moon-cortex-applied-systems"
       ],
       "exports": [
-        "moon-acquisition-cortex"
+        "moon-shopping-cortex"
       ],
       "privacy_boundary": "Generic methods and synthetic fixtures only; local searches, contacts, locations, messages and purchases remain user-controlled.",
       "legacy_routes": [],

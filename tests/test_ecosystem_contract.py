@@ -78,7 +78,7 @@ class CurrentRegistryTests(unittest.TestCase):
         ids = {p["id"] for p in ecosystem["projects"]}
         self.assertTrue({
             "financial-living-system", "social-support-navigation-system",
-            "probability-calibration-system", "moon-image-cortex", "moon-music-engine", "moon-movie-taste-engine", "blogger-engineering-system", "moon-acquisition-cortex",
+            "probability-calibration-system", "moon-image-cortex", "moon-music-engine", "moon-movie-taste-engine", "blogger-engineering-system", "moon-shopping-cortex",
         }.issubset(ids))
 
     def test_public_prisma_is_independent_and_rc_is_linked(self):

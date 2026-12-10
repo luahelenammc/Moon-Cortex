@@ -1,7 +1,7 @@
 <!-- SPDX-FileCopyrightText: 2026 Lua Helena Moon Martins Cardoso (Moon) -->
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
-# Moon Acquisition Cortex
+# Moon Shopping Cortex
 
 **Find the right thing, the right seller, and a practical way to acquire it.**
 
@@ -9,10 +9,10 @@ An applied domain system for product discovery, supplier intelligence, evidence-
 
 **Version:** 0.1.0-pre.1 · **Status:** public pre-release candidate.
 
-- **Canonical entry:** [Acquisition Director](ACQUISITION_DIRECTOR.md)
-- **Transport surface:** [Complete module ZIP](../../downloads/moon-acquisition-cortex.zip)
+- **Canonical entry:** [Shopping Director](SHOPPING_DIRECTOR.md)
+- **Transport surface:** [Complete module ZIP](../../downloads/moon-shopping-cortex.zip)
 
-[Start with Acquisition Director](ACQUISITION_DIRECTOR.md#first-use) · [Complete module ZIP](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/moon-acquisition-cortex.zip) · [Agent Skill ZIP](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/skills/moon-acquisition-cortex.zip)
+[Start with Shopping Director](SHOPPING_DIRECTOR.md#first-use) · [Complete module ZIP](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/moon-shopping-cortex.zip) · [Agent Skill ZIP](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/skills/moon-shopping-cortex.zip)
 
 | Situation | Operational route |
 |---|---|

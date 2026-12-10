@@ -7,7 +7,7 @@
 
 | Route | Owning artifact | Acceptance |
 |---|---|---|
-| Intent and routing | [Director](../ACQUISITION_DIRECTOR.md) | First use, scope, stop and permission |
+| Intent and routing | [Director](../SHOPPING_DIRECTOR.md) | First use, scope, stop and permission |
 | Product fit | [Product discovery](PRODUCT_DISCOVERY.md) | Exact variant, substitution, hard/unknown gate |
 | Local/online seller | [Supplier intelligence](SUPPLIER_INTELLIGENCE.md) | Identity, branch, hours, review scope, contacts |
 | Comparison and basket | [Ranking and baskets](RANKING_AND_BASKETS.md) | Known vs unknown costs, split and pickup |
@@ -22,7 +22,7 @@ README and CHANGELOG are navigation/history; schema and code are machine contrac
 
 ## Validation
 
-Run python -m unittest discover -s modules/moon-acquisition-cortex/reference/tests -v from root, or use repository test discovery. Run module-depth, editorial/privacy, version, link, distribution and existing regression checks. Build the module ZIP deterministically and compare bytes; check skill package with shared builder. Verify source, package hashes and registered routes. A failure in another module must not be silently repaired outside scope.
+Run python -m unittest discover -s modules/moon-shopping-cortex/reference/tests -v from root, or use repository test discovery. Run module-depth, editorial/privacy, version, link, distribution and existing regression checks. Build the module ZIP deterministically and compare bytes; check skill package with shared builder. Verify source, package hashes and registered routes. A failure in another module must not be silently repaired outside scope.
 
 Reference tests cover mechanical checks only: decimal costs, hard statuses, inventory claim classes, selected contact formatting, basket comparison and event progression. They do not prove search quality, review accuracy, live stock, seller legitimacy, route feasibility or fulfillment. Casebook is synthetic.
 

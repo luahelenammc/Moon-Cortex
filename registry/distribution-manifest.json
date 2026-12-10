@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "observed_at": "2026-12-10",
-  "captured_from_commit": "8d7db1d648cf5709f24b6fa7f4a49765728d18ec",
+  "captured_from_commit": "c4c48589761a9ceea0a35793610ff949d7c124eb",
   "purpose": "Integrity baseline for registered applied-system ZIPs and skill ZIPs. This is a checksum manifest, not a distribution mirror.",
   "packages": [
     {
@@ -15,12 +15,6 @@
       "format": "zip",
       "size_bytes": 59335,
       "sha256": "f627c5b2470ccb059131ec0933e3eb55890645a141a665c0581f03611f287f1f"
-    },
-    {
-      "path": "downloads/moon-acquisition-cortex.zip",
-      "format": "zip",
-      "size_bytes": 54792,
-      "sha256": "280347f9c645019c41609b1baf0304b129f12dfbd746f119f2666f8ba890be88"
     },
     {
       "path": "downloads/moon-image-cortex.zip",
@@ -41,16 +35,16 @@
       "sha256": "2dd4718f2a01ec98fc3ad21d79dca2523711ce1302ceab481e4fec0bec192940"
     },
     {
+      "path": "downloads/moon-shopping-cortex.zip",
+      "format": "zip",
+      "size_bytes": 54651,
+      "sha256": "ca904a94cf4fe541d6bc238632def38014b336454f600a568e5560714f524093"
+    },
+    {
       "path": "downloads/probability-calibration-system.zip",
       "format": "zip",
       "size_bytes": 56720,
       "sha256": "ae9c3fb8ea1c23f492cadd2188adff1053473e22851436014f274c4bf4efbeb1"
-    },
-    {
-      "path": "downloads/skills/moon-acquisition-cortex.zip",
-      "format": "zip",
-      "size_bytes": 94924,
-      "sha256": "e78a587837406abc77c5078fa960a237ec5e81eb29e550441e28c04bc9d26b9e"
     },
     {
       "path": "downloads/skills/moon-blogger-engineering.zip",
@@ -87,6 +81,12 @@
       "format": "zip",
       "size_bytes": 71900,
       "sha256": "d03323267b217b9b37d37120870a4294bfdc4438f509f21b8dc96596e852c411"
+    },
+    {
+      "path": "downloads/skills/moon-shopping-cortex.zip",
+      "format": "zip",
+      "size_bytes": 94741,
+      "sha256": "de4c3f0ce7d3964973dd07d720195d97cd0074010c0398e2ebd5f93479d0f3a0"
     },
     {
       "path": "downloads/skills/moon-social-support-navigation.zip",
