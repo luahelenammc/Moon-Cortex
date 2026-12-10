@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Acquisition record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "currency",
+    "requirements",
+    "observations",
+    "events"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "currency": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "description",
+          "priority",
+          "fit"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "priority": {
+            "enum": [
+              "hard",
+              "preferred",
+              "flexible",
+              "unknown"
+            ]
+          },
+          "fit": {
+            "enum": [
+              "pass",
+              "fail",
+              "unknown"
+            ]
+          }
+        }
+      }
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "source",
+          "observed_at",
+          "scope",
+          "kind",
+          "assertion"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "observed_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "category",
+              "chain_catalogue",
+              "branch_listing",
+              "seller_confirmation",
+              "reservation",
+              "purchase",
+              "user_report"
+            ]
+          },
+          "assertion": {
+            "type": "string"
+          },
+          "expires_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          }
+        }
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "state",
+          "at",
+          "evidence"
+        ],
+        "properties": {
+          "state": {
+            "enum": [
+              "desired",
+              "selected",
+              "contacted",
+              "quoted",
+              "reserved",
+              "acquired",
+              "discarded"
+            ]
+          },
+          "at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1
+          },
+          "amount": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[0-9]+(\\.[0-9]{1,2})?$"
+          },
+          "price_kind": {
+            "enum": [
+              "benchmark",
+              "advertised",
+              "quoted",
+              "paid"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
