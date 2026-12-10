@@ -51,11 +51,11 @@ Conceive, create, redesign or maintain a Blogger / Blogspot publication: clarify
 
 **Status:** public pre-release · [open the canonical entry](modules/blogger-engineering-system/BLOGGER_DIRECTOR.md#first-use) · [download the complete portable (.zip)](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/blogger-engineering-system.zip?download=1)
 
-### Moon Acquisition Cortex
+### Moon Shopping Cortex
 
 Find compatible products and suppliers, compare feasible total acquisition costs, and turn a shortlist into a human-controlled inquiry or pickup plan.
 
-**Status:** public pre-release · [open the canonical entry](modules/moon-acquisition-cortex/ACQUISITION_DIRECTOR.md#first-use) · [download the complete portable (.zip)](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/moon-acquisition-cortex.zip?download=1)
+**Status:** public pre-release · [open the canonical entry](modules/moon-shopping-cortex/SHOPPING_DIRECTOR.md#first-use) · [download the complete portable (.zip)](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/moon-shopping-cortex.zip?download=1)
 
 ## Choosing a module
 
@@ -68,7 +68,7 @@ Find compatible products and suppliers, compare feasible total acquisition costs
 | Songwriting, lyric protection, music prompts and generator repair | [Moon Music Engine](modules/moon-music-engine/README.md) |
 | Cinematic taste, discovery, criticism and spoiler-safe story tracking | [Moon Movie Taste Engine](modules/moon-movie-taste-engine/README.md) |
 | Blogger themes, Blogspot layout, XML repair and rollback | [Blogger Engineering System](modules/blogger-engineering-system/README.md) |
-| Shopping, local stores, offers, baskets and contact handoffs | [Moon Acquisition Cortex](modules/moon-acquisition-cortex/README.md) |
+| Shopping, local stores, offers, baskets and contact handoffs | [Moon Shopping Cortex](modules/moon-shopping-cortex/README.md) |
 
 For privacy, permitted use, and claim boundaries, see [Data protection and evidence](PUBLIC_BOUNDARY.md).
 

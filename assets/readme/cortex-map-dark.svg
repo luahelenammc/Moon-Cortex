@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1848" role="img" aria-labelledby="title desc">
   <title id="title">Moon Cortex domain map</title>
-  <desc id="desc">Start with a real need and choose one of eight independent systems: finance, social support navigation, probability calibration, image direction, music creation, cinematic taste, Blogger conception and engineering, or acquisition planning. Each produces a user-controlled local result.</desc>
+  <desc id="desc">Start with a real need and choose one of eight independent systems: finance, social support navigation, probability calibration, image direction, music creation, cinematic taste, Blogger conception and engineering, or shopping intelligence. Each produces a user-controlled local result.</desc>
   <rect width="960" height="1848" rx="36" fill="#17131f"/>
   <text x="58" y="86" fill="#f4efff" font-family="system-ui, sans-serif" font-size="38" font-weight="750">Start with the situation</text>
   <text x="60" y="128" fill="#c5bbd5" font-family="system-ui, sans-serif" font-size="21">Choose the domain that owns the problem. Keep the result in your context.</text>
@@ -62,7 +62,7 @@
       <rect x="136" y="0" width="766" height="136" rx="22" fill="#211b2c" stroke="#3d5a4b" stroke-width="2"/>
       <rect x="136" y="0" width="10" height="136" rx="5" fill="#91d3a9"/>
       <circle cx="190" cy="68" r="23" fill="#273c31"/><path d="M174 61h32l-4 18h-24zm6 0 6-10m14 10-6-10" fill="none" stroke="#91d3a9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="232" y="57" fill="#f4efff" font-size="27" font-weight="750">Acquisition planning</text>
+      <text x="232" y="57" fill="#f4efff" font-size="27" font-weight="750">Shopping intelligence</text>
       <text x="232" y="92" fill="#c5bbd5" font-size="19">Product fit · suppliers · total cost · human action</text>
     </g>
   </g>

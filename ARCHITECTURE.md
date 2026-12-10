@@ -109,7 +109,7 @@ Moon Movie Taste Engine adds a sixth module: conditional taste cartography, disc
 
 Blogger Engineering System adds a seventh domain with two connected dimensions: user-led blog conception and source-aware Blogger engineering. Its creation route clarifies purpose and editorial shape, then searches for a suitable lawful existing theme to adapt before proposing a build from zero. Its maintenance route preserves archives and makes reversible XML/CSS/HTML/JS changes; the optional offline audit does not deploy or prove rendering.
 
-Moon Acquisition Cortex adds an eighth shape: a field-first acquisition method linking functional requirements, product variants, branch-specific supplier evidence, total cost and human-controlled contact. Its local records preserve evidence and choices; it does not own payment, inventory or messaging capabilities.
+Moon Shopping Cortex adds an eighth shape: a field-first acquisition method linking functional requirements, product variants, branch-specific supplier evidence, total cost and human-controlled contact. Its local records preserve evidence and choices; it does not own payment, inventory or messaging capabilities.
 
 These differences are part of the design. The Financial Living System does not legislate a bootstrap shape for future modules, and the Social Support Navigation System does not need to imitate finance to belong in the Cortex. The Probability Calibration System does not make numerical output mandatory.
 
@@ -144,7 +144,7 @@ The repository-level rules for new and materially revised modules are defined in
 | Probability Calibrator | Target definition, evidence review, probability expression, confidence, freshness and update routing | A running predictive model, current data feed, user forecast log or the outcome itself |
 | Moon Music Engine | Independent taste-mapping and reference-distillation methods, user-owned Taste State format, opt-in profile-to-creation bridge, lyric sovereignty and prompts | Actual private listening data, generator accounts, copyrighted music rights, hidden profiling, synthesis engine or measured musical efficacy |
 | Moon Movie Taste Engine | Conditional taste, discovery, critical interpretation, spoiler-bounded evidence and viewer-owned watchlist contract | Personal viewing records, platform access, copyright rights, measured predictive accuracy or control of a story's canon |
-| Moon Acquisition Cortex | Product/supplier discovery, evidence classification, acquisition plans and human action interfaces | Live inventory, payment authority, autonomous outreach or user-local records |
+| Moon Shopping Cortex | Product/supplier discovery, evidence classification, acquisition plans and human action interfaces | Live inventory, payment authority, autonomous outreach or user-local records |
 | Moon Source | Public context architecture and installation methods when deliberately consulted | Ownership of either Cortex module or perpetual runtime execution |
 | User-local state | Current facts, decisions, sources, records, choices and updates after local use | The public identity or claims of the Cortex modules |
 
