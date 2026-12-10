@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "observed_at": "2026-11-29",
-  "captured_from_commit": "655e46bb2094409bf269bd5444c0a0ef6230746d",
+  "observed_at": "2026-12-10",
+  "captured_from_commit": "c4c48589761a9ceea0a35793610ff949d7c124eb",
   "purpose": "Integrity baseline for registered applied-system ZIPs and skill ZIPs. This is a checksum manifest, not a distribution mirror.",
   "packages": [
     {
@@ -33,6 +33,12 @@
       "format": "zip",
       "size_bytes": 85172,
       "sha256": "2dd4718f2a01ec98fc3ad21d79dca2523711ce1302ceab481e4fec0bec192940"
+    },
+    {
+      "path": "downloads/moon-shopping-cortex.zip",
+      "format": "zip",
+      "size_bytes": 54651,
+      "sha256": "ca904a94cf4fe541d6bc238632def38014b336454f600a568e5560714f524093"
     },
     {
       "path": "downloads/probability-calibration-system.zip",
@@ -75,6 +81,12 @@
       "format": "zip",
       "size_bytes": 71900,
       "sha256": "d03323267b217b9b37d37120870a4294bfdc4438f509f21b8dc96596e852c411"
+    },
+    {
+      "path": "downloads/skills/moon-shopping-cortex.zip",
+      "format": "zip",
+      "size_bytes": 94741,
+      "sha256": "de4c3f0ce7d3964973dd07d720195d97cd0074010c0398e2ebd5f93479d0f3a0"
     },
     {
       "path": "downloads/skills/moon-social-support-navigation.zip",

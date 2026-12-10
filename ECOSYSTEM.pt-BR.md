@@ -5,7 +5,7 @@
 
 **Encontre a arquitetura adequada. Preserve a autoridade de cada fonte sobre o próprio domínio.**
 
-Moon Cortex tem duas superfícies públicas distintas. O repositório **Moon-Cortex** continua reunindo sete sistemas aplicados por domínio. O **atlas Moon Cortex** mapeia relações entre esses sistemas e arquiteturas públicas independentes e verifica rotas entre repositórios. O atlas não move, copia, instala nem governa seus projetos irmãos.
+Moon Cortex tem duas superfícies públicas distintas. O repositório **Moon-Cortex** continua reunindo oito sistemas aplicados por domínio. O **atlas Moon Cortex** mapeia relações entre esses sistemas e arquiteturas públicas independentes e verifica rotas entre repositórios. O atlas não move, copia, instala nem governa seus projetos irmãos.
 
 [English](ECOSYSTEM.md) · [Sistemas aplicados](README.md#choose-a-module) · [Arquitetura](ARCHITECTURE.md) · [Registro](registry/ecosystem.json) · [Contrato de compatibilidade](docs/CROSS_REPOSITORY_COMPATIBILITY.md) · [Bootstrap de configuração personalizada de IA](AI_ECOSYSTEM_BOOTSTRAP.md)
 
@@ -52,18 +52,18 @@ Uma linha pontilhada significa **descoberta apenas**. Não indica dependência i
 | Descobrir qual contexto ou fonte governa, preservar continuidade ou planejar uma mudança de fonte | [Moon Source](https://github.com/luahelenammc/Moon-Source) · [Source Operations](https://github.com/luahelenammc/Moon-Source/blob/main/docs/SOURCE_OPERATIONS.md) | Moon Source governa seus métodos de contexto e operações de fonte. |
 | Encaminhar uma tarefa entre modelos, ferramentas, superfícies de execução ou agentes disponíveis | [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) · [Core AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol/blob/main/ADAPTIVE_ORCHESTRATION_PROTOCOL.md) | AOP governa seu método de orquestração e seu conjunto de releases. Não cria acesso a ferramentas. |
 | Coordenar agentes persistentes e retornos entre ambientes autorizados | [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic) · [Método candidato](https://github.com/luahelenammc/Moon-Agentic/blob/main/MOON_AGENTIC.md) | Composição federada; Source e AOP preservam seus contratos soberanos. |
-| Trabalhar com finanças, apoio social, probabilidade, imagem, música, gosto cinematográfico ou concepção e engenharia Blogger | [Os sete sistemas aplicados](README.md#choose-a-module) | Cada módulo governa seu próprio método de domínio; fatos e escolhas locais permanecem com a pessoa ou projeto autorizado. |
+| Trabalhar com finanças, apoio social, probabilidade, imagem, música, gosto cinematográfico, concepção e engenharia Blogger ou compras | [Os oito sistemas aplicados](README.md#choose-a-module) | Cada módulo governa seu próprio método de domínio; fatos e escolhas locais permanecem com a pessoa ou projeto autorizado. |
 | Adaptar uma tarefa por perspectivas ou personas | [PRISMA](https://github.com/luahelenammc/PRISMA) · [Método canônico](https://github.com/luahelenammc/PRISMA/blob/main/PRISMA.md) · [Pré-release e pacotes offline](https://github.com/luahelenammc/PRISMA/releases/tag/v0.1.0-rc.1) | PRISMA governa seu método e releases; fontes locais e pessoas preservam suas autoridades. |
 | Mapear relações ou verificar rotas registradas entre repositórios | Este atlas · [registro](registry/ecosystem.json) · [contrato de rotas](docs/CROSS_REPOSITORY_COMPATIBILITY.md) | O atlas governa somente seu índice e suas checagens de rota. |
 
-Os sete sistemas aplicados preservam suas identidades, entradas de primeiro uso e pacotes ZIP completos. Consulte [Escolher um módulo](README.md#choose-a-module) para as entradas atuais.
+Os oito sistemas aplicados preservam suas identidades, entradas de primeiro uso e pacotes ZIP completos. Consulte [Escolher um módulo](README.md#choose-a-module) para as entradas atuais.
 
 ## O que cada camada governa
 
 | Camada | Governa | Não governa |
 |---|---|---|
 | **Atlas Moon Cortex** | Metadados públicos de descoberta, mapas de relação e contrato opcional para checar links entre repositórios | Autoridade semântica, runtime, releases ou dados privados de qualquer projeto indexado |
-| **Repositório Moon-Cortex** | Sete sistemas aplicados por domínio, suas interfaces públicas, pacotes, testes e limites de evidência | Um runtime universal ou o corpo independente de métodos do Moon Source |
+| **Repositório Moon-Cortex** | Oito sistemas aplicados por domínio, suas interfaces públicas, pacotes, testes e limites de evidência | Um runtime universal ou o corpo independente de métodos do Moon Source |
 | **Moon Source** | Governança de contexto, autoridade e frescor de fontes, proveniência, mutação e sucessão | Release atual do AOP ou método ou releases independentes do PRISMA |
 | **AOP** | Roteamento e orquestração neutros a modelos, adapters e pacotes de release | Disponibilidade de ferramentas, verdade do projeto ou autoridade decisória alheia |
 | **Moon Agentic** | Composição federada, coordenação e retornos | Autoridade de fontes, grants e permissões; não é um runtime implantado |

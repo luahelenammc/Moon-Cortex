@@ -3,6 +3,12 @@
 
 # Changelog
 
+## 2026-12-10 · Moon Shopping Cortex
+
+- Add product and supplier discovery, total acquisition cost, local/online/hybrid basket planning and human-controlled contact handoffs.
+- Include evidence/state contracts, synthetic cases, offline reference tests, complete ZIP and optional skill package.
+- Preserve existing module routes and privacy boundaries.
+
 ## Stable canonical-path governance — 2026-09-24
 
 - Established that current module entry and package paths follow stable semantic identity while release state remains in metadata and history.

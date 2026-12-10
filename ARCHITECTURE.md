@@ -8,12 +8,12 @@
 
 ## Federation atlas: discovery without ownership transfer
 
-The public **Moon-Cortex repository** remains the home of its seven applied domain systems. **Moon Cortex** also provides a federative discovery surface in [ECOSYSTEM.md](ECOSYSTEM.md): a dated catalog, a relationship map and an opt-in contract for checking public routes between repositories. The atlas does not merge project bodies, install a common runtime or take authority over an indexed source.
+The public **Moon-Cortex repository** remains the home of its eight applied domain systems. **Moon Cortex** also provides a federative discovery surface in [ECOSYSTEM.md](ECOSYSTEM.md): a dated catalog, a relationship map and an opt-in contract for checking public routes between repositories. The atlas does not merge project bodies, install a common runtime or take authority over an indexed source.
 
 | Architecture | Owns | Relationship to this repository |
 |---|---|---|
 | Moon Cortex atlas | Public catalog, relationship map and route-check contract | Maps this repository and independent public siblings; no control over their methods or releases. |
-| Moon-Cortex applied systems | Seven domain-specific methods and packages | This repository's existing public body, with unchanged module paths and first-use routes. |
+| Moon-Cortex applied systems | Eight domain-specific methods and packages | This repository's existing public body, with unchanged module paths and first-use routes. |
 | [Moon Source](https://github.com/luahelenammc/Moon-Source) | Context governance, source authority and succession methods | Optional bridge; [Source Operations](https://github.com/luahelenammc/Moon-Source/blob/main/docs/SOURCE_OPERATIONS.md) remains the authority for source succession. |
 | [Adaptive Orchestration Protocol](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) | Model-neutral execution routing and its release set | Independent sibling. An atlas link does not create an AOP dependency. |
 | [PRISMA](https://github.com/luahelenammc/PRISMA) | Source-governed adaptive representation and perspectives | Independent public RC; [canonical entry](https://github.com/luahelenammc/PRISMA/blob/main/PRISMA.md); no transfer of local authority. |
@@ -31,7 +31,7 @@ flowchart TB
     C -. "catalogs; does not control" .-> P
 ```
 
-Dotted edges represent discovery, not imports or authority. The seven applied modules described below remain distinct systems inside the **Moon-Cortex repository**; the atlas is a navigational layer around them, not an eighth module.
+Dotted edges represent discovery, not imports or authority. The eight applied modules described below remain distinct systems inside the **Moon-Cortex repository**; the atlas is a navigational layer around them, not a ninth module.
 
 Within this repository, Moon Cortex publishes domain modules that help AI systems produce situated, user-owned capabilities. Each module documents its responsibilities, entry point, outputs and limits.
 
@@ -53,7 +53,7 @@ local operation, feedback and reconfiguration
 
 The loop is stable. Its internal morphology is not.
 
-## Seven demonstrated module shapes
+## Eight demonstrated module shapes
 
 ### Financial Living System
 
@@ -109,6 +109,8 @@ Moon Movie Taste Engine adds a sixth module: conditional taste cartography, disc
 
 Blogger Engineering System adds a seventh domain with two connected dimensions: user-led blog conception and source-aware Blogger engineering. Its creation route clarifies purpose and editorial shape, then searches for a suitable lawful existing theme to adapt before proposing a build from zero. Its maintenance route preserves archives and makes reversible XML/CSS/HTML/JS changes; the optional offline audit does not deploy or prove rendering.
 
+Moon Shopping Cortex adds an eighth shape: a field-first acquisition method linking functional requirements, product variants, branch-specific supplier evidence, total cost and human-controlled contact. Its local records preserve evidence and choices; it does not own payment, inventory or messaging capabilities.
+
 These differences are part of the design. The Financial Living System does not legislate a bootstrap shape for future modules, and the Social Support Navigation System does not need to imitate finance to belong in the Cortex. The Probability Calibration System does not make numerical output mandatory.
 
 ## Human entry and module design contract
@@ -142,6 +144,7 @@ The repository-level rules for new and materially revised modules are defined in
 | Probability Calibrator | Target definition, evidence review, probability expression, confidence, freshness and update routing | A running predictive model, current data feed, user forecast log or the outcome itself |
 | Moon Music Engine | Independent taste-mapping and reference-distillation methods, user-owned Taste State format, opt-in profile-to-creation bridge, lyric sovereignty and prompts | Actual private listening data, generator accounts, copyrighted music rights, hidden profiling, synthesis engine or measured musical efficacy |
 | Moon Movie Taste Engine | Conditional taste, discovery, critical interpretation, spoiler-bounded evidence and viewer-owned watchlist contract | Personal viewing records, platform access, copyright rights, measured predictive accuracy or control of a story's canon |
+| Moon Shopping Cortex | Product/supplier discovery, evidence classification, acquisition plans and human action interfaces | Live inventory, payment authority, autonomous outreach or user-local records |
 | Moon Source | Public context architecture and installation methods when deliberately consulted | Ownership of either Cortex module or perpetual runtime execution |
 | User-local state | Current facts, decisions, sources, records, choices and updates after local use | The public identity or claims of the Cortex modules |
 
@@ -172,7 +175,7 @@ A public module defines methods and interface contracts. Personal financial data
 
 It establishes:
 
-- a multi-module public Cortex body with seven demonstrated domain shapes;
+- a multi-module public Cortex body with eight demonstrated domain shapes;
 - a complete integrated Financial Living System portable;
 - a complete Social Support Navigation System portable;
 - a complete Probability Calibration System portable;
