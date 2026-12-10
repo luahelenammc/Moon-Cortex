@@ -7,4 +7,4 @@
 
 - Initial public-safe abstraction: deadline-driven mobility, everyday routines, multimodal legs, disruption handling and jurisdiction adaptation.
 - Adds synthetic manual acceptance scenarios. No live provider integration or measured accuracy.
-- Candidate branch; deterministic package, repository-wide integration and review gates must be confirmed before promotion.
+- Candidate branch; candidate ZIP supplied; repository-wide integration, independent package and review gates must be confirmed before promotion.

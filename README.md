@@ -49,7 +49,7 @@ You don't need to understand the architecture first. Start with what you want to
 
 ## Candidate modules (under review)
 
-- [Moon Transit Intelligence](modules/transit-intelligence/README.md) — country-adaptive routine mobility, multimodal travel, time gates and disruption decisions. Pre-release candidate; not yet part of the active packaged module count.
+- [Moon Transit Intelligence](modules/transit-intelligence/README.md) — country-adaptive routine mobility, multimodal travel, time gates and disruption decisions. [Candidate ZIP](downloads/transit-intelligence.zip). Pre-release candidate; not yet part of the active module count.
 
 ## Agent Skills
 

@@ -5,11 +5,11 @@
 
 **A country-adaptive mobility and time-decision system for everyday life and complex journeys.**
 
-[Start / canonical entry](TRANSIT_DIRECTOR.md#first-use) · [Country adaptation](docs/COUNTRY_ADAPTER.md) · [Worked scenarios](examples/SYNTHETIC_JOURNEYS.md) · [Moon Cortex](../../README.md)
+[Start / canonical entry](TRANSIT_DIRECTOR.md#first-use) · [Country adaptation](docs/COUNTRY_ADAPTER.md) · [Worked scenarios](examples/SYNTHETIC_JOURNEYS.md) · [Candidate review](docs/RELEASE_REVIEW.md) · [ZIP fallback](../../downloads/transit-intelligence.zip) · [Moon Cortex](../../README.md)
 
 Use it for ordinary commutes, appointments, travel, airport access, multimodal connections, disruptions, errands and transport with accessibility or other constraints. It reasons about the entire passage, not just travel time.
 
-Plan A: give your AI the public module or canonical-entry URL and ask it to read the operative entry, then the relevant supporting files. Plan B: use a complete verified module ZIP when published; during this draft, download the module files together. A link or archive does not install a live navigation service.
+Plan A: give your AI the public module or canonical-entry URL and ask it to read the operative entry, then the relevant supporting files. Plan B: use the complete candidate module ZIP if direct retrieval is blocked. Check its integrity and candidate status before use. A link or archive does not install a live navigation service.
 
 - Version: 0.1.0-pre.1 candidate.
 - Canonical authority: [Transit Director](TRANSIT_DIRECTOR.md).

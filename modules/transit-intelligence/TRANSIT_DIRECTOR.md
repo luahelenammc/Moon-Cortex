@@ -12,7 +12,7 @@
 
 ## First use
 
-Give an AI with retrieval access this module or canonical entry URL. Request only the supporting files needed; if retrieval is blocked, provide the complete files together or the verified module ZIP once available. No installation, account access, location permission or background monitoring is implied.
+Give an AI with retrieval access this module or canonical entry URL. Request only the supporting files needed; if retrieval is blocked, provide the complete files together or the [candidate module ZIP](../../downloads/transit-intelligence.zip). No installation, account access, location permission or background monitoring is implied.
 
 Starter prompt: "Use Moon Transit Intelligence. I need to reach a destination or coordinate my routine. Identify my actual arrival constraints, current context and locally available modes; tell me the next action and what would change it. Ask only for missing details that matter."
 
