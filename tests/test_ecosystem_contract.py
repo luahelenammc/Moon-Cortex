@@ -78,7 +78,7 @@ class CurrentRegistryTests(unittest.TestCase):
         ids = {p["id"] for p in ecosystem["projects"]}
         self.assertTrue({
             "financial-living-system", "social-support-navigation-system",
-            "probability-calibration-system", "moon-image-cortex", "moon-music-engine", "moon-movie-taste-engine", "blogger-engineering-system",
+            "probability-calibration-system", "moon-image-cortex", "moon-music-engine", "moon-movie-taste-engine", "blogger-engineering-system", "moon-acquisition-cortex",
         }.issubset(ids))
 
     def test_public_prisma_is_independent_and_rc_is_linked(self):
@@ -105,7 +105,7 @@ class CurrentRegistryTests(unittest.TestCase):
         ecosystem = json.loads((ROOT / "registry/ecosystem.json").read_text())
         self.assertEqual([], validate_distributions(ecosystem, manifest))
         self.assertEqual([], validate_pending_project_urls(ecosystem, ROOT))
-        self.assertEqual(14, len(manifest["packages"]))
+        self.assertEqual(16, len(manifest["packages"]))
 
 
 class FailureFixtureTests(unittest.TestCase):

@@ -3,7 +3,7 @@
 
 # Moon Cortex · Available Modules
 
-Choose one of the seven current domain systems below. **Plan A:** give its public GitHub module or canonical-entry URL to an AI with browsing/repository access. **Plan B:** use the module's ZIP when direct retrieval is unavailable. Each module has a dedicated operative entry.
+Choose one of the eight current domain systems below. **Plan A:** give its public GitHub module or canonical-entry URL to an AI with browsing/repository access. **Plan B:** use the module's ZIP when direct retrieval is unavailable. Each module has a dedicated operative entry.
 
 [How to use a module with an AI](docs/USE_WITH_AI.md)
 
@@ -51,6 +51,12 @@ Conceive, create, redesign or maintain a Blogger / Blogspot publication: clarify
 
 **Status:** public pre-release · [open the canonical entry](modules/blogger-engineering-system/BLOGGER_DIRECTOR.md#first-use) · [download the complete portable (.zip)](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/blogger-engineering-system.zip?download=1)
 
+### Moon Acquisition Cortex
+
+Find compatible products and suppliers, compare feasible total acquisition costs, and turn a shortlist into a human-controlled inquiry or pickup plan.
+
+**Status:** public pre-release · [open the canonical entry](modules/moon-acquisition-cortex/ACQUISITION_DIRECTOR.md#first-use) · [download the complete portable (.zip)](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/moon-acquisition-cortex.zip?download=1)
+
 ## Choosing a module
 
 | Need | Start with |
@@ -62,6 +68,7 @@ Conceive, create, redesign or maintain a Blogger / Blogspot publication: clarify
 | Songwriting, lyric protection, music prompts and generator repair | [Moon Music Engine](modules/moon-music-engine/README.md) |
 | Cinematic taste, discovery, criticism and spoiler-safe story tracking | [Moon Movie Taste Engine](modules/moon-movie-taste-engine/README.md) |
 | Blogger themes, Blogspot layout, XML repair and rollback | [Blogger Engineering System](modules/blogger-engineering-system/README.md) |
+| Shopping, local stores, offers, baskets and contact handoffs | [Moon Acquisition Cortex](modules/moon-acquisition-cortex/README.md) |
 
 For privacy, permitted use, and claim boundaries, see [Data protection and evidence](PUBLIC_BOUNDARY.md).
 

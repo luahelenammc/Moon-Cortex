@@ -11,6 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_MIN_WORDS = 180
 REQUIRED_SECTIONS = {
+    "ACQUISITION_DIRECTOR.md": ("First use", "Route map", "Field reconstruction", "Decision loop", "Evidence and state", "Boundaries", "Exit receipt"),
     "BLOGGER_DIRECTOR.md": ("First use", "Route map", "Mutation contract", "Evidence and state", "Boundaries"),
 }
 EXEMPT_BASENAMES = {"README.md", "CHANGELOG.md"}
