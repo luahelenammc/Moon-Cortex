@@ -9,6 +9,9 @@ An applied domain system for product discovery, supplier intelligence, evidence-
 
 **Version:** 0.1.0-pre.1 · **Status:** public pre-release candidate.
 
+- **Canonical entry:** [Acquisition Director](ACQUISITION_DIRECTOR.md)
+- **Transport surface:** [Complete module ZIP](../../downloads/moon-acquisition-cortex.zip)
+
 [Start with Acquisition Director](ACQUISITION_DIRECTOR.md#first-use) · [Complete module ZIP](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/moon-acquisition-cortex.zip) · [Agent Skill ZIP](https://github.com/luahelenammc/Moon-Cortex/raw/refs/heads/main/downloads/skills/moon-acquisition-cortex.zip)
 
 | Situation | Operational route |

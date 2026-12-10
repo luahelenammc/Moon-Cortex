@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "observed_at": "2026-12-10",
-  "captured_from_commit": "a362766813ca72e1aa988491c69cabf7bfe3f9b2",
+  "captured_from_commit": "8d7db1d648cf5709f24b6fa7f4a49765728d18ec",
   "purpose": "Integrity baseline for registered applied-system ZIPs and skill ZIPs. This is a checksum manifest, not a distribution mirror.",
   "packages": [
     {
@@ -19,8 +19,8 @@
     {
       "path": "downloads/moon-acquisition-cortex.zip",
       "format": "zip",
-      "size_bytes": 54628,
-      "sha256": "b4d50e4072ed9be7e29b4daa0ac8f5ea341ae6e0264213165b994fd911e65308"
+      "size_bytes": 54792,
+      "sha256": "280347f9c645019c41609b1baf0304b129f12dfbd746f119f2666f8ba890be88"
     },
     {
       "path": "downloads/moon-image-cortex.zip",
@@ -49,8 +49,8 @@
     {
       "path": "downloads/skills/moon-acquisition-cortex.zip",
       "format": "zip",
-      "size_bytes": 94702,
-      "sha256": "ebe995afc8dfcc9a5d24ab08ce3bc0b9f40a110e49c3f2e2c7d3edf3330902ca"
+      "size_bytes": 94924,
+      "sha256": "e78a587837406abc77c5078fa960a237ec5e81eb29e550441e28c04bc9d26b9e"
     },
     {
       "path": "downloads/skills/moon-blogger-engineering.zip",
